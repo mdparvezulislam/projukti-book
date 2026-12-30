@@ -33,6 +33,11 @@ echo "=== 2/5 Sync Android Project & Optimize Packaged Web Assets ==="
 cd "$WEB_DIR"
 ./node_modules/.bin/cap sync android
 
+# Apply tracked minimal-size Gradle, ProGuard, adaptive vector icon & teal splash overlay
+cp android-config/app/build.gradle android/app/build.gradle
+cp android-config/app/proguard-rules.pro android/app/proguard-rules.pro
+cp -r android-config/res/* android/app/src/main/res/
+
 # Remove Service Worker (never used inside native Capacitor shell)
 rm -f "$ASSETS_DIR/sw.js"
 

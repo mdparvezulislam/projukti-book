@@ -1,0 +1,198 @@
+name: Android Build & Release
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 11.17.0
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build & verify schema tests
+        run: |
+          pnpm --filter @bd-pdf/schema build
+          pnpm --filter @bd-pdf/schema test
+
+      - name: Typecheck & build Capacitor web bundle (SW disabled)
+        run: pnpm --filter @bd-pdf/web-mobile build:capacitor
+
+      - name: Setup Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Setup Android SDK platform 37 & build-tools 36.0.0
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platforms;android-37.0 build-tools;36.0.0'
+
+      - name: Setup Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Decode permanent Android release keystore
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -n "${ANDROID_KEYSTORE_BASE64:-}" ] && [ -n "${ANDROID_KEYSTORE_PASSWORD:-}" ] && [ -n "${ANDROID_KEY_ALIAS:-}" ] && [ -n "${ANDROID_KEY_PASSWORD:-}" ]; then
+            KS_PATH="${{ runner.temp }}/projukti-book-release.jks"
+            printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d '\n\r ' | base64 --decode > "$KS_PATH"
+            echo "ANDROID_KEYSTORE_PATH=$KS_PATH" >> "$GITHUB_ENV"
+            echo "HAS_RELEASE_KEYSTORE=true" >> "$GITHUB_ENV"
+            echo "Release keystore ready."
+          elif [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "HAS_RELEASE_KEYSTORE=false" >> "$GITHUB_ENV"
+            echo "::notice::PR build without release keystore secrets; building verification APK only."
+          else
+            echo "::error::Release keystore secrets are missing. Add ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD."
+            exit 1
+          fi
+
+      - name: Scaffold Capacitor Android, apply minimal-size overlay & build signed APK
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          cd apps/web-mobile
+          ./node_modules/.bin/cap add android
+          ./node_modules/.bin/cap sync android
+
+          # Apply tracked minimal-size Gradle, ProGuard, adaptive vector icon & teal splash overlay
+          cp android-config/app/build.gradle android/app/build.gradle
+          cp android-config/app/proguard-rules.pro android/app/proguard-rules.pro
+          cp -r android-config/res/* android/app/src/main/res/
+
+          # Strip Service Worker & duplicate legacy KaTeX fonts (Android 8.0+ WebView supports .woff2!)
+          ASSETS="android/app/src/main/assets/public"
+          rm -f "$ASSETS/sw.js"
+          find "$ASSETS/assets" -type f \( -name 'KaTeX_*.ttf' -o \( -name 'KaTeX_*.woff' ! -name 'KaTeX_Size3-Regular*' \) \) -delete
+          rm -rf android/app/src/main/res/drawable-land-* android/app/src/main/res/drawable-port-*
+
+          cd android
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleRelease
+
+          mkdir -p "$GITHUB_WORKSPACE/release-apks"
+          RAW_APK="app/build/outputs/apk/release/app-release.apk"
+          if [ ! -f "$RAW_APK" ]; then
+            RAW_APK="app/build/outputs/apk/release/app-release-unsigned.apk"
+          fi
+          OUT_APK="$GITHUB_WORKSPACE/release-apks/ProjuktiBook-universal.apk"
+          cp "$RAW_APK" "$OUT_APK"
+
+          if [ "${HAS_RELEASE_KEYSTORE:-false}" = "true" ]; then
+            APKSIGNER="$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)"
+            "$APKSIGNER" verify --verbose "$OUT_APK"
+          fi
+
+          sha256sum "$OUT_APK" | tee "$OUT_APK.sha256"
+          ls -lh "$OUT_APK"
+          SIZE_MB="$(awk -v b="$(stat -c%s "$OUT_APK")" 'BEGIN { printf "%.2f MB", b/1048576 }')"
+          echo "APK_SIZE_MB=$SIZE_MB" >> "$GITHUB_ENV"
+          echo "### Projukti Book Universal Android APK" >> "$GITHUB_STEP_SUMMARY"
+          echo "- File: \`ProjuktiBook-universal.apk\` (**$SIZE_MB**)" >> "$GITHUB_STEP_SUMMARY"
+          echo "- SHA-256: \`$(cut -d' ' -f1 "$OUT_APK.sha256")\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Clean up Release Keystore
+        if: always()
+        run: rm -f "${{ runner.temp }}/projukti-book-release.jks"
+
+      - name: Upload APK Artifact (visible in GitHub Actions)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ProjuktiBook-universal-apk
+          path: |
+            release-apks/ProjuktiBook-universal.apk
+            release-apks/ProjuktiBook-universal.apk.sha256
+          retention-days: 30
+          if-no-files-found: error
+
+  publish-release:
+    needs: build-apk
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download Verified Signed APK
+        uses: actions/download-artifact@v4
+        with:
+          name: ProjuktiBook-universal-apk
+          path: release-apks
+
+      - name: Publish Direct Installable APK to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
+            TAG="${GITHUB_REF#refs/tags/}"
+            TITLE="প্রযুক্তি বুক — Android APK ($TAG Signed)"
+          else
+            TAG="latest"
+            TITLE="প্রযুক্তি বুক — Android APK (Latest Signed)"
+          fi
+          SIZE_MB="$(awk -v b="$(stat -c%s release-apks/ProjuktiBook-universal.apk)" 'BEGIN { printf "%.2f MB", b/1048576 }')"
+          SHA="$(cut -d' ' -f1 release-apks/ProjuktiBook-universal.apk.sha256)"
+          cat <<EOF > release-notes.md
+          ### প্রযুক্তি বুক (Projukti Book) — ইউনিভার্সাল Android APK (**${SIZE_MB}**)
+
+          সরাসরি ইনস্টলযোগ্য সাইন করা APK (কোনো ZIP এক্সট্রাক্ট লাগবে না — সব Android 8.0+ ফোনে চলবে):
+          - **\`ProjuktiBook-universal.apk\`** (${SIZE_MB}) — \`arm64-v8a\`, \`armeabi-v7a\`, \`x86_64\` সব ফোনের জন্য একটাই আল্ট্রা-লাইট APK।
+          - **SHA-256:** \`${SHA}\`
+
+          **অন্তর্ভুক্ত ফিচারসমূহ:**
+          - পঞ্চম শ্রেণির ৫টি ২০২৭ বই (বিজ্ঞান ১৩/১৩, বাংলা ২৩/২৩, BGS ১৬/১৬, English ২০/২০, গণিত ১০/১০) + নবম শ্রেণি (পদার্থ ও জীববিজ্ঞান নমুনা)
+          - পূর্ণ-নম্বর সৃজনশীল (ক–ঘ), MCQ কুইজ, টাইমড পরীক্ষা, ফ্ল্যাশকার্ড, শূন্যস্থান পূরণ, তুলনা ছক
+          - ইন্টার‍্যাক্টিভ SVG, 3D ল্যাব (Three.js), KaTeX, অফলাইন PDF রিডার, গ্লোবাল সার্চ, ডার্ক/সেপিয়া মোড ও বাংলা ভয়েস
+          - আল্ট্রা-মিনিমাল সাইজ: R8 minify + resource shrinking + \`bn/en\` resConfigs + ভেক্টর আইকন + জিরো নেটিভ \`.so\` ব্লাট
+          EOF
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" release-apks/ProjuktiBook-universal.apk release-apks/ProjuktiBook-universal.apk.sha256 --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes-file release-notes.md
+          else
+            gh release create "$TAG" \
+              release-apks/ProjuktiBook-universal.apk \
+              release-apks/ProjuktiBook-universal.apk.sha256 \
+              --title "$TITLE" \
+              --notes-file release-notes.md \
+              --latest
+          fi
