@@ -1,0 +1,481 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "Together, humans and trees can bring clean blue skies back! — A City Tree.",
+      "id": "en5-u17-bq1",
+      "intro_bn": "Date: 28 September 2027 | Dear Diary, Today was another tough day in the city. As a tree, I stood tall and tried my best to clean the air.",
+      "marks": 5,
+      "pdf_page": 101,
+      "points_bn": [
+        "1. The air around me was filled with black smoke and dirt from factories, buses, and cars.",
+        "2. My green leaves turned dusty and gray, and I could hear people coughing with asthma.",
+        "3. Still, I worked hard all day to absorb harmful gases and release fresh oxygen for everyone.",
+        "4. A little girl watered my roots and smiled at me—that made me feel hopeful!",
+        "5. I wish people would plant more trees, walk or ride bicycles for short trips, and protect our ozone layer."
+      ],
+      "prompt_bn": "4.1 Imagine you are a tree in a polluted city. Write a Diary entry about your day (মূল বই p.95–96)."
+    },
+    {
+      "conclusion_bn": "That is why I like football the most. (Closing Sentence)",
+      "id": "en5-u17-bq2",
+      "intro_bn": "I love playing football. (Topic Sentence)",
+      "marks": 5,
+      "pdf_page": 100,
+      "points_bn": [
+        "1. Football is a fun and exciting outdoor sport. (Supporting Sentence)",
+        "2. We get to run around the green field and kick the ball with friends.",
+        "3. Playing football teaches us teamwork, patience, and discipline. (Details)",
+        "4. We pass the ball to our teammates, and all the players try together to score goals."
+      ],
+      "prompt_bn": "3.1 Model Paragraph: 'My Favourite Sport' (মূল বই p.94 — সব ৪টি ধাপ অনুসরণ করে)।"
+    }
+  ],
+  "chapter_id": "en5-u17",
+  "chapter_number": 17,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Causes (কারণ)",
+        "Effects (ক্ষতি)",
+        "Solutions (সমাধান)"
+      ],
+      "id": "en5-u17-cmp1",
+      "pdf_page": 97,
+      "rows": [
+        [
+          "Smoke, dust, chemicals",
+          "Asthma, bronchitis (lung diseases)",
+          "Plant more trees (absorb gases, give O₂)"
+        ],
+        [
+          "Burning fossil fuels (coal, oil, gas)",
+          "Global warming (Earth heats up)",
+          "Walk or ride bicycles for short trips"
+        ],
+        [
+          "Factories, power plants, cars",
+          "Harm to the ozone layer",
+          "Save energy & work together"
+        ]
+      ],
+      "title_bn": "Air Pollution: Causes vs Effects vs Solutions (Unit 17 Summary)"
+    }
+  ],
+  "content_hash": "sha256:2027e5417f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e517c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u17-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 97,
+        "quote_bn": "global warming"
+      },
+      "stem_bn": "Factories, power plants, and cars burn coal, oil, and natural gas. This creates smoke that harms the ozone layer and causes global warming and asthma.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "Two diseases caused by breathing polluted air are **asthma** (হাঁপানি) and **bronchitis** (ব্রঙ্কাইটিস).",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Name two diseases caused by air pollution."
+        },
+        {
+          "answer_outline_bn": "**Fossil fuels** are natural fuels formed over millions of years, specifically **coal, oil, and natural gas**.\nBurning them in factories, power plants, and cars releases smoke and harmful gases into our air.",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "What are fossil fuels?"
+        },
+        {
+          "answer_outline_bn": "Three practical ways to reduce air pollution in our town (from the DAILY NEWS article):\n1. **Plant More Trees:** Trees absorb harmful gases, filter out dust and pollutants, and release clean oxygen.\n2. **Walk or Cycle:** Walking or riding bicycles for short distances saves fossil fuels and produces zero smoke.\n3. **Save Energy & Reduce Smoke:** Turn off unused lights/fans and encourage factories and vehicles to keep engines clean.",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Explain 3 ways to reduce air pollution in your town."
+        },
+        {
+          "answer_outline_bn": "A complete 4-part paragraph on **‘Clean Air’** following Activity 3.1:\n1. **Topic Sentence:** Clean air is essential for every living being on Earth.\n2. **Supporting Sentences:** We breathe air in and out every moment to stay alive and healthy.\n3. **Details:** If smoke, dust, and fossil fuel fumes dirty the air, people suffer from asthma and global warming rises. Planting trees and cycling keep our air fresh.\n4. **Closing Sentence:** Therefore, let us work together every day to protect the air we share.\nসঠিক ৪টি ধাপ মেনে লিখলে প্যারাগ্রাফে পূর্ণ নম্বর পাওয়া যায়।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write a 4-part paragraph on 'Clean Air' (Topic, Supporting, Detail, Closing)."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u17-fb1",
+      "items": [
+        {
+          "answer_bn": "coal",
+          "id": "en5-u17-fb1-1",
+          "pdf_page": 97,
+          "prompt_bn": "Fossil fuels are things like _____, oil, and natural gas."
+        },
+        {
+          "answer_bn": "asthma",
+          "id": "en5-u17-fb1-2",
+          "pdf_page": 97,
+          "prompt_bn": "Polluted air can cause diseases like _____ and bronchitis."
+        },
+        {
+          "answer_bn": "ozone layer",
+          "id": "en5-u17-fb1-3",
+          "pdf_page": 97,
+          "prompt_bn": "The _____ protects us from harmful rays of the Sun."
+        },
+        {
+          "answer_bn": "oxygen",
+          "id": "en5-u17-fb1-4",
+          "pdf_page": 98,
+          "prompt_bn": "Trees absorb harmful gases and release _____."
+        },
+        {
+          "answer_bn": "bicycles",
+          "id": "en5-u17-fb1-5",
+          "pdf_page": 98,
+          "prompt_bn": "We can walk or ride _____ for short distances."
+        }
+      ],
+      "pdf_page": 97,
+      "title_bn": "Fill in the Blanks: The Air We Share",
+      "word_bank": [
+        "coal",
+        "asthma",
+        "ozone layer",
+        "oxygen",
+        "bicycles"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5171e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মূল বই 2.1(1): ধোঁয়া, ধুলা ও রাসায়নিক মিশে বাতাস নোংরা হওয়া।",
+      "id": "en5-u17-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Breathing in and out",
+        "Mixture of smoke, dust and chemicals in air",
+        "Burning fossil fuels",
+        "Saving energy"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "2.1 (1) What is air pollution?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 98,
+        "quote_bn": "smoke, dust and chemicals"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 0,
+      "content_hash": "sha256:20272e5172e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মূল বই 2.1(2): কয়লা, তেল ও প্রাকৃতিক গ্যাস।",
+      "id": "en5-u17-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Coal, oil and natural gas",
+        "Ash and soot",
+        "Smoke and dust",
+        "Trees and plants"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "2.1 (2) What are fossil fuels?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 99,
+        "quote_bn": "coal, oil and natural gas"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5173e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মূল বই 2.1(3): হাঁপানি (asthma) ও ব্রঙ্কাইটিস হতে পারে।",
+      "id": "en5-u17-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Clean air",
+        "Asthma",
+        "Save energy",
+        "Recycle trash"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "2.1 (3) What can air pollution cause?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 99,
+        "quote_bn": "cause asthma"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5174e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মূল বই 2.1(4): বেশি করে গাছ লাগানো।",
+      "id": "en5-u17-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Burning more fuels",
+        "Planting trees",
+        "Breathing daily",
+        "Mixing smoke"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "2.1 (4) What is a great way of reducing air pollution?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 99,
+        "quote_bn": "planting trees"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5175e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মূল বই 2.1(5): গাছ ক্ষতিকর গ্যাস শোষণ করে ও অক্সিজেন ছাড়ে।",
+      "id": "en5-u17-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Cause pollution",
+        "Burn fossil fuels",
+        "Absorb harmful gases",
+        "Create smoke"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "2.1 (5) What is the role of trees in preventing air pollution?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 99,
+        "quote_bn": "absorb harmful gases"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 0,
+      "content_hash": "sha256:20272e5176e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "পত্রিকার তারিখ: Monday, September 27, 2027।",
+      "id": "en5-u17-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Monday, Sept 27, 2027",
+        "Sunday, July 12, 2026",
+        "Friday, April 19, 2027",
+        "Monday, Aug 1, 2027"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is the date of the DAILY NEWS article?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 97,
+        "quote_bn": "Monday, September 27, 2027"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5177e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ওজোন স্তর (ozone layer) সূর্যের ক্ষতিকর রশ্মি থেকে রক্ষা করে।",
+      "id": "en5-u17-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Cloud layer",
+        "Ozone layer",
+        "Dust layer",
+        "Smoke layer"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which layer protects us from the harmful rays of the Sun?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 97,
+        "quote_bn": "ozone layer"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "Smoke, dust, chemicals, and burning fossil fuels (coal, oil, natural gas) in factories, power plants, and cars cause air pollution.",
+      "id": "en5-u17-sq1",
+      "marks": 2,
+      "pdf_page": 97,
+      "prompt_bn": "What causes air pollution according to the newspaper article?"
+    },
+    {
+      "answer_bn": "Global warming means a gradual rise in the Earth's temperature over time caused by air pollution.",
+      "id": "en5-u17-sq2",
+      "marks": 2,
+      "pdf_page": 97,
+      "prompt_bn": "What is global warming?"
+    },
+    {
+      "answer_bn": "The ozone layer is part of the atmosphere that protects us from the harmful rays of the Sun.",
+      "id": "en5-u17-sq3",
+      "marks": 2,
+      "pdf_page": 97,
+      "prompt_bn": "How does the ozone layer help us?"
+    },
+    {
+      "answer_bn": "Trees absorb harmful gases, filter out pollutants, and release clean oxygen into the air.",
+      "id": "en5-u17-sq4",
+      "marks": 2,
+      "pdf_page": 98,
+      "prompt_bn": "How do trees help clean the air?"
+    },
+    {
+      "answer_bn": "Walking and cycling do not require fossil fuels, so they produce no smoke and keep the air clean.",
+      "id": "en5-u17-sq5",
+      "marks": 2,
+      "pdf_page": 98,
+      "prompt_bn": "Why should we walk or ride bicycles for short distances?"
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.1 Full Newspaper Article: DAILY NEWS (Monday, September 27, 2027 — p.91–92)",
+      "pdf_page": 97,
+      "points_bn": [
+        "Air is all around us. We breathe air in and out every day. We cannot live without air. But sometimes the air gets dirty — this is called **air pollution**.",
+        "**Smoke, dust, and chemicals** cause air pollution. Burning **fossil fuels** is one of the main causes. Fossil fuels are **coal, oil, and natural gas**. **Factories, power plants, and cars** use fuel to make energy, creating smoke and harmful gases.",
+        "Breathing polluted air causes diseases like **asthma** and **bronchitis**. Air pollution leads to **global warming** (gradual rise in the Earth's temperature over time) and harms the **ozone layer** (which protects us from harmful rays of the Sun).",
+        "How to reduce air pollution: **Planting trees** is a great way! Trees **absorb harmful gases** and **release oxygen**, and filter out pollutants. We can also **walk or ride bicycles** for short distances because they do not require fossil fuels. Remember, every effort helps!"
+      ]
+    },
+    {
+      "heading_bn": "3.1 Paragraph Writing Steps (প্যারাগ্রাফ লেখার ৪টি ধাপ — p.94)",
+      "pdf_page": 100,
+      "points_bn": [
+        "Step 1 — **Topic Sentence** (মূল বাক্য): I love playing football.",
+        "Step 2 — **Supporting Sentences** (সহায়ক বাক্য): Football is a fun sport. We get to run around and kick a ball.",
+        "Step 3 — **Details** (বিস্তারিত): Playing football is teamwork. We pass the ball to our teammates. All the players try to score goals.",
+        "Step 4 — **Closing Sentence** (সমাপ্তি বাক্য): That is why I like football the most."
+      ]
+    }
+  ],
+  "title_bn": "Unit 17: The Air We Share (যে বাতাসে আমরা শ্বাস নিই — বায়ু দূষণ)",
+  "title_en": "Unit 17: The Air We Share",
+  "visuals": [
+    {
+      "description_bn": "Unit 17-এর বায়ু দূষণ রোধের উপায়গুলো অনুশীলন করো।",
+      "id": "en5-vis-air",
+      "kind": "svg-pollution-shield",
+      "pdf_page": 97,
+      "title_bn": "The Air We Share — Pollution Shield (বায়ু সুরক্ষা)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "We breathe air every day.",
+      "id": "en5-u17-v1",
+      "meaning_bn": "শ্বাস নেওয়া ও ছাড়া",
+      "pdf_page": 97,
+      "word_bn": "breathe"
+    },
+    {
+      "example_bn": "Dirty air is called air pollution.",
+      "id": "en5-u17-v2",
+      "meaning_bn": "বায়ু দূষণ",
+      "pdf_page": 97,
+      "word_bn": "air pollution"
+    },
+    {
+      "example_bn": "Burning fossil fuels pollutes air.",
+      "id": "en5-u17-v3",
+      "meaning_bn": "জীবাশ্ম জ্বালানি (কয়লা, তেল, গ্যাস)",
+      "pdf_page": 97,
+      "word_bn": "fossil fuels"
+    },
+    {
+      "example_bn": "Factories, power plants, and cars.",
+      "id": "en5-u17-v4",
+      "meaning_bn": "বিদ্যুৎকেন্দ্র",
+      "pdf_page": 97,
+      "word_bn": "power plants"
+    },
+    {
+      "example_bn": "Causes diseases like asthma.",
+      "id": "en5-u17-v5",
+      "meaning_bn": "হাঁপানি / ব্রঙ্কাইটিস (শ্বাসকষ্টজনিত রোগ)",
+      "pdf_page": 97,
+      "word_bn": "asthma / bronchitis"
+    },
+    {
+      "example_bn": "Gradual rise in Earth's temperature.",
+      "id": "en5-u17-v6",
+      "meaning_bn": "বৈশ্বিক উষ্ণায়ন",
+      "pdf_page": 97,
+      "word_bn": "global warming"
+    },
+    {
+      "example_bn": "Protects us from harmful sun rays.",
+      "id": "en5-u17-v7",
+      "meaning_bn": "ওজোন স্তর",
+      "pdf_page": 97,
+      "word_bn": "ozone layer"
+    },
+    {
+      "example_bn": "Trees absorb harmful gases.",
+      "id": "en5-u17-v8",
+      "meaning_bn": "শোষণ করা",
+      "pdf_page": 98,
+      "word_bn": "absorb"
+    },
+    {
+      "example_bn": "Trees release oxygen.",
+      "id": "en5-u17-v9",
+      "meaning_bn": "ছেড়ে দেওয়া / নির্গত করা",
+      "pdf_page": 98,
+      "word_bn": "release"
+    },
+    {
+      "example_bn": "Filter out harmful pollutants.",
+      "id": "en5-u17-v10",
+      "meaning_bn": "দূষক পদার্থ",
+      "pdf_page": 98,
+      "word_bn": "pollutants"
+    },
+    {
+      "example_bn": "A gradual rise in temperature.",
+      "id": "en5-u17-v11",
+      "meaning_bn": "ধীরে ধীরে / ক্রমাগত",
+      "pdf_page": 97,
+      "word_bn": "gradual"
+    },
+    {
+      "example_bn": "Write a diary as a tree.",
+      "id": "en5-u17-v12",
+      "meaning_bn": "দিনলিপি / ডায়েরি",
+      "pdf_page": 101,
+      "word_bn": "diary"
+    }
+  ]
+}

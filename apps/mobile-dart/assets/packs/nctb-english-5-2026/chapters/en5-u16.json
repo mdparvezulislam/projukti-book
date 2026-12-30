@@ -1,0 +1,504 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "True friendship and love mean giving care back, not just taking.",
+      "id": "en5-u16-bq1",
+      "intro_bn": "'The Giving Tree' is a touching story about selfless love and how trees give us everything without asking for anything back.",
+      "marks": 5,
+      "pdf_page": 91,
+      "points_bn": [
+        "1. In childhood, the boy played in the tree's shade and wore leaf crowns happily.",
+        "2. As he grew up, he kept taking: apples for money, branches for a house, and the trunk for a boat.",
+        "3. By the end, the loving tree became only an old stump, yet still gave him a place to rest.",
+        "4. In real life, trees give us oxygen, fruits, shade, wood, and protect us from storms.",
+        "5. We must never be selfish like the boy—we should protect trees and plant more every year."
+      ],
+      "prompt_bn": "Write the moral & summary of 'The Giving Tree' and explain why we must be grateful to trees (5 sentences + Bangla)."
+    }
+  ],
+  "chapter_id": "en5-u16",
+  "chapter_number": 16,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "WH-Word",
+        "Used For (কী জানতে?)",
+        "Textbook Example"
+      ],
+      "id": "en5-u16-cmp1",
+      "pdf_page": 93,
+      "rows": [
+        [
+          "Who (কে)",
+          "People (ব্যক্তি)",
+          "Who is your best friend?"
+        ],
+        [
+          "What (কী)",
+          "Things / activities",
+          "What is your favourite book?"
+        ],
+        [
+          "When (কখন)",
+          "Time (সময়)",
+          "When is your birthday?"
+        ],
+        [
+          "Where (কোথায়)",
+          "Places (স্থান)",
+          "Where do you live?"
+        ],
+        [
+          "Why (কেন)",
+          "Reason (কারণ)",
+          "Why do you like ice cream?"
+        ],
+        [
+          "Which (কোনটি)",
+          "Choice from options",
+          "Which colour do you prefer, red or blue?"
+        ],
+        [
+          "Whose (কার)",
+          "Ownership (মালিকানা)",
+          "Whose book is this?"
+        ],
+        [
+          "Whom (কাকে)",
+          "Person (object)",
+          "Whom did you give the book?"
+        ],
+        [
+          "How (কীভাবে/কত)",
+          "Manner / quantity / quality",
+          "How many pencils do you want?"
+        ]
+      ],
+      "title_bn": "All 9 WH-Words Complete Guide (3.1 — সম্পূর্ণ ছক, p.87)"
+    }
+  ],
+  "content_hash": "sha256:2027e5416f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e516c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u16-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 91,
+        "quote_bn": "just an old stump"
+      },
+      "stem_bn": "'My apples are gone, my branches are gone, my trunk is gone. I am just an old stump.' — 'Just a quiet place to sit and rest.'",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "By the end of the story, the tree was left as just an **old stump** (একটি পুরনো গাছের গোড়া).",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What was left of the tree at the end?"
+        },
+        {
+          "answer_outline_bn": "Correction of the False statement (Activity 2.1 d):\n• False: *The tree gave the boy money.*\n• **Correct:** The tree had **no money**; she gave the boy her **apples** to sell in the city for money.",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Correct the false statement: 'The tree gave the boy money.'"
+        },
+        {
+          "answer_outline_bn": "Correct WH-questions formed from the three statements (Activity 3.1.1):\n1. *He made **a boat**.* → **What did he make?** (বস্তু জানতে *What*)\n2. *She felt happy **helping him**.* → **How did she feel happy?** (পদ্ধতি জানতে *How*)\n3. *He came back **after a long time**.* → **When did he come back?** (সময় জানতে *When*)",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Form WH-questions for: (i) He made a boat. (ii) She felt happy helping him. (iii) He came back after a long time."
+        },
+        {
+          "answer_outline_bn": "Four ways we should care for and protect real trees around us:\n1. **Stop Careless Cutting:** Never cut down trees needlessly—unlike the boy who took everything until only a stump remained.\n2. **Plant More Trees:** Plant fruit, flower, and shade trees in our yard, school, and roadsides every rainy season.\n3. **Water & Protect:** Water young saplings regularly and put fences around them so animals don't eat them.\n4. **Be Grateful:** Remember trees give us oxygen, fruits, shade, wood, and protect us from cyclones and floods.\nগাছ আমাদের নিঃস্বার্থ বন্ধু—তাদের রক্ষা করা মানেই আমাদের নিজেদের ভবিষ্যৎ বাঁচানো।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "How should we treat real trees around us? Write 4 points."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u16-fb1",
+      "items": [
+        {
+          "answer_bn": "crowns",
+          "id": "en5-u16-fb1-1",
+          "pdf_page": 89,
+          "prompt_bn": "As a child, the boy made leaves into _____."
+        },
+        {
+          "answer_bn": "apples",
+          "id": "en5-u16-fb1-2",
+          "pdf_page": 89,
+          "prompt_bn": "He sold the tree's _____ in the city for money."
+        },
+        {
+          "answer_bn": "branches",
+          "id": "en5-u16-fb1-3",
+          "pdf_page": 90,
+          "prompt_bn": "He cut off her _____ to build a house."
+        },
+        {
+          "answer_bn": "trunk",
+          "id": "en5-u16-fb1-4",
+          "pdf_page": 91,
+          "prompt_bn": "He cut down her _____ to make a boat."
+        },
+        {
+          "answer_bn": "stump",
+          "id": "en5-u16-fb1-5",
+          "pdf_page": 91,
+          "prompt_bn": "At last, the tree was just an old _____ for him to rest."
+        }
+      ],
+      "pdf_page": 91,
+      "title_bn": "What Did the Boy Take? (Fill in the Blanks)",
+      "word_bank": [
+        "crowns",
+        "apples",
+        "branches",
+        "trunk",
+        "stump"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5161e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "গল্পের শেষে আছে: [Adapted from Shel Silverstein]।",
+      "id": "en5-u16-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Robert Frost",
+        "Shel Silverstein",
+        "Margaret Wise Brown",
+        "Sukumar Roy"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who wrote/inspired the story 'The Giving Tree'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 91,
+        "quote_bn": "Adapted from Shel Silverstein"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5162e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "পাতা দিয়ে মুকুট (crowns) বানিয়ে সে বনের রাজা সেজে খেলত।",
+      "id": "en5-u16-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "A boat",
+        "Crowns",
+        "A house",
+        "Money"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did the boy make with the tree's leaves?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 89,
+        "quote_bn": "make them into crowns"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5163e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ঘর বানাতে সে গাছের ডালপালা (branches) কেটে নিয়েছিল।",
+      "id": "en5-u16-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Apples",
+        "Leaves",
+        "Branches",
+        "Roots"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did the boy take to build a house?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 90,
+        "quote_bn": "cut off my branches and build a house"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5164e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "গাছের কাণ্ড কেটে সে একটি নৌকা (boat) বানিয়েছিল।",
+      "id": "en5-u16-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Furniture",
+        "A boat",
+        "A bridge",
+        "A shop"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did the boy make from the tree's trunk?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 91,
+        "quote_bn": "cut down my trunk and made a boat"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5165e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "মালিকানা জানতে Whose বসে (যেমন: Whose book is this?)।",
+      "id": "en5-u16-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Who",
+        "Whom",
+        "Whose",
+        "Which"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which WH-word asks about OWNERSHIP (মালিকানা)?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 93,
+        "quote_bn": "Whose ... ownership"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5166e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "'in the city' একটি স্থান → তাই Where দিয়ে প্রশ্ন হবে।",
+      "id": "en5-u16-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "When did the boy sell?",
+        "Where did the boy sell the apples?",
+        "Who sold the apples?",
+        "Why did he sell?"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Make a WH-question for: 'The boy sold the apples *in the city*.'",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 94,
+        "quote_bn": "in the city"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5167e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "গল্পে লেখা আছে: 'And the tree was happy, but not really.'",
+      "id": "en5-u16-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Yes, totally",
+        "No — 'but not really'",
+        "She didn't care",
+        "She gave more apples"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Was the tree really happy when the boy took her trunk for a boat?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 91,
+        "quote_bn": "happy, but not really"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "The boy took her leaves (crowns), apples (money), branches (house), trunk (boat), and finally sat on her stump to rest.",
+      "id": "en5-u16-sq1",
+      "marks": 2,
+      "pdf_page": 92,
+      "prompt_bn": "2.2 a. What things did the boy take from the tree?"
+    },
+    {
+      "answer_bn": "At first she was happy giving leaves, apples, and branches. When he cut down her trunk for a boat, she was 'happy, but not really'.",
+      "id": "en5-u16-sq2",
+      "marks": 2,
+      "pdf_page": 92,
+      "prompt_bn": "2.2 b. Was the tree really happy when the boy took her things?"
+    },
+    {
+      "answer_bn": "No, he never gave anything back; he only kept taking until the end when he simply sat and rested with her.",
+      "id": "en5-u16-sq3",
+      "marks": 2,
+      "pdf_page": 92,
+      "prompt_bn": "2.2 c. Did the boy give anything to the tree?"
+    },
+    {
+      "answer_bn": "Yes! Even as an old stump, she offered him a quiet place to sit down and rest.",
+      "id": "en5-u16-sq4",
+      "marks": 2,
+      "pdf_page": 92,
+      "prompt_bn": "2.2 d. Could the tree help the boy when it was just a stump?"
+    },
+    {
+      "answer_bn": "We learn about selfless love and gratitude—and that we must love, protect, and care for trees instead of cutting them endlessly.",
+      "id": "en5-u16-sq5",
+      "marks": 2,
+      "pdf_page": 92,
+      "prompt_bn": "2.2 e. What do we learn from the story?"
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.2 Full Story: The Giving Tree — ৫টি ধাপ (সম্পূর্ণ গল্প ও বাংলা — p.83–85)",
+      "pdf_page": 89,
+      "points_bn": [
+        "Stage 1 (Childhood): Once there was a tree and she loved a little boy. Every day the boy gathered **leaves** and made them into **crowns**, playing as **king of the forest**. He climbed her trunk, swung from her branches, and slept in her **shade**. And the tree was happy.",
+        "Stage 2 (Apples → Money): The boy grew older: 'I am too big to climb and play. I want some **money**.' The tree said: 'Take my **apples**, Boy, and sell them in the city.' So he gathered her apples. And the tree was happy.",
+        "Stage 3 (Branches → House): After a long time, he came back: 'I am too busy to climb. I want a **house** to keep me warm.' The tree said: 'Cut off my **branches** and build a house.' So he carried them away. And the tree was happy.",
+        "Stage 4 (Trunk → Boat): Later he came back: 'I am too old and sad to play. I want a **boat** that will take me far away.' The tree said: 'Cut down my **trunk** and make a boat.' And the tree was happy, **but not really**.",
+        "Stage 5 (Old Stump → Rest): At last the boy returned tired and old. 'I am just an **old stump**,' said the tree. 'I have nothing left.' The boy said: 'Just a quiet place to **sit and rest**.' 'Come, Boy. Sit down and rest.' And the boy did. And the tree was happy. [Adapted from **Shel Silverstein**]"
+      ]
+    },
+    {
+      "heading_bn": "2.1 ALL 10 True/False Solved (p.86) & 3.1 WH-Questions (p.87–89)",
+      "pdf_page": 92,
+      "points_bn": [
+        "2.1 True/False: (a) **False** — The tree LOVED the little boy. | (b) **True** | (c) **True** | (d) **False** — The tree had no money; she gave **apples** to sell. | (e) **True** | (f) **False** — He made a **boat**, not furniture. | (g) **True** | (h) **True** | (i) **False** — She was just an old stump with nothing left. | (j) **True**।",
+        "3.1.1 Statements → WH-Questions (p.88): b. He would sleep *in her shade* → **Where** would he sleep? | c. *in the city* → **Where** did the boy sell the apples? | d. *helping the boy* → **How** did the tree feel happy? | e. *a boat* → **What** did the boy make? | f. *because he grew up* → **Why** could the boy not climb the tree? | g. *after a long time* → **When** did the boy come back to the tree?",
+        "3.1.2 Table Questions: Who loved the tree? | Where did the boy sleep in her shade? | Where did the boy build his house? | Did the tree give the boy anything? | What did the boy make? | Where/How did the boy sell the apples?"
+      ]
+    }
+  ],
+  "title_bn": "Unit 16: The Giving Tree (দানশীল গাছ — Shel Silverstein)",
+  "title_en": "Unit 16: The Giving Tree",
+  "visuals": [
+    {
+      "description_bn": "ধাপে ধাপে ইংরেজি গল্প ও বাংলা অনুবাদ সাজিয়ে শেখো।",
+      "id": "en5-vis-story",
+      "kind": "svg-eng-story-sequencer",
+      "pdf_page": 112,
+      "title_bn": "Story Builder: Sequence & Plot (গল্প সাজানো ল্যাব)"
+    },
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Gather leaves and make crowns.",
+      "id": "en5-u16-v1",
+      "meaning_bn": "সংগ্রহ করা / কুড়ানো",
+      "pdf_page": 89,
+      "word_bn": "gather"
+    },
+    {
+      "example_bn": "Playing as king of the forest.",
+      "id": "en5-u16-v2",
+      "meaning_bn": "মুকুট",
+      "pdf_page": 89,
+      "word_bn": "crown"
+    },
+    {
+      "example_bn": "Climb up her trunk.",
+      "id": "en5-u16-v3",
+      "meaning_bn": "গাছের কাণ্ড / গুঁড়ি",
+      "pdf_page": 89,
+      "word_bn": "trunk"
+    },
+    {
+      "example_bn": "Sleep in her shade.",
+      "id": "en5-u16-v4",
+      "meaning_bn": "ছায়া",
+      "pdf_page": 89,
+      "word_bn": "shade"
+    },
+    {
+      "example_bn": "Sell apples in the city.",
+      "id": "en5-u16-v5",
+      "meaning_bn": "বিক্রি করা",
+      "pdf_page": 89,
+      "word_bn": "sell"
+    },
+    {
+      "example_bn": "Cut off my branches.",
+      "id": "en5-u16-v6",
+      "meaning_bn": "ডালপালা",
+      "pdf_page": 90,
+      "word_bn": "branches"
+    },
+    {
+      "example_bn": "'Come, Boy,' she whispered.",
+      "id": "en5-u16-v7",
+      "meaning_bn": "ফিসফিস করে বলল",
+      "pdf_page": 90,
+      "word_bn": "whispered"
+    },
+    {
+      "example_bn": "Made a boat to sail away.",
+      "id": "en5-u16-v8",
+      "meaning_bn": "নৌকায় ভেসে দূরে যাওয়া",
+      "pdf_page": 91,
+      "word_bn": "sail away"
+    },
+    {
+      "example_bn": "I am just an old stump.",
+      "id": "en5-u16-v9",
+      "meaning_bn": "কাটা গাছের গোড়া",
+      "pdf_page": 91,
+      "word_bn": "stump"
+    },
+    {
+      "example_bn": "A quiet place to sit and rest.",
+      "id": "en5-u16-v10",
+      "meaning_bn": "শান্ত",
+      "pdf_page": 91,
+      "word_bn": "quiet"
+    },
+    {
+      "example_bn": "The tree gave selflessly.",
+      "id": "en5-u16-v11",
+      "meaning_bn": "নিঃস্বার্থ",
+      "pdf_page": 92,
+      "word_bn": "selfless"
+    },
+    {
+      "example_bn": "Whose book is this?",
+      "id": "en5-u16-v12",
+      "meaning_bn": "মালিকানা (Whose)",
+      "pdf_page": 93,
+      "word_bn": "ownership"
+    }
+  ]
+}

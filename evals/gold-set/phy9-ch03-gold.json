@@ -1,0 +1,18 @@
+{
+  "dataset_id": "phy9-2026-ch03-gold",
+  "version": "1.0.0",
+  "source": "phase0-pilot-seed (augment with ShihabReza/nctb-qa NCTBench + teacher sign-off)",
+  "chapter_id": "phy9-2026-ch03",
+  "items": [
+    { "id": "gold-01", "topic": "inertia", "expected_answer_index": 1, "expected_answer_text_bn": "ভর", "expected_page": 1, "keywords_bn": ["জড়তা", "ভর"] },
+    { "id": "gold-02", "topic": "newton-second-law", "expected_answer_index": 1, "expected_answer_text_bn": "4 m/s²", "expected_page": 2, "keywords_bn": ["5 kg", "20 N", "ত্বরণ"] },
+    { "id": "gold-03", "topic": "momentum-unit", "expected_answer_index": 2, "expected_answer_text_bn": "kg·m/s", "expected_page": 2, "keywords_bn": ["ভরবেগ", "SI একক"] },
+    { "id": "gold-04", "topic": "newton-third-law", "expected_answer_index": 1, "expected_answer_text_bn": "ভিন্ন দুটি বস্তুর ওপর সমান ও বিপরীতভাবে কাজ করে", "expected_page": 3, "keywords_bn": ["তৃতীয় সূত্র", "ক্রিয়া", "প্রতিক্রিয়া"] },
+    { "id": "gold-05", "topic": "friction-types", "expected_answer_index": 2, "expected_answer_text_bn": "আবর্ত ঘর্ষণ", "expected_page": 4, "keywords_bn": ["ঘর্ষণ", "সবচেয়ে কম"] },
+    { "id": "gold-06", "topic": "friction-calc", "expected_answer_index": 1, "expected_answer_text_bn": "4.9 N", "expected_page": 4, "keywords_bn": ["2 kg", "0.25", "ঘর্ষণ বল"] },
+    { "id": "gold-07", "topic": "projectile-range", "expected_answer_index": 1, "expected_answer_text_bn": "45°", "expected_page": 5, "keywords_bn": ["পাল্লা", "সর্বোচ্চ", "কোণ"] },
+    { "id": "gold-08", "topic": "impulse", "expected_answer_index": 1, "expected_answer_text_bn": "5 N·s", "expected_page": 5, "keywords_bn": ["10 N", "0.5 s", "ঘাত"] },
+    { "id": "gold-09", "topic": "momentum-conservation", "expected_answer_index": 1, "expected_answer_text_bn": "2 m/s", "expected_page": 3, "keywords_bn": ["4 kg", "3 m/s", "2 kg", "মিলিত বেগ"] },
+    { "id": "gold-10", "topic": "inertia-motion", "expected_answer_index": 1, "expected_answer_text_bn": "গতি জড়তার কারণে", "expected_page": 1, "keywords_bn": ["চলন্ত বাস", "ব্রেক", "ঝুঁকে"] }
+  ]
+}

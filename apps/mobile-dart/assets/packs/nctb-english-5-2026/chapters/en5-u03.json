@@ -1,0 +1,557 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "Good manners and gentle speech make everyone love and respect us. — ভদ্র আচরণ ও মিষ্টি কথা আমাদের সবার প্রিয় করে তোলে।",
+      "id": "en5-u03-bq1",
+      "intro_bn": "Imperative sentences help us speak politely and follow good manners every day. — Imperative বাক্য আমাদের প্রতিদিন ভদ্রভাবে কথা বলতে ও ভালো আচরণ করতে শেখায়।",
+      "marks": 5,
+      "pdf_page": 20,
+      "points_bn": [
+        "1. Be quiet when someone is sleeping or studying. (কেউ ঘুমালে বা পড়লে চুপ থাকো।)",
+        "2. Please listen carefully to your teacher in class. (ক্লাসে শিক্ষকের কথা মনোযোগ দিয়ে শোনো।)",
+        "3. Always wash your hands before eating and drink slowly. (খাওয়ার আগে হাত ধোও এবং ধীরে পান করো।)",
+        "4. Keep your room and study desk clean. (তোমার ঘর ও পড়ার টেবিল পরিষ্কার রাখো।)",
+        "5. Let's help our younger brothers and sisters politely. (চলো ছোট ভাইবোনদের ভদ্রভাবে সাহায্য করি।)"
+      ],
+      "prompt_bn": "Write 5 polite imperative sentences you should follow inside your classroom and home (with Bangla meaning)."
+    },
+    {
+      "conclusion_bn": "Working together keeps our school clean and healthy. — একসাথে কাজ করলে স্কুল পরিষ্কার ও সুস্থ থাকে।",
+      "id": "en5-u03-bq2",
+      "intro_bn": "Using 'Please' and 'Let's' makes teamwork easy and fun. — 'Please' ও 'Let's' ব্যবহার করলে দলগত কাজ সহজ ও মজার হয়।",
+      "marks": 5,
+      "pdf_page": 20,
+      "points_bn": [
+        "A: Look, the classroom floor is very dirty today! (দেখো, আজ শ্রেণিকক্ষের মেঝে খুব নোংরা!)",
+        "B: Yes. Let's clean it before the teacher comes. (হ্যাঁ, শিক্ষক আসার আগে চলো পরিষ্কার করি।)",
+        "A: Please bring the broom from the corner. (দয়া করে কোণা থেকে ঝাড়ুটা নিয়ে এসো।)",
+        "B: Sure! Don't forget to throw the waste into the dustbin. (নিশ্চয়ই! ময়লাটা ডাস্টবিনে ফেলতে ভুলো না।)",
+        "A: Done! Now our classroom looks bright and clean. (হয়ে গেছে! এখন আমাদের ক্লাসরুম ঝকঝকে পরিষ্কার।)"
+      ],
+      "prompt_bn": "Write a short dialogue between two friends cleaning their dirty classroom (with Bangla)."
+    }
+  ],
+  "chapter_id": "en5-u03",
+  "chapter_number": 3,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Type (ধরন)",
+        "Example from Unit 3",
+        "অর্থ"
+      ],
+      "id": "en5-u03-cmp1",
+      "pdf_page": 20,
+      "rows": [
+        [
+          "Command (আদেশ)",
+          "Don't make a noise. / Turn on the light.",
+          "গোলমাল কোরো না। / বাতি জ্বালাও।"
+        ],
+        [
+          "Instruction (নির্দেশ)",
+          "Listen carefully. / Write your name.",
+          "মনোযোগ দিয়ে শোনো। / তোমার নাম লেখো।"
+        ],
+        [
+          "Request (অনুরোধ)",
+          "Please keep silent. / Kindly close the window.",
+          "দয়া করে চুপ থাকো। / জানালাটা বন্ধ করো।"
+        ],
+        [
+          "Suggestion / Permission",
+          "Let's clean it first. / Let me recite.",
+          "চলো আগে পরিষ্কার করি। / আমাকে আবৃত্তি করতে দাও।"
+        ]
+      ],
+      "title_bn": "4 Types of Imperative Sentences (৪ ধরনের Imperative বাক্য — p.14)"
+    },
+    {
+      "headers": [
+        "Column A",
+        "Column B (Opposite)",
+        "অর্থ"
+      ],
+      "id": "en5-u03-cmp2",
+      "pdf_page": 19,
+      "rows": [
+        [
+          "dark",
+          "light",
+          "অন্ধকার ↔ আলো"
+        ],
+        [
+          "weak",
+          "strong",
+          "দুর্বল ↔ শক্তিশালী"
+        ],
+        [
+          "near",
+          "far",
+          "কাছে ↔ দূরে"
+        ],
+        [
+          "clean",
+          "dirty",
+          "পরিষ্কার ↔ নোংরা"
+        ],
+        [
+          "warm",
+          "cold",
+          "উষ্ণ ↔ ঠান্ডা"
+        ],
+        [
+          "quiet",
+          "loud",
+          "শান্ত ↔ উচ্চস্বর"
+        ]
+      ],
+      "title_bn": "Antonyms Table (2.1 — ৬ জোড়া বিপরীত শব্দ, p.13)"
+    }
+  ],
+  "content_hash": "sha256:2027e5403f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e503c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u03-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 18,
+        "quote_bn": "Be quiet, please."
+      },
+      "stem_bn": "Erhan visited Rayan's house to play carrom. Rayan asked him to keep his voice low because his little sister was sleeping. It was dark and the carrom board was dirty, so they turned on the light and cleaned it.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The antonym (opposite word) of **dirty** is **clean** (নোংরা ↔ পরিষ্কার)।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Write the antonym of 'dirty'."
+        },
+        {
+          "answer_outline_bn": "Speaking softly near a sleeping person shows kindness and good manners.\nLoud voices can wake them up suddenly and disturb their rest—just as Rayan's little sister needed quiet sleep in the next room.",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Why should we speak softly near a sleeping person?"
+        },
+        {
+          "answer_outline_bn": "Three polite imperative sentences Rayan used in the conversation:\n1. **“Be quiet, please.”** — A polite request asking Erhan to stop shouting.\n2. **“Please keep your voice low.”** — An instruction to speak gently while playing.\n3. **“Please drink slowly.”** / **“Let's clean it first.”** — Polite advice and a helpful suggestion before playing carrom.\nআদেশ, অনুরোধ, নির্দেশ বা পরামর্শ বোঝাতে verb দিয়ে শুরু হওয়া বাক্যই Imperative Sentence।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Write 3 imperative sentences Rayan used in the dialogue."
+        },
+        {
+          "answer_outline_bn": "Classification of the four imperative sentences according to Activity 3.1:\n1. **Switch on the light.** → **Command (আদেশ):** A direct order telling someone to do an action.\n2. **Please help me.** → **Request (অনুরোধ):** Uses the polite word *please* to ask for help.\n3. **Let's play carrom.** → **Suggestion (পরামর্শ/প্রস্তাব):** Starts with *Let's* to invite someone to act together.\n4. **Write your name.** → **Instruction (নির্দেশ):** Guides someone clearly on what step to follow.\nপ্রতিটি ধরন ভিন্ন ভাব প্রকাশ করে—তাই পরিস্থিতি বুঝে ভদ্রভাবে ব্যবহার করা উচিত।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Classify: (i) Switch on the light. (ii) Please help me. (iii) Let's play carrom. (iv) Write your name."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u03-fb1",
+      "items": [
+        {
+          "answer_bn": "warm",
+          "id": "en5-u03-fb1-1",
+          "pdf_page": 18,
+          "prompt_bn": "Erhan did not want cold water; he preferred _____ water."
+        },
+        {
+          "answer_bn": "start",
+          "id": "en5-u03-fb1-2",
+          "pdf_page": 19,
+          "prompt_bn": "Opposite of 'Stop writing' is '_____ writing'."
+        },
+        {
+          "answer_bn": "slowly",
+          "id": "en5-u03-fb1-3",
+          "pdf_page": 19,
+          "prompt_bn": "Opposite of 'He writes quickly' is 'He writes _____'."
+        },
+        {
+          "answer_bn": "clean",
+          "id": "en5-u03-fb1-4",
+          "pdf_page": 19,
+          "prompt_bn": "The carrom board was dirty, so they decided to _____ it."
+        },
+        {
+          "answer_bn": "unhappy",
+          "id": "en5-u03-fb1-5",
+          "pdf_page": 19,
+          "prompt_bn": "Opposite of 'happy' is '_____'."
+        }
+      ],
+      "pdf_page": 19,
+      "title_bn": "Fill in the Blanks with Antonyms (বিপরীত শব্দ বসাও)",
+      "word_bank": [
+        "warm",
+        "start",
+        "slowly",
+        "unhappy",
+        "clean"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5031e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "পাশের ঘরে রায়ানের ছোট বোন ঘুমাচ্ছিল।",
+      "id": "en5-u03-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "He is angry",
+        "His little sister is sleeping",
+        "His mother is cooking",
+        "TV is on"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Why does Rayan ask Erhan to keep his voice low?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 18,
+        "quote_bn": "little sister is sleeping"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5032e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "এরহান জিজ্ঞেস করে: Can we play carrom?",
+      "id": "en5-u03-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Chess",
+        "Ludo",
+        "Carrom",
+        "Cricket"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What game do Erhan and Rayan decide to play?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 18,
+        "quote_bn": "Can we play carrom?"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5033e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ক্যারম বোর্ডটা বইয়ের তাকের পাশে (beside the bookshelf) ছিল।",
+      "id": "en5-u03-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Under the bed",
+        "Beside the bookshelf",
+        "In the kitchen",
+        "On the roof"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Where was the carrom board kept?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 18,
+        "quote_bn": "beside the bookshelf"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5034e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "quiet (শান্ত)-এর বিপরীত শব্দ loud (উচ্চস্বর)।",
+      "id": "en5-u03-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "soft",
+        "calm",
+        "loud",
+        "dark"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which word is the antonym (opposite) of 'quiet'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 19,
+        "quote_bn": "quiet / loud"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5035e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "অনুরোধ/আদেশ বোঝাতে Imperative sentence ব্যবহৃত হয়।",
+      "id": "en5-u03-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Interrogative",
+        "Imperative",
+        "Exclamatory",
+        "Negative"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What kind of sentence is 'Be quiet, please'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 20,
+        "quote_bn": "Be quiet, please."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5036e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "Let's দিয়ে শুরু হওয়া বাক্য প্রস্তাব/পরামর্শ বোঝায়।",
+      "id": "en5-u03-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Write your name.",
+        "Let's play together.",
+        "Open your book.",
+        "Switch on the light."
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which one is a suggestion (পরামর্শ)?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 20,
+        "quote_bn": "Let's play together."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5037e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "এরহান বলেছিল: I prefer warm water।",
+      "id": "en5-u03-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Iced water",
+        "Cold water",
+        "Warm water",
+        "Salty water"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which water does Erhan prefer?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 18,
+        "quote_bn": "I prefer warm water."
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "Please help me carry my bag. / Could you kindly help me carry my bag? — দয়া করে আমার ব্যাগটি বহন করতে সাহায্য করো।",
+      "id": "en5-u03-sq1",
+      "marks": 2,
+      "pdf_page": 21,
+      "prompt_bn": "4.1 b. You are asking your classmate to help carry your bag. Write an imperative sentence."
+    },
+    {
+      "answer_bn": "Clean the board, please. — দয়া করে বোর্ডটা পরিষ্কার করো।",
+      "id": "en5-u03-sq2",
+      "marks": 2,
+      "pdf_page": 21,
+      "prompt_bn": "4.1 c. You want someone to clean the board. Write an imperative sentence."
+    },
+    {
+      "answer_bn": "Let's play cricket together. — চলো একসাথে ক্রিকেট খেলি।",
+      "id": "en5-u03-sq3",
+      "marks": 2,
+      "pdf_page": 21,
+      "prompt_bn": "4.1 d. You want to play cricket with your friend. Write an imperative sentence."
+    },
+    {
+      "answer_bn": "Don't go out in the rain, please. — দয়া করে বৃষ্টিতে বাইরে যেও না।",
+      "id": "en5-u03-sq4",
+      "marks": 2,
+      "pdf_page": 21,
+      "prompt_bn": "4.1 e. You want your brother not to go out in the rain. Write an imperative sentence."
+    },
+    {
+      "answer_bn": "Rayan switched on the light because it was dark, and they cleaned the dirty carrom board first. — তারা বাতি জ্বালাল এবং নোংরা বোর্ডটি পরিষ্কার করল।",
+      "id": "en5-u03-sq5",
+      "marks": 2,
+      "pdf_page": 19,
+      "prompt_bn": "Extra: What did Erhan and Rayan do before starting the carrom game?"
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.1 Full Dialogue: Erhan & Rayan (সম্পূর্ণ কথোপকথন — বই: p.12–13)",
+      "pdf_page": 18,
+      "points_bn": [
+        "Scene: Erhan comes to play at Rayan's house. Rayan's little sister is sleeping in the next room. — এরহান রায়ানের বাড়িতে খেলতে এসেছে। পাশের ঘরে রায়ানের ছোট বোন ঘুমাচ্ছে।",
+        "Erhan: [Loudly] Hi, Rayan! Are you there? — [জোরে] হাই রায়ান! তুমি কি আছো?",
+        "Rayan: Erhan, please don't be loud. My little sister is sleeping in the next room. Be quiet, please. — এরহান, দয়া করে জোরে বলো না। পাশের ঘরে আমার ছোট বোন ঘুমাচ্ছে। দয়া করে চুপ থাকো।",
+        "Erhan: Oh, I'm sorry. I didn't mean to be so loud. Can we play carrom? — ওহ, দুঃখিত। আমি ইচ্ছে করে এত জোরে বলিনি। আমরা কি ক্যারম খেলতে পারি?",
+        "Rayan: Yes, of course. But please keep your voice low. — হ্যাঁ, অবশ্যই। তবে দয়া করে নিচু স্বরে কথা বলো।",
+        "Erhan: Alright. Could you bring me a glass of water, please? I'm thirsty. — ঠিক আছে। আমাকে এক গ্লাস পানি এনে দেবে? আমার তৃষ্ণা পেয়েছে।",
+        "Rayan: Sure. [Returns from kitchen with water.] Here you are. Please drink slowly. — নিশ্চয়ই। এই নাও। দয়া করে ধীরে ধীরে পান করো।",
+        "Erhan: Thanks. But the water is a bit cold. I prefer warm water. — ধন্যবাদ। কিন্তু পানিটা একটু ঠান্ডা। আমি হালকা গরম পানি পছন্দ করি।",
+        "Rayan: Oh, I'll remember next time. Now, let's bring the carrom board together. It is beside the bookshelf. — ওহ, পরের বার মনে রাখব। চলো একসাথে ক্যারম বোর্ডটা আনি। ওটা বইয়ের তাকের পাশে।",
+        "Erhan: It's quite dark here. — এখানে বেশ অন্ধকার।",
+        "Rayan: Oh, let me switch on the light. — ওহ, আমি বাতিটা জ্বালিয়ে দিই।",
+        "Erhan: Ah, I can see it now. Oh no! The board looks dirty. — আহ, এখন দেখতে পাচ্ছি। ওহ না! বোর্ডটা নোংরা দেখাচ্ছে।",
+        "Rayan: Okay. Let's clean it first. — ঠিক আছে। চলো আগে পরিষ্কার করি।",
+        "Erhan: Done! Everything is ready now. Let's start the game. You can go first. — হয়ে গেছে! সব প্রস্তুত। চলো খেলা শুরু করি। তুমি আগে দাও।",
+        "Rayan: Thanks. Please remember not to speak loudly. My sister is still sleeping. — ধন্যবাদ। মনে রেখো জোরে কথা বলবে না। আমার বোন এখনো ঘুমাচ্ছে।",
+        "Erhan: Don't worry. I'll be quiet. — চিন্তা করো না। আমি চুপচাপ থাকব।"
+      ]
+    },
+    {
+      "heading_bn": "2.1 Antonyms & 2.2 Rewritten Sentences (বিপরীতার্থক শব্দ — p.13)",
+      "pdf_page": 19,
+      "points_bn": [
+        "2.1 ৬টি বিপরীত শব্দের জোড়া: dark ↔ light | weak ↔ strong | near ↔ far | clean ↔ dirty | warm ↔ cold | quiet ↔ loud।",
+        "2.2 Rewritten sentences (বিপরীত শব্দ দিয়ে): a. This water is cold. → This water is **warm**. | b. The boy is healthy. → The boy is **sick/unhealthy/weak**. | c. Stop writing, please. → **Start** writing, please. | d. Rayan is happy today. → Rayan is **sad/unhappy** today. | e. He writes quickly. → He writes **slowly**."
+      ]
+    },
+    {
+      "heading_bn": "3.1 Imperative Sentences (আদেশ, অনুরোধ, নির্দেশ ও পরামর্শমূলক বাক্য — p.14)",
+      "pdf_page": 20,
+      "points_bn": [
+        "সংজ্ঞা: যে বাক্য কাউকে কিছু করতে বলে (আদেশ, নির্দেশ, অনুরোধ বা পরামর্শ) তাকে Imperative Sentence বলে। সাধারণত এটি verb (ক্রিয়া) দিয়ে শুরু হয়।",
+        "Commands (আদেশ): Open your book. Wash your hands. Don't make a noise. Turn on the light. Close the door.",
+        "Instructions (নির্দেশ): Listen carefully. Be kind. Draw a picture of a tree. Write your name. Follow the direction.",
+        "Requests (অনুরোধ): Please keep silent. Have a seat, please. Kindly close the window. Show me how to use the calculator.",
+        "Suggestions/Permission (পরামর্শ/অনুমতি): Let me recite the poem. Let her explain the topic. Let's play together."
+      ]
+    }
+  ],
+  "title_bn": "Unit 3: Be Quiet, Please (দয়া করে চুপ করো)",
+  "title_en": "Unit 3: Be Quiet, Please",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "id": "en5-vis-dialogue",
+      "kind": "svg-eng-dialogue-lab",
+      "pdf_page": 7,
+      "title_bn": "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)"
+    },
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Be quiet, please.",
+      "id": "en5-u03-v1",
+      "meaning_bn": "শান্ত / চুপচাপ",
+      "pdf_page": 18,
+      "word_bn": "quiet"
+    },
+    {
+      "example_bn": "Please don't be loud.",
+      "id": "en5-u03-v2",
+      "meaning_bn": "উচ্চস্বরে / জোরে",
+      "pdf_page": 18,
+      "word_bn": "loud"
+    },
+    {
+      "example_bn": "Keep your voice low.",
+      "id": "en5-u03-v3",
+      "meaning_bn": "নিচু স্বরে কথা বলা",
+      "pdf_page": 18,
+      "word_bn": "keep voice low"
+    },
+    {
+      "example_bn": "Could you bring water? I'm thirsty.",
+      "id": "en5-u03-v4",
+      "meaning_bn": "তৃষ্ণার্ত",
+      "pdf_page": 18,
+      "word_bn": "thirsty"
+    },
+    {
+      "example_bn": "Please drink slowly.",
+      "id": "en5-u03-v5",
+      "meaning_bn": "ধীরে ধীরে",
+      "pdf_page": 18,
+      "word_bn": "slowly"
+    },
+    {
+      "example_bn": "I prefer warm water.",
+      "id": "en5-u03-v6",
+      "meaning_bn": "বেশি পছন্দ করা",
+      "pdf_page": 18,
+      "word_bn": "prefer"
+    },
+    {
+      "example_bn": "It is beside the bookshelf.",
+      "id": "en5-u03-v7",
+      "meaning_bn": "পাশে",
+      "pdf_page": 18,
+      "word_bn": "beside"
+    },
+    {
+      "example_bn": "Switch on the light; it's dark.",
+      "id": "en5-u03-v8",
+      "meaning_bn": "অন্ধকার / আলো",
+      "pdf_page": 19,
+      "word_bn": "dark / light"
+    },
+    {
+      "example_bn": "The board looks dirty; let's clean it.",
+      "id": "en5-u03-v9",
+      "meaning_bn": "নোংরা / পরিষ্কার",
+      "pdf_page": 19,
+      "word_bn": "dirty / clean"
+    },
+    {
+      "example_bn": "I prefer warm water to cold water.",
+      "id": "en5-u03-v10",
+      "meaning_bn": "উষ্ণ / ঠান্ডা",
+      "pdf_page": 19,
+      "word_bn": "warm / cold"
+    },
+    {
+      "example_bn": "Cold is the antonym of warm.",
+      "id": "en5-u03-v11",
+      "meaning_bn": "বিপরীতার্থক শব্দ",
+      "pdf_page": 19,
+      "word_bn": "antonym"
+    },
+    {
+      "example_bn": "Open your book is an imperative sentence.",
+      "id": "en5-u03-v12",
+      "meaning_bn": "আদেশ/অনুরোধমূলক বাক্য",
+      "pdf_page": 20,
+      "word_bn": "imperative"
+    }
+  ]
+}

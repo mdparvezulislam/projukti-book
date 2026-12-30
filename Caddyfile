@@ -1,0 +1,29 @@
+:80 {
+	encode zstd gzip
+
+	# Reverse-proxy API requests to FastAPI backend container
+	handle /api/* {
+		reverse_proxy api:8000
+	}
+
+	handle /health {
+		reverse_proxy api:8000
+	}
+
+	# Never cache index.html or Service Worker so updates ship immediately
+	@htmlOrSw path / /index.html /sw.js
+	header @htmlOrSw Cache-Control "no-cache, no-store, must-revalidate"
+
+	# Static SPA fallback
+	handle {
+		root * /srv
+		try_files {path} /index.html
+		file_server
+	}
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options DENY
+	}
+}

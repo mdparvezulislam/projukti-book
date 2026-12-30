@@ -1,0 +1,17 @@
+{
+  "name": "bd-pdf-player",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.17.0",
+  "scripts": {
+    "dev": "pnpm --filter @bd-pdf/web-mobile dev",
+    "build": "pnpm --filter @bd-pdf/schema build && pnpm --filter @bd-pdf/web-mobile build",
+    "build:capacitor": "pnpm --filter @bd-pdf/schema build && pnpm --filter @bd-pdf/web-mobile build:capacitor",
+    "typecheck": "pnpm -r typecheck",
+    "test:schema": "pnpm --filter @bd-pdf/schema test",
+    "test:python": "uv run --directory services/pdf-worker pytest && uv run --directory apps/api pytest && uv run --directory pipelines/book-ingest pytest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

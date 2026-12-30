@@ -1,0 +1,470 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "Let's make our Wall Magazine creative and wonderful! — By order, Class Captain, Class Five.",
+      "id": "en5-u09-bq1",
+      "intro_bn": "NOTICE | Date: 10 May 2027 | Subject: Submission of Writings for Class Five Wall Magazine.",
+      "marks": 5,
+      "pdf_page": 57,
+      "points_bn": [
+        "All students of Class Five are hereby informed that our class is going to publish a colourful Wall Magazine next month.",
+        "Interested students are invited to submit their original **stories, rhymes, poems, and jokes**.",
+        "Word limit: Each piece of writing should be within **80 to 150 words** on neat A4 paper.",
+        "Mention your full name, roll number, and section clearly at the bottom of your paper.",
+        "Last date of submission: **20 May 2027** to the class captain or English teacher."
+      ],
+      "prompt_bn": "4.1 Write a Notice inviting students to submit writings for a Wall Magazine (মূল বই p.51)."
+    }
+  ],
+  "chapter_id": "en5-u09",
+  "chapter_number": 9,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Event (ইভেন্ট)",
+        "Flag Colour",
+        "Field Side",
+        "Start Time"
+      ],
+      "id": "en5-u09-cmp1",
+      "pdf_page": 54,
+      "rows": [
+        [
+          "Girls' 100-metre race",
+          "Green (সবুজ)",
+          "West (পশ্চিম)",
+          "9:30 a.m. (half past nine)"
+        ],
+        [
+          "Boys' 100-metre race",
+          "Red (লাল)",
+          "East (পূর্ব)",
+          "9:45 a.m. (quarter to ten)"
+        ],
+        [
+          "Boys' tennis ball throw",
+          "Blue (নীল)",
+          "South (দক্ষিণ)",
+          "10:15 a.m. (quarter past ten)"
+        ],
+        [
+          "Girls' tennis ball throw",
+          "Yellow (হলুদ)",
+          "North (উত্তর)",
+          "10:30 a.m. (half past ten)"
+        ]
+      ],
+      "title_bn": "Annual Sports Day Complete Schedule (১.২ — রঙ, দিক ও সময় ছক, p.48)"
+    }
+  ],
+  "content_hash": "sha256:2027e5409f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e509c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u09-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 56,
+        "quote_bn": "bound for Uttara North"
+      },
+      "stem_bn": "Read the metro announcement: 'Please stand clear of the doors. This train is bound for Uttara North. Next station is Bangladesh Secretariat. Doors will open on the left. Please mind the gap.'",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The metro train is bound for **Uttara North** (উত্তরা নর্থ).",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Where is the metro train going?"
+        },
+        {
+          "answer_outline_bn": "Two important safety instructions from the metro announcement:\n1. **Stand clear of the doors** so nobody gets hurt when the doors close or open.\n2. **Mind the gap** between the train and the platform (and take all personal belongings with you).",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Mention two safety instructions given in the announcement."
+        },
+        {
+          "answer_outline_bn": "Comparison between the Railway (3.1) and Metro Rail (3.2) announcements:\n1. **Train & Route:** *Rangpur Express* goes from Rangpur to Dhaka; the *Metro Train* goes from Motijheel to Uttara North.\n2. **Boarding / Next Stop:** Train is ready on **Platform Number 2**; Metro's next station is **Bangladesh Secretariat**.\n3. **Timing / Door Side:** Train departs in **15 minutes**; Metro doors open on the **left side**.",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Compare the railway announcement (Rangpur Express) and metro announcement."
+        },
+        {
+          "answer_outline_bn": "Why listening carefully to public announcements is essential for everyone:\n1. **Right Place & Time:** Helps passengers find the right platform, event flag, or starting time without rushing.\n2. **Personal Safety:** Safety warnings like *mind the gap* and *stand clear of doors* prevent serious accidents.\n3. **Protecting Belongings:** Reminders help passengers avoid leaving bags, umbrellas, or documents behind.\n4. **Smooth Travel & Events:** When everyone follows loudspeaker instructions calmly, sports days and journeys stay joyful and orderly.\nতাই সব সময় মনোযোগ দিয়ে (‘all ears’) ঘোষণা শোনা আমাদের কর্তব্য।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Why is listening carefully to public announcements important?"
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u09-fb1",
+      "items": [
+        {
+          "answer_bn": "green",
+          "id": "en5-u09-fb1-1",
+          "pdf_page": 54,
+          "prompt_bn": "Girls' 100-metre race is at the _____ flag area on the west side."
+        },
+        {
+          "answer_bn": "Platform 2",
+          "id": "en5-u09-fb1-2",
+          "pdf_page": 55,
+          "prompt_bn": "The Rangpur Express is ready on _____."
+        },
+        {
+          "answer_bn": "15",
+          "id": "en5-u09-fb1-3",
+          "pdf_page": 55,
+          "prompt_bn": "The train will depart in _____ minutes."
+        },
+        {
+          "answer_bn": "Uttara North",
+          "id": "en5-u09-fb1-4",
+          "pdf_page": 56,
+          "prompt_bn": "The metro train is bound for _____."
+        },
+        {
+          "answer_bn": "left",
+          "id": "en5-u09-fb1-5",
+          "pdf_page": 56,
+          "prompt_bn": "At Bangladesh Secretariat, doors will open on the _____."
+        }
+      ],
+      "pdf_page": 54,
+      "title_bn": "Fill in the Blanks: Announcements (Extra Exam Practice)",
+      "word_bank": [
+        "Platform 2",
+        "Uttara North",
+        "left",
+        "green",
+        "15"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5091e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "'all ears' একটি বাগধারা, যার অর্থ খুব মনোযোগ দিয়ে শোনা।",
+      "id": "en5-u09-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Big ears",
+        "Listening very carefully",
+        "Sleeping",
+        "Running fast"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What does the phrase 'all ears' mean?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 53,
+        "quote_bn": "they are all ears"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5092e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ছেলেদের ১০০ মিটার দৌড় পূর্ব পাশে লাল পতাকা (red flag) এলাকায় ৯:৪৫টা।",
+      "id": "en5-u09-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Green flag (west)",
+        "Red flag (east)",
+        "Blue flag (south)",
+        "Yellow flag (north)"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which flag marks the Boys' 100-metre race?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 54,
+        "quote_bn": "east side ... red flag"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5093e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মেয়েদের টেনিস বল নিক্ষেপ উত্তর পাশে হলুদ পতাকা (yellow flag) এলাকায় ১০:৩০টা।",
+      "id": "en5-u09-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Green",
+        "Red",
+        "Blue",
+        "Yellow"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What colour flag is for Girls' tennis ball throw?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 54,
+        "quote_bn": "yellow flag marked north side"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5094e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "কাব স্কাউট স্বেচ্ছাসেবকরা সাহায্য করতে আছে।",
+      "id": "en5-u09-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Police",
+        "Cub Scout volunteers",
+        "Shopkeepers",
+        "Drivers"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which volunteers help students during the sports day?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 54,
+        "quote_bn": "Cub Scout volunteers"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5095e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "নিশাত রংপুর এক্সপ্রেসে (Platform 2) যাচ্ছে।",
+      "id": "en5-u09-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Sonar Bangla",
+        "Rangpur Express",
+        "Subarna Express",
+        "Maitree Express"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which train is Nishat taking from Rangpur to Dhaka?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 55,
+        "quote_bn": "Rangpur Express"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5096e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "পরের স্টেশন Bangladesh Secretariat, আর দরজা বাম দিকে (left) খুলবে।",
+      "id": "en5-u09-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Shahbagh",
+        "Farmgate",
+        "Bangladesh Secretariat",
+        "Uttara South"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "In Rahat's metro train announcement, what is the next station after Motijheel?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 56,
+        "quote_bn": "Next station is Bangladesh Secretariat."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5097e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ঘোষণায় বলা হয়েছে: Doors will open on the left।",
+      "id": "en5-u09-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Right",
+        "Left",
+        "Both sides",
+        "Back"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which side do the metro train doors open?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 56,
+        "quote_bn": "open on the left"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "Girls' 100m race starts at 9:30 a.m. (west side, green flag). Boys should go to the east side marked with a red flag (9:45 a.m.).",
+      "id": "en5-u09-sq1",
+      "marks": 2,
+      "pdf_page": 55,
+      "prompt_bn": "2.1 b & c. When do the girls have their 100m race, and where should boys go for theirs?"
+    },
+    {
+      "answer_bn": "Blue flag (south side, 10:15 a.m.) for boys; yellow flag (north side, 10:30 a.m.) for girls.",
+      "id": "en5-u09-sq2",
+      "marks": 2,
+      "pdf_page": 55,
+      "prompt_bn": "2.1 d & e. Which flags mark the boys' and girls' tennis ball throw?"
+    },
+    {
+      "answer_bn": "Train: Rangpur Express | Going to: Dhaka | Platform: Number 2 | Time left: 15 minutes.",
+      "id": "en5-u09-sq3",
+      "marks": 2,
+      "pdf_page": 56,
+      "prompt_bn": "3.1.1 a–d. Answer about Nishat's train."
+    },
+    {
+      "answer_bn": "Bound for: Uttara North | Next station: Bangladesh Secretariat | Doors open: on the left | Safety: mind the gap & take all belongings.",
+      "id": "en5-u09-sq4",
+      "marks": 2,
+      "pdf_page": 56,
+      "prompt_bn": "3.2.1 a–d. Answer about Rahat's metro train."
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.2 Full Announcement 1: Annual Sports Day (বার্ষিক ক্রীড়া দিবস — p.47–48)",
+      "pdf_page": 53,
+      "points_bn": [
+        "Today is the **annual sports day** at **Sumon's school**. Suddenly, the loudspeaker drew their attention and they are **all ears** (মনোযোগ দিয়ে শোনা).",
+        "**Girls' 100-metre race**: **green flag**, **west side** of the field, starts at **half past nine (9:30 a.m.)** — in about 15 minutes.",
+        "**Boys' 100-metre race**: **red flag**, **east side** of the field, starts at **quarter to ten (9:45 a.m.)**.",
+        "**Boys' tennis ball throw**: **blue flag**, **south side** of the field, starts at **quarter past ten (10:15 a.m.)**.",
+        "**Girls' tennis ball throw**: **yellow flag**, **north side** of the field, starts at **half past ten (10:30 a.m.)**.",
+        "The **Cub Scout volunteers** are there to help everyone! — কাব স্কাউট স্বেচ্ছাসেবকরা সাহায্যের জন্য উপস্থিত আছে।"
+      ]
+    },
+    {
+      "heading_bn": "3.1 Railway & 3.2 Metro Rail Announcements (রেল ও মেট্রোরেল ঘোষণা — p.49–50)",
+      "pdf_page": 55,
+      "points_bn": [
+        "**3.1 Railway (Nishat)**: Travelling from **Rangpur to Dhaka** on the **Rangpur Express**. Ready for boarding on **Platform Number 2**. Scheduled to depart in **15 minutes**. — রংপুর এক্সপ্রেস ২ নম্বর প্ল্যাটফর্ম থেকে ১৫ মিনিট পর ঢাকার উদ্দেশ্যে ছাড়বে।",
+        "**3.2 Metro Rail (Rahat)**: Going to **Uttara** from **Motijheel station**. Announcement: 'Please stand clear of the doors. This train is bound for **Uttara North**. Next station is **Bangladesh Secretariat**. Doors will open on the **left**. Please mind the gap. Please remember to take all your belongings with you.' — ট্রেনটি উত্তরা নর্থমুখী; পরের স্টেশন বাংলাদেশ সচিবালয়; দরজা বাম দিকে খুলবে।"
+      ]
+    }
+  ],
+  "title_bn": "Unit 9: Get Ready to Listen (মনোযোগ দিয়ে শোনো — ঘোষণা ও নোটিশ)",
+  "title_en": "Unit 9: Get Ready to Listen",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "id": "en5-vis-dialogue",
+      "kind": "svg-eng-dialogue-lab",
+      "pdf_page": 7,
+      "title_bn": "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Important announcement on loudspeaker.",
+      "id": "en5-u09-v1",
+      "meaning_bn": "ঘোষণা",
+      "pdf_page": 53,
+      "word_bn": "announcement"
+    },
+    {
+      "example_bn": "They are all ears!",
+      "id": "en5-u09-v2",
+      "meaning_bn": "খুব মনোযোগ দিয়ে শোনা (idiom)",
+      "pdf_page": 53,
+      "word_bn": "all ears"
+    },
+    {
+      "example_bn": "Annual sports day at Sumon's school.",
+      "id": "en5-u09-v3",
+      "meaning_bn": "বার্ষিক ক্রীড়া দিবস",
+      "pdf_page": 53,
+      "word_bn": "annual sports day"
+    },
+    {
+      "example_bn": "Girls participating in the race.",
+      "id": "en5-u09-v4",
+      "meaning_bn": "অংশগ্রহণকারী",
+      "pdf_page": 54,
+      "word_bn": "participating"
+    },
+    {
+      "example_bn": "Cub Scout volunteers help students.",
+      "id": "en5-u09-v5",
+      "meaning_bn": "স্বেচ্ছাসেবক",
+      "pdf_page": 54,
+      "word_bn": "volunteer"
+    },
+    {
+      "example_bn": "Ready for boarding on Platform 2.",
+      "id": "en5-u09-v6",
+      "meaning_bn": "যাত্রী ওঠা (ট্রেনে)",
+      "pdf_page": 55,
+      "word_bn": "boarding"
+    },
+    {
+      "example_bn": "Scheduled to depart in 15 minutes.",
+      "id": "en5-u09-v7",
+      "meaning_bn": "ছেড়ে যাওয়া / রওনা দেওয়া",
+      "pdf_page": 55,
+      "word_bn": "depart"
+    },
+    {
+      "example_bn": "Bound for Uttara North.",
+      "id": "en5-u09-v8",
+      "meaning_bn": "উদ্দেশ্যে যাত্রা করা",
+      "pdf_page": 56,
+      "word_bn": "bound for"
+    },
+    {
+      "example_bn": "Please mind the gap.",
+      "id": "en5-u09-v9",
+      "meaning_bn": "ফাঁকা জায়গা খেয়াল রাখুন",
+      "pdf_page": 56,
+      "word_bn": "mind the gap"
+    },
+    {
+      "example_bn": "Take all your belongings with you.",
+      "id": "en5-u09-v10",
+      "meaning_bn": "নিজের জিনিসপত্র",
+      "pdf_page": 56,
+      "word_bn": "belongings"
+    },
+    {
+      "example_bn": "Write a notice for Wall Magazine.",
+      "id": "en5-u09-v11",
+      "meaning_bn": "বিজ্ঞপ্তি / নোটিশ",
+      "pdf_page": 57,
+      "word_bn": "notice"
+    },
+    {
+      "example_bn": "Submission date of writings.",
+      "id": "en5-u09-v12",
+      "meaning_bn": "জমা দেওয়া",
+      "pdf_page": 57,
+      "word_bn": "submission"
+    }
+  ]
+}

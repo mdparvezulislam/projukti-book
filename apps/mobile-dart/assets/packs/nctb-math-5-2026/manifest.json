@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0.0",
+  "generated_by": "pb-core/pbs (Rust)",
+  "generated_at": "2026-12-30T14:39:18.941618+00:00",
+  "book": {
+    "chapters": [
+      {
+        "chapter_id": "m5-ch01",
+        "chapter_number": 1,
+        "page_end": 23,
+        "page_start": 8,
+        "title_bn": "গুণ ও ভাগ"
+      },
+      {
+        "chapter_id": "m5-ch02",
+        "chapter_number": 2,
+        "page_end": 37,
+        "page_start": 24,
+        "title_bn": "গাণিতিক বাক্য"
+      },
+      {
+        "chapter_id": "m5-ch03",
+        "chapter_number": 3,
+        "page_end": 55,
+        "page_start": 38,
+        "title_bn": "গুণিতক ও গুণনীয়ক"
+      },
+      {
+        "chapter_id": "m5-ch04",
+        "chapter_number": 4,
+        "page_end": 69,
+        "page_start": 56,
+        "title_bn": "সাধারণ ভগ্নাংশ"
+      },
+      {
+        "chapter_id": "m5-ch05",
+        "chapter_number": 5,
+        "page_end": 97,
+        "page_start": 70,
+        "title_bn": "দশমিক ভগ্নাংশ"
+      },
+      {
+        "chapter_id": "m5-ch06",
+        "chapter_number": 6,
+        "page_end": 111,
+        "page_start": 98,
+        "title_bn": "শতকরা"
+      },
+      {
+        "chapter_id": "m5-ch07",
+        "chapter_number": 7,
+        "page_end": 121,
+        "page_start": 112,
+        "title_bn": "গড়"
+      },
+      {
+        "chapter_id": "m5-ch08",
+        "chapter_number": 8,
+        "page_end": 155,
+        "page_start": 122,
+        "title_bn": "পরিমাপ"
+      },
+      {
+        "chapter_id": "m5-ch09",
+        "chapter_number": 9,
+        "page_end": 177,
+        "page_start": 156,
+        "title_bn": "জ্যামিতি"
+      },
+      {
+        "chapter_id": "m5-ch10",
+        "chapter_number": 10,
+        "page_end": 190,
+        "page_start": 178,
+        "title_bn": "উপাত্ত বিন্যস্তকরণ"
+      }
+    ],
+    "class_label_bn": "পঞ্চম শ্রেণি",
+    "compression_profile": "balanced",
+    "edition_year": 2027,
+    "id": "nctb-math-5-2026",
+    "is_private": false,
+    "pdf_page_count": 190,
+    "pdf_size_bytes": 0,
+    "pdf_status": "quota-exceeded-attach-local",
+    "pdf_url": "",
+    "source_drive_url": "https://drive.google.com/file/d/1H4X4rFWz2gnNHBdPfBUcBw-E0tuHpLLR/view?usp=drive_link",
+    "subject_bn": "গণিত",
+    "title_bn": "প্রাথমিক গণিত (পঞ্চম শ্রেণি — ২০২৭)",
+    "title_en": "Elementary Mathematics (Class 5, 2027 Edition)",
+    "visibility": "public-nctb"
+  },
+  "stats": {
+    "book_id": "nctb-math-5-2026",
+    "chapter_count": 10,
+    "total_concepts": 34,
+    "total_mcqs": 21,
+    "total_short_q": 20,
+    "total_broad_q": 10,
+    "total_cqs": 10,
+    "pack_sha256": "sha256:4f6542cb9ff2ce17919ea50eb44c5e56d1252de8a5fb285e0352d379fcc88276"
+  },
+  "chapters": [
+    {
+      "chapter_id": "m5-ch01",
+      "chapter_number": 1,
+      "title_bn": "গুণ ও ভাগ",
+      "file": "chapters/m5-ch01.json",
+      "content_hash": "sha256:2027a5c01fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 4,
+      "mcq_count": 3
+    },
+    {
+      "chapter_id": "m5-ch02",
+      "chapter_number": 2,
+      "title_bn": "গাণিতিক বাক্য",
+      "file": "chapters/m5-ch02.json",
+      "content_hash": "sha256:2027a5c02fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 3,
+      "mcq_count": 2
+    },
+    {
+      "chapter_id": "m5-ch03",
+      "chapter_number": 3,
+      "title_bn": "গুণিতক ও গুণনীয়ক",
+      "file": "chapters/m5-ch03.json",
+      "content_hash": "sha256:2027a5c03fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 3,
+      "mcq_count": 2
+    },
+    {
+      "chapter_id": "m5-ch04",
+      "chapter_number": 4,
+      "title_bn": "সাধারণ ভগ্নাংশ",
+      "file": "chapters/m5-ch04.json",
+      "content_hash": "sha256:2027a5c04fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 4,
+      "mcq_count": 2
+    },
+    {
+      "chapter_id": "m5-ch05",
+      "chapter_number": 5,
+      "title_bn": "দশমিক ভগ্নাংশ",
+      "file": "chapters/m5-ch05.json",
+      "content_hash": "sha256:2027a5c05fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 3,
+      "mcq_count": 2
+    },
+    {
+      "chapter_id": "m5-ch06",
+      "chapter_number": 6,
+      "title_bn": "শতকরা",
+      "file": "chapters/m5-ch06.json",
+      "content_hash": "sha256:2027a5c06fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 3,
+      "mcq_count": 2
+    },
+    {
+      "chapter_id": "m5-ch07",
+      "chapter_number": 7,
+      "title_bn": "গড়",
+      "file": "chapters/m5-ch07.json",
+      "content_hash": "sha256:2027a5c07fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 3,
+      "mcq_count": 2
+    },
+    {
+      "chapter_id": "m5-ch08",
+      "chapter_number": 8,
+      "title_bn": "পরিমাপ",
+      "file": "chapters/m5-ch08.json",
+      "content_hash": "sha256:2027a5c08fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 4,
+      "mcq_count": 2
+    },
+    {
+      "chapter_id": "m5-ch09",
+      "chapter_number": 9,
+      "title_bn": "জ্যামিতি",
+      "file": "chapters/m5-ch09.json",
+      "content_hash": "sha256:2027a5c09fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 4,
+      "mcq_count": 2
+    },
+    {
+      "chapter_id": "m5-ch10",
+      "chapter_number": 10,
+      "title_bn": "উপাত্ত বিন্যস্তকরণ",
+      "file": "chapters/m5-ch10.json",
+      "content_hash": "sha256:2027a5c10fedcba0000000000000000000000000000000000000000000000000",
+      "concept_count": 3,
+      "mcq_count": 2
+    }
+  ]
+}

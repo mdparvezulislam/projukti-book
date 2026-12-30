@@ -1,0 +1,23 @@
+FROM node:22-alpine AS build
+
+WORKDIR /app
+RUN corepack enable && corepack prepare pnpm@11.17.0 --activate
+
+COPY package.json pnpm-workspace.yaml pnpm-lock.yaml tsconfig.base.json ./
+COPY packages/schema ./packages/schema
+COPY apps/web-mobile ./apps/web-mobile
+
+RUN pnpm install --frozen-lockfile
+RUN pnpm --filter @bd-pdf/schema build
+
+ARG VITE_API_BASE_URL=
+ARG VITE_BOOKS_CDN_URL=
+ENV VITE_API_BASE_URL=$VITE_API_BASE_URL
+ENV VITE_BOOKS_CDN_URL=$VITE_BOOKS_CDN_URL
+
+RUN pnpm --filter @bd-pdf/web-mobile build
+
+FROM caddy:2-alpine
+COPY --from=build /app/apps/web-mobile/dist /srv
+COPY Caddyfile /etc/caddy/Caddyfile
+EXPOSE 80 443

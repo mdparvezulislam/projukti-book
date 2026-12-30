@@ -1,0 +1,481 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "Take care and write back soon. Your loving cousin, Rina.",
+      "id": "en5-u12-bq1",
+      "intro_bn": "Mirpur, Dhaka | 05 August 2027 | Dear Mamun, I am sorry to hear that you get sick often because of eating junk food.",
+      "marks": 5,
+      "pdf_page": 74,
+      "points_bn": [
+        "1. You **shouldn't** eat oily burgers, chips, and sugary drinks **regularly**, because they make you weak and sick.",
+        "2. You **should** eat **fresh** fruits, **leafy** green vegetables, eggs, milk, and rice **daily**.",
+        "3. Healthy foods contain essential vitamins that give you energy to study and play happily.",
+        "4. You **must** wash vegetables **properly** and drink **pure** water, and **never** eat **hastily** to avoid digestion problems.",
+        "5. Let's build a **healthy** food habit together so we stay strong and active."
+      ],
+      "prompt_bn": "4.1 Write a letter to your cousin Mamun advising him to eat healthy food and avoid junk food (using adjectives, adverbs, and modal verbs — p.68)."
+    }
+  ],
+  "chapter_id": "en5-u12",
+  "chapter_number": 12,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Grammar Topic",
+        "Function (কাজ)",
+        "Examples in Unit 12"
+      ],
+      "id": "en5-u12-cmp1",
+      "pdf_page": 72,
+      "rows": [
+        [
+          "Adjective (বিশেষণ)",
+          "বস্তু/ব্যক্তির গুণ, রং বা স্বাদ বোঝায়",
+          "yummy, delicious, tasty, sugary, fresh, crispy, green, sour, bitter, spicy"
+        ],
+        [
+          "Adverb of Frequency (কতবার)",
+          "কাজটি কতবার হয় তা বোঝায়",
+          "always, usually, often, sometimes, regularly, never"
+        ],
+        [
+          "Adverb of Manner (কীভাবে)",
+          "কাজটি কীভাবে হয় (প্রায়ই -ly)",
+          "properly, hastily, slowly, quickly, safely"
+        ],
+        [
+          "Modal Verbs",
+          "উপদেশ বা বাধ্যবাধকতা বোঝায়",
+          "should (উচিত), shouldn't (উচিত নয়), must (অবশ্যই করতে হবে)"
+        ]
+      ],
+      "title_bn": "Adjectives vs Adverbs vs Modals (৩টি ব্যাকরণ নিয়ম একসাথে — p.64–67)"
+    }
+  ],
+  "content_hash": "sha256:2027e5412f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e512c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u12-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 67,
+        "quote_bn": "bread and banana"
+      },
+      "stem_bn": "Sarah wants chicken burger every day. Mong brings bread and banana. Shihab reminds Mong not to eat hastily because it can cause a digestion problem.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "Mong brought **bread and banana** (রুটি ও কলা) for his tiffin.",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What did Mong bring for tiffin?"
+        },
+        {
+          "answer_outline_bn": "We should never eat hastily (too fast) because food is not chewed well when swallowed quickly.\nAs Shihab's mother reminded him, eating hastily can cause a **digestion problem** (হজমের সমস্যা) and stomach discomfort.",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Why shouldn't we eat hastily?"
+        },
+        {
+          "answer_outline_bn": "Three pieces of healthy food advice using modal verbs (Activity 3.3):\n1. **should:** You **should** eat fresh fruits and green vegetables regularly for vitamins and energy.\n2. **shouldn't:** You **shouldn't** eat sugary cakes, burgers, and junk food too often because they make you sick.\n3. **must:** We **must** wash vegetables properly before cooking and drink pure water every day.",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Write 3 pieces of advice using should, shouldn't, and must."
+        },
+        {
+          "answer_outline_bn": "Identification of **Adjective** vs **Adverb** in all four phrases:\n1. *fresh banana* → **`fresh`** is an **Adjective** (describes the quality of the noun *banana*).\n2. *wash properly* → **`properly`** is an **Adverb** (describes *how* to wash).\n3. *crispy fries* → **`crispy`** is an **Adjective** (describes the texture of *fries*).\n4. *woke up late* → **`late`** is an **Adverb** (describes *when* she woke up).\nAdjective বিশেষ্যের গুণ বোঝায়, আর Adverb ক্রিয়াটি কীভাবে/কখন/কতবার হলো তা বোঝায়।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Identify adjective or adverb: (i) fresh banana (ii) wash properly (iii) crispy fries (iv) woke up late."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u12-fb1",
+      "items": [
+        {
+          "answer_bn": "shouldn't",
+          "id": "en5-u12-fb1-1",
+          "pdf_page": 74,
+          "prompt_bn": "We _____ eat junk food because it can make us sick."
+        },
+        {
+          "answer_bn": "should",
+          "id": "en5-u12-fb1-2",
+          "pdf_page": 74,
+          "prompt_bn": "We _____ take plenty of fruits and vegetables."
+        },
+        {
+          "answer_bn": "must",
+          "id": "en5-u12-fb1-3",
+          "pdf_page": 74,
+          "prompt_bn": "We _____ drink pure water."
+        },
+        {
+          "answer_bn": "must",
+          "id": "en5-u12-fb1-4",
+          "pdf_page": 73,
+          "prompt_bn": "We _____ wash vegetables properly before cooking."
+        },
+        {
+          "answer_bn": "should",
+          "id": "en5-u12-fb1-5",
+          "pdf_page": 74,
+          "prompt_bn": "You _____ follow healthy food habits."
+        }
+      ],
+      "pdf_page": 74,
+      "title_bn": "3.3.1 Modal Verbs: should / shouldn't / must (Nusair's Letter — p.68)",
+      "word_bank": [
+        "should",
+        "shouldn't",
+        "must"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5121e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "শিহাবের মা বলেন: eating hastily can cause a digestion problem।",
+      "id": "en5-u12-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Sleepiness",
+        "Digestion problem",
+        "Good memory",
+        "Cold"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What problem can eating hastily cause?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 68,
+        "quote_bn": "digestion problem"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5122e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "2.2 অনুযায়ী: singara=spicy, olive=sour, mango=sweet, bitter gourd=bitter।",
+      "id": "en5-u12-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Sweet",
+        "Bitter",
+        "Sour",
+        "Spicy"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which word describes the taste of 'olive' (জলপাই)?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 69,
+        "quote_bn": "sour, bitter, spicy, sweet"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5123e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "'properly' কাজটি কীভাবে করতে হবে তা বোঝায় → Adverb।",
+      "id": "en5-u12-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "We",
+        "wash",
+        "vegetables",
+        "properly"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which word is an ADVERB in 'We must wash vegetables properly'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 72,
+        "quote_bn": "properly, hastily, slowly"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5124e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "বাধ্যতামূলক (compulsory) নির্দেশ বোঝাতে must বসে; উপদেশে should/shouldn't।",
+      "id": "en5-u12-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "For optional games",
+        "When it is compulsory to follow",
+        "For asking names",
+        "To describe colour"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "When do we use the modal verb 'must'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 73,
+        "quote_bn": "compulsory to follow"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 0,
+      "content_hash": "sha256:20272e5125e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "রুটি-কলা ও ডিম-সবজিযুক্ত নুডলস স্বাস্থ্যকর; বার্গার ও অতিরিক্ত চিনিযুক্ত কেক অস্বাস্থ্যকর।",
+      "id": "en5-u12-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "i and ii",
+        "ii and iii",
+        "i and iii",
+        "i, ii and iii"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which foods are healthy in the conversation? (i) bread & banana (ii) noodles with eggs & green vegetables (iii) sweet cake & chicken burger.",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 68,
+        "quote_bn": "sugary foods are harmful"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5126e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "বইয়ে 3.1.1-এ আছে: They were very crispy।",
+      "id": "en5-u12-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Sour",
+        "Crispy",
+        "Bitter",
+        "Leafy"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "In Nusair's story, what kind of French fries did his mother make?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 71,
+        "quote_bn": "crispy"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5127e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "sometimes, usually, always, regularly — এগুলো frequency adverb।",
+      "id": "en5-u12-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "slowly",
+        "sometimes",
+        "delicious",
+        "must"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What word describes 'how often' Sarah eats homemade cake?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 72,
+        "quote_bn": "sometimes"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "They are healthy because they give us vitamins, energy, and nutrients to stay strong and free from disease.",
+      "id": "en5-u12-sq1",
+      "marks": 2,
+      "pdf_page": 68,
+      "prompt_bn": "2.1 a. Why are fruits, vegetables, eggs, and bananas healthy?"
+    },
+    {
+      "answer_bn": "Eating junk and sugary foods regularly can make us fat, sick, and cause health problems.",
+      "id": "en5-u12-sq2",
+      "marks": 2,
+      "pdf_page": 68,
+      "prompt_bn": "2.1 b. Why are burgers, sweet cakes, and sugary juice unhealthy?"
+    },
+    {
+      "answer_bn": "always, regularly, sometimes, often, usually. — সবসময়, নিয়মিত, মাঝে মাঝে, প্রায়ই, সাধারণত।",
+      "id": "en5-u12-sq3",
+      "marks": 2,
+      "pdf_page": 70,
+      "prompt_bn": "2.3. List 5 frequency adverbs from the conversation."
+    },
+    {
+      "answer_bn": "1. You shouldn't eat junk food too often. 2. You should eat fruits and vegetables. 3. We must wash vegetables properly before cooking.",
+      "id": "en5-u12-sq4",
+      "marks": 2,
+      "pdf_page": 70,
+      "prompt_bn": "2.4. Write 3 sentences giving food advice using should / shouldn't / must."
+    },
+    {
+      "answer_bn": "a. Ripe mangoes are tasty. b. Regular exercise keeps us fit. c. I bought a yellow mango. d. Drink clean water. e. The young boy runs fast.",
+      "id": "en5-u12-sq5",
+      "marks": 2,
+      "pdf_page": 71,
+      "prompt_bn": "3.1.2. Make sentences with: tasty, regular, yellow, clean, young."
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.2 Full Conversation: Shihab, Sarah & Mong (সম্পূর্ণ কথোপকথন — p.61–62)",
+      "pdf_page": 67,
+      "points_bn": [
+        "Shihab: It's tiffin time. Let's eat together. | Sarah: Sure. Who else wants to join us? | Mong: Let's sit over there to enjoy our tiffin.",
+        "Sarah: Noodles again! I wish to have a **chicken burger** for tiffin every day. — আবার নুডলস! আমার প্রতিদিন টিফিনে চিকেন বার্গার খেতে ইচ্ছে করে।",
+        "Mong: If you eat them **regularly**, you'll get fat and sick. | Shihab: Mong is quite reasonable. You **shouldn't** eat them too often, Sarah.",
+        "Mong: I have **bread and banana** today. My mother **sometimes** prepares new items for me. | Sarah: Oh! This banana looks fresh. It has **vitamins** to give you energy.",
+        "Mong: That's right. By the way, your **noodles with sliced eggs and green vegetables** look delicious. — ডিমের টুকরো ও সবুজ শাকসবজি দেওয়া তোমার নুডলস দেখতে খুব সুস্বাদু!",
+        "Shihab: Look! I have **sweet cake and juice** for my tiffin. | Sarah: Don't you think those **sugary foods** are harmful for our health?",
+        "Mong: Yes, I **usually** avoid junk food. You also **should** try. | Shihab: I know. But healthy foods are not always tasty. | Mong: Really? I find fruits and vegetables tasty. You can also try them regularly.",
+        "Sarah: Yes. Besides, we **must** wash vegetables **properly** before cooking. | Mong: Oh, our tiffin break will be over soon. Let's eat quickly. | Shihab: No, Mong, my mom says that eating **hastily** can cause a **digestion problem**. — তাড়াহুড়ো করে খেলে হজমের সমস্যা হতে পারে!"
+      ]
+    },
+    {
+      "heading_bn": "2.2 Taste Adjectives, 3.1.1 Nusair Story & 3.2.1 Sarah Tiffin (p.63–67)",
+      "pdf_page": 69,
+      "points_bn": [
+        "2.2 Food Taste Matching (p.63): **singara → spicy** (ঝাল), **olive → sour** (টক), **mango → sweet** (মিষ্টি), **bitter gourd → bitter** (তিতা)।",
+        "3.1.1 Nusair Grocery Story (Adjectives — p.65): yellow mangoes, **green** grapes, **leafy** vegetables, mangoes were **sweet**, grapes were **sour**, **delicious** juice, **crispy** French fries, **fresh** food।",
+        "3.2.1 Sarah's Tiffin Story (Adverbs — p.67): **Usually** she packs noodles and eggs. **Sometimes**, she also takes homemade cakes and fruits. She **always** carries a water bottle. Before having her tiffin, she washes her hands **properly**. She **never** takes her food **hastily**. One morning, Sarah woke up **late**. She **quickly** packed some fruits. **Soon** she left home. She arrived at school **safely**।",
+        "3.3.1 Nusair's Letter to Sarah (Modals — p.68): we **must / should** try to stay strong... We **shouldn't** eat junk food... We **should** take plenty of fruits and vegetables... We **must** drink pure water... you **should** follow these advice too."
+      ]
+    }
+  ],
+  "title_bn": "Unit 12: Eating Healthy Food (স্বাস্থ্যকর খাবার খাওয়া)",
+  "title_en": "Unit 12: Eating Healthy Food",
+  "visuals": [
+    {
+      "description_bn": "Unit 12-এর সাথে মিলিয়ে স্বাস্থ্যকর খাবার ও জাঙ্ক ফুডের পার্থক্য দেখো।",
+      "id": "en5-vis-food",
+      "kind": "svg-food-pyramid",
+      "pdf_page": 67,
+      "title_bn": "Healthy Food Pyramid (স্বাস্থ্যকর খাদ্য পিরামিড)"
+    },
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Mong is quite reasonable.",
+      "id": "en5-u12-v1",
+      "meaning_bn": "যুক্তিসংগত",
+      "pdf_page": 67,
+      "word_bn": "reasonable"
+    },
+    {
+      "example_bn": "Banana has vitamins to give energy.",
+      "id": "en5-u12-v2",
+      "meaning_bn": "ভিটামিন / খাদ্যপ্রাণ",
+      "pdf_page": 68,
+      "word_bn": "vitamins"
+    },
+    {
+      "example_bn": "Green vegetables look delicious.",
+      "id": "en5-u12-v3",
+      "meaning_bn": "সুস্বাদু",
+      "pdf_page": 68,
+      "word_bn": "delicious / tasty"
+    },
+    {
+      "example_bn": "Sugary foods are harmful.",
+      "id": "en5-u12-v4",
+      "meaning_bn": "চিনিযুক্ত / অতিরিক্ত মিষ্টি",
+      "pdf_page": 68,
+      "word_bn": "sugary"
+    },
+    {
+      "example_bn": "Usually avoid junk food.",
+      "id": "en5-u12-v5",
+      "meaning_bn": "অস্বাস্থ্যকর / জাঙ্ক ফুড",
+      "pdf_page": 68,
+      "word_bn": "junk food"
+    },
+    {
+      "example_bn": "Wash vegetables properly.",
+      "id": "en5-u12-v6",
+      "meaning_bn": "সঠিকভাবে / ভালোভাবে",
+      "pdf_page": 68,
+      "word_bn": "properly"
+    },
+    {
+      "example_bn": "Eating hastily causes digestion problem.",
+      "id": "en5-u12-v7",
+      "meaning_bn": "তাড়াহুড়ো করে",
+      "pdf_page": 68,
+      "word_bn": "hastily"
+    },
+    {
+      "example_bn": "Eat slowly to avoid digestion problem.",
+      "id": "en5-u12-v8",
+      "meaning_bn": "হজমের সমস্যা",
+      "pdf_page": 68,
+      "word_bn": "digestion problem"
+    },
+    {
+      "example_bn": "Singara spicy, olive sour, bitter gourd bitter.",
+      "id": "en5-u12-v9",
+      "meaning_bn": "ঝাল / টক / তিতা",
+      "pdf_page": 69,
+      "word_bn": "spicy / sour / bitter"
+    },
+    {
+      "example_bn": "Sweet, fresh, yellow, crispy.",
+      "id": "en5-u12-v10",
+      "meaning_bn": "বিশেষণ (গুণ/দোষ বোঝায়)",
+      "pdf_page": 70,
+      "word_bn": "adjective"
+    },
+    {
+      "example_bn": "Always, regularly, properly, hastily.",
+      "id": "en5-u12-v11",
+      "meaning_bn": "ক্রিয়া বিশেষণ (কীভাবে/কতবার)",
+      "pdf_page": 72,
+      "word_bn": "adverb"
+    },
+    {
+      "example_bn": "Should, shouldn't (উপদেশ), must (বাধ্যতামূলক)।",
+      "id": "en5-u12-v12",
+      "meaning_bn": "সাহায্যকারী উপদেশ ক্রিয়া",
+      "pdf_page": 73,
+      "word_bn": "modal verb"
+    }
+  ]
+}

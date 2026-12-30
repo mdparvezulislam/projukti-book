@@ -1,0 +1,494 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "Like Adiba, every Bangladeshi feels proud of this wonderful folk art.",
+      "id": "en5-u18-bq1",
+      "intro_bn": "Nakshi Kantha is a traditional handmade embroidered quilt of Bangladesh.",
+      "marks": 5,
+      "pdf_page": 104,
+      "points_bn": [
+        "1. Village artisans collect colourful pieces of old sarees and stitch them carefully together.",
+        "2. They create beautiful patterns of flowers, birds, leaves, and rural life using needle and thread.",
+        "3. Making one Nakshi Kantha takes many days and nights of patience and love.",
+        "4. Every stitch, colour, and pattern tells a story of family affection and culture.",
+        "5. It keeps us cozy and warm while representing the rich heritage of our homeland around the world."
+      ],
+      "prompt_bn": "Write a short paragraph on 'Nakshi Kantha — A Proud Tradition of Bangladesh' (5 sentences + Bangla)."
+    }
+  ],
+  "chapter_id": "en5-u18",
+  "chapter_number": 18,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Regular Verb (Present → Past)",
+        "Irregular Verb (Present → Past)"
+      ],
+      "id": "en5-u18-cmp1",
+      "pdf_page": 105,
+      "rows": [
+        [
+          "live → lived",
+          "begin → began"
+        ],
+        [
+          "visit → visited",
+          "make → made"
+        ],
+        [
+          "decide → decided",
+          "take → took"
+        ],
+        [
+          "stitch → stitched",
+          "tell → told"
+        ],
+        [
+          "fill → filled",
+          "feel → felt"
+        ],
+        [
+          "wrap → wrapped",
+          "have → had"
+        ],
+        [
+          "cherish → cherished",
+          "is / am → was"
+        ]
+      ],
+      "title_bn": "3.1 Regular vs Irregular Verbs — All 14 Pairs (মূল বই p.99)"
+    }
+  ],
+  "content_hash": "sha256:2027e5418f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e518c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u18-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 104,
+        "quote_bn": "more than just a quilt"
+      },
+      "stem_bn": "Adiba lives in New York and visits Bangladesh once a year. Her grandmother stitched a handmade Nakshi Kantha with flowers and birds from old sarees as a birthday gift.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "A **Nakshi Kantha** is a traditional handmade embroidered quilt of Bangladesh (হাতে তৈরি ঐতিহ্যবাহী নকশিকাঁথা).",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What is a Nakshi Kantha?"
+        },
+        {
+          "answer_outline_bn": "Correct Simple Past forms of the four verbs (Activity 3.1):\n1. **Regular verbs (-d / -ed):** *wrap* → **wrapped**; *decide* → **decided**.\n2. **Irregular verbs (form changes):** *tell* → **told**; *feel* → **felt**.",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Write the past forms of: wrap, decide, tell, feel."
+        },
+        {
+          "answer_outline_bn": "All six past-tense verbs accurately sorted into **Regular** vs **Irregular** verbs:\n1. **Regular Verbs (add -d / -ed):** **`lived`** (live), **`stitched`** (stitch), **`filled`** (fill).\n2. **Irregular Verbs (change spelling):** **`began`** (begin), **`took`** (take), **`made`** (make).\nনিয়ম মেনে `-d/-ed` হলে Regular, আর রূপ বদলে গেলে Irregular Verb বলে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Separate into Regular & Irregular: lived, began, stitched, took, made, filled."
+        },
+        {
+          "answer_outline_bn": "Why the Nakshi Kantha was **‘more than just a quilt’** for Adiba:\n1. **Symbol of Love:** Her grandmother spent many days and nights stitching it by hand with great care as a birthday gift.\n2. **Stories in Every Stitch:** Her father told her that the stitches, colours, and flower-and-bird patterns each had a story to tell.\n3. **Homeland Connection:** Living far away in New York, wrapping herself in the cozy quilt reminded Adiba of her village and Bangladesh.\n4. **Rich Tradition:** It proudly carries the timeless folk art and cultural heritage of her motherland.\nনকশিকাঁথা কেবল শীতের কাঁথা নয়—এটি ভালোবাসা, স্মৃতি ও বাংলাদেশের ঐতিহ্যের প্রতীক।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Why was the Nakshi Kantha 'more than just a quilt' for Adiba?"
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u18-fb1",
+      "items": [
+        {
+          "answer_bn": "lives",
+          "id": "en5-u18-fb1-1",
+          "pdf_page": 105,
+          "prompt_bn": "Adiba _____ in New York."
+        },
+        {
+          "answer_bn": "visits",
+          "id": "en5-u18-fb1-2",
+          "pdf_page": 105,
+          "prompt_bn": "She _____ her grandmother once a year."
+        },
+        {
+          "answer_bn": "made",
+          "id": "en5-u18-fb1-3",
+          "pdf_page": 105,
+          "prompt_bn": "Last year, her grandmother _____ a Nakshi Kantha for her."
+        },
+        {
+          "answer_bn": "took",
+          "id": "en5-u18-fb1-4",
+          "pdf_page": 105,
+          "prompt_bn": "It _____ many days to stitch beautiful patterns."
+        },
+        {
+          "answer_bn": "was",
+          "id": "en5-u18-fb1-5",
+          "pdf_page": 105,
+          "prompt_bn": "Adiba _____ very happy because the quilt was cozy and warm."
+        },
+        {
+          "answer_bn": "told",
+          "id": "en5-u18-fb1-6",
+          "pdf_page": 105,
+          "prompt_bn": "It _____ a story through its designs."
+        }
+      ],
+      "pdf_page": 105,
+      "title_bn": "4.1 Correct Verb Forms — Adiba's Nakshi Kantha (মূল বই — p.99)",
+      "word_bank": [
+        "lives",
+        "visits",
+        "made",
+        "used",
+        "took",
+        "gave",
+        "was",
+        "told"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5181e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "পঞ্চম শ্রেণিতে পড়ার সময় আদিবা নিউইয়র্কে (New York) চলে যায়।",
+      "id": "en5-u18-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "London",
+        "New York",
+        "Jakarta",
+        "Dhaka"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Where did Adiba move when she was in class five?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 103,
+        "quote_bn": "moved to New York"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5182e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "তিনি পুরনো রঙিন শাড়ির টুকরো (colourful pieces of old sarees) জোগাড় করেছিলেন।",
+      "id": "en5-u18-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "New paper",
+        "Old sarees",
+        "Wool threads only",
+        "Plastic sheets"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did Adiba's grandmother gather to make the Nakshi Kantha?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 104,
+        "quote_bn": "colourful pieces of old sarees"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5183e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "নকশায় ছিল ফুল ও পাখি (flowers and birds)।",
+      "id": "en5-u18-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Cars and planes",
+        "Flowers and birds",
+        "Numbers and letters",
+        "Mountains"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What patterns did she stitch on the Kantha?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 104,
+        "quote_bn": "pattern of flowers and birds"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5184e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "tradition অর্থ দীর্ঘদিন ধরে চলে আসা রীতি বা ঐতিহ্য।",
+      "id": "en5-u18-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Needle and thread",
+        "A warm cover",
+        "A way of doing something for a long time",
+        "A repeating design"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What does 'tradition' mean (1.1)?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 103,
+        "quote_bn": "existed for a long time"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5185e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "take → took -d/-ed নিয়ম মানে না, তাই এটি irregular verb।",
+      "id": "en5-u18-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "stitch → stitched",
+        "wrap → wrapped",
+        "take → took",
+        "visit → visited"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which verb is an IRREGULAR verb?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 105,
+        "quote_bn": "take → took"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5186e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "begin-এর Simple Past রূপ হলো began।",
+      "id": "en5-u18-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "begined",
+        "began",
+        "begun",
+        "begins"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is the past form of 'begin'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 105,
+        "quote_bn": "begin → began"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5187e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "কাঁথার সেলাই, রং ও নকশা (stitch, colour and pattern) একটি গল্প বলে।",
+      "id": "en5-u18-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Only the price",
+        "The stitch, colour and pattern",
+        "The shop name",
+        "The box"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "According to Adiba's father, what had a story to tell?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 104,
+        "quote_bn": "stitch, colour and pattern"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "She gathered colourful pieces of old sarees to sew the Nakshi Kantha.",
+      "id": "en5-u18-sq1",
+      "marks": 2,
+      "pdf_page": 104,
+      "prompt_bn": "2.1 a. What did Adiba's grandmother gather for sewing the Kantha?"
+    },
+    {
+      "answer_bn": "She made beautiful patterns of flowers and birds.",
+      "id": "en5-u18-sq2",
+      "marks": 2,
+      "pdf_page": 104,
+      "prompt_bn": "2.1 b. What patterns did she make on the Kantha?"
+    },
+    {
+      "answer_bn": "It took many days and nights to complete the Nakshi Kantha.",
+      "id": "en5-u18-sq3",
+      "marks": 2,
+      "pdf_page": 104,
+      "prompt_bn": "2.1 c. How long did it take to complete the Kantha?"
+    },
+    {
+      "answer_bn": "Through its stitch, colour, and pattern, it carried memories and told the story of her grandmother's love and homeland tradition.",
+      "id": "en5-u18-sq4",
+      "marks": 2,
+      "pdf_page": 104,
+      "prompt_bn": "2.1 d. How did the Kantha tell a story?"
+    },
+    {
+      "answer_bn": "She felt happy, cozy, and warm because it symbolised her grandmother's love and Bangladesh's rich tradition.",
+      "id": "en5-u18-sq5",
+      "marks": 2,
+      "pdf_page": 104,
+      "prompt_bn": "2.1 e. How did Adiba feel when she wrapped herself in the quilt?"
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.1 Dictionary Matching & 1.2 Full Passage: Adiba's Nakshi Kantha (p.97–98)",
+      "pdf_page": 103,
+      "points_bn": [
+        "1.1 Dictionary Match (p.97): **stitch → ii** (use needle & thread to repair/join) | **quilt → iii** (warm bed cover of two layers) | **wrap → iv** (cover/surround with cloth/paper) | **pattern → v** (design repeating shapes, colours, lines) | **tradition → i** (way of doing something for a long time)।",
+        "1.2 Story: When **Adiba** was in class five, she moved to **New York** with her parents. Her grandmother lives in a **village in Bangladesh**. Adiba visited her grandmother once every year.",
+        "Last year, her grandmother decided to sew a special **Nakshi Kantha** for Adiba's birthday. It is a **traditional handmade quilt**. She gathered **colourful pieces of old sarees**, stitched them together with great care, and made a beautiful pattern of **flowers and birds** on it. It took **many days and nights**.",
+        "Before Adiba's birthday, her grandmother sent her the quilt. Adiba heard from her father that the **stitch, colour, and pattern** of the Kantha had a **story to tell**. It was a **symbol of her grandmother's love** and the **rich tradition of her homeland**."
+      ]
+    },
+    {
+      "heading_bn": "3.1 Simple Past Tense & 4.1 Paragraph Solved (বই: p.99)",
+      "pdf_page": 105,
+      "points_bn": [
+        "**Regular Verbs (-d/-ed)**: live → lived | visit → visited | decide → decided | stitch → stitched | fill → filled | wrap → wrapped | cherish → cherished।",
+        "**Irregular Verbs**: begin → began | make → made | take → took | tell → told | feel → felt | have → had | is/am → was।",
+        "4.1 Solved (p.99): Adiba **lives** in New York. She **visits** her grandmother once a year. Last year, her grandmother **made** a Nakshi Kantha for her. Her grandmother **used** colourful pieces of old sarees to make it. It **took** many days to stitch beautiful patterns of flowers and birds. Her grandmother **gave** her the quilt on her birthday. Adiba **was** very happy because the quilt was cozy and warm and it **told** a story through its designs."
+      ]
+    }
+  ],
+  "title_bn": "Unit 18: Nakshi Kantha (নকশিকাঁথা)",
+  "title_en": "Unit 18: Nakshi Kantha",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    },
+    {
+      "description_bn": "ধাপে ধাপে ইংরেজি গল্প ও বাংলা অনুবাদ সাজিয়ে শেখো।",
+      "id": "en5-vis-story",
+      "kind": "svg-eng-story-sequencer",
+      "pdf_page": 112,
+      "title_bn": "Story Builder: Sequence & Plot (গল্প সাজানো ল্যাব)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Stitched them with great care.",
+      "id": "en5-u18-v1",
+      "meaning_bn": "সেলাই করা / ফোঁড় দেওয়া",
+      "pdf_page": 103,
+      "word_bn": "stitch"
+    },
+    {
+      "example_bn": "A traditional handmade quilt.",
+      "id": "en5-u18-v2",
+      "meaning_bn": "কাঁথা / লেপ",
+      "pdf_page": 103,
+      "word_bn": "quilt"
+    },
+    {
+      "example_bn": "Wrapped herself with the quilt.",
+      "id": "en5-u18-v3",
+      "meaning_bn": "জড়িয়ে নেওয়া / মোড়ানো",
+      "pdf_page": 103,
+      "word_bn": "wrap"
+    },
+    {
+      "example_bn": "Pattern of flowers and birds.",
+      "id": "en5-u18-v4",
+      "meaning_bn": "নকশা",
+      "pdf_page": 103,
+      "word_bn": "pattern"
+    },
+    {
+      "example_bn": "Rich tradition of her homeland.",
+      "id": "en5-u18-v5",
+      "meaning_bn": "ঐতিহ্য",
+      "pdf_page": 103,
+      "word_bn": "tradition"
+    },
+    {
+      "example_bn": "A traditional handmade quilt.",
+      "id": "en5-u18-v6",
+      "meaning_bn": "হাতে তৈরি",
+      "pdf_page": 104,
+      "word_bn": "handmade"
+    },
+    {
+      "example_bn": "Colourful pieces of old sarees.",
+      "id": "en5-u18-v7",
+      "meaning_bn": "শাড়ি",
+      "pdf_page": 104,
+      "word_bn": "saree"
+    },
+    {
+      "example_bn": "A symbol of grandmother's love.",
+      "id": "en5-u18-v8",
+      "meaning_bn": "প্রতীক",
+      "pdf_page": 104,
+      "word_bn": "symbol"
+    },
+    {
+      "example_bn": "Tradition of her homeland.",
+      "id": "en5-u18-v9",
+      "meaning_bn": "জন্মভূমি / স্বদেশ",
+      "pdf_page": 104,
+      "word_bn": "homeland"
+    },
+    {
+      "example_bn": "The quilt was cozy and warm.",
+      "id": "en5-u18-v10",
+      "meaning_bn": "আরামদায়ক ও উষ্ণ",
+      "pdf_page": 105,
+      "word_bn": "cozy"
+    },
+    {
+      "example_bn": "stitch → stitched.",
+      "id": "en5-u18-v11",
+      "meaning_bn": "নিয়মিত ক্রিয়া (-d/-ed যুক্ত)",
+      "pdf_page": 105,
+      "word_bn": "regular verb"
+    },
+    {
+      "example_bn": "make → made, take → took.",
+      "id": "en5-u18-v12",
+      "meaning_bn": "অনিয়মিত ক্রিয়া (রূপ বদলায়)",
+      "pdf_page": 105,
+      "word_bn": "irregular verb"
+    }
+  ]
+}

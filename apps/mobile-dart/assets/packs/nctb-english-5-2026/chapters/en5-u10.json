@@ -1,0 +1,470 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "The poem teaches us to enjoy simple joys of childhood and the beauty of nature.",
+      "id": "en5-u10-bq1",
+      "intro_bn": "'The Swing' is a joyful poem written by Robert Louis Stevenson about a child's favourite outdoor play.",
+      "marks": 5,
+      "pdf_page": 58,
+      "points_bn": [
+        "1. The poet says going up in a swing into the blue sky is the pleasantest thing a child can do.",
+        "2. When the swing goes high over the wall, the child gets a wide view of the countryside.",
+        "3. From the sky, the child sees rivers, green trees, and grazing cattle.",
+        "4. As the swing comes down, the child sees the green garden and brown roof below.",
+        "5. Going up and down feels just like flying freely through the air."
+      ],
+      "prompt_bn": "Write the central idea / summary of the poem 'The Swing' in 5 sentences (with Bangla translation)."
+    }
+  ],
+  "chapter_id": "en5-u10",
+  "chapter_number": 10,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Word A",
+        "Word B (Rhymes with)",
+        "Stanza"
+      ],
+      "id": "en5-u10-cmp1",
+      "pdf_page": 59,
+      "rows": [
+        [
+          "swing",
+          "thing",
+          "Stanza 1"
+        ],
+        [
+          "blue",
+          "do",
+          "Stanza 1"
+        ],
+        [
+          "wall",
+          "all",
+          "Stanza 2"
+        ],
+        [
+          "wide",
+          "countryside",
+          "Stanza 2"
+        ],
+        [
+          "green",
+          "seen (note: in stanza 3: green—again)",
+          "Extra rhyme"
+        ],
+        [
+          "brown",
+          "down",
+          "Stanza 3"
+        ]
+      ],
+      "title_bn": "2.2 All Rhyming Words in 'The Swing' (সবগুলো ছন্দের মিল — p.53)"
+    }
+  ],
+  "content_hash": "sha256:2027e5410f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e510c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u10-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 58,
+        "quote_bn": "Over the countryside"
+      },
+      "stem_bn": "Read stanza 2: 'Up in the air and over the wall, / Till I can see so wide, / Rivers and trees and cattle and all / Over the countryside—'",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The poem *The Swing* was written by **Robert Louis Stevenson**.",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Who wrote this poem?"
+        },
+        {
+          "answer_outline_bn": "Two rhyming word pairs from the poem (Activity 2.2):\n1. **wall — all** (Stanza 2)\n2. **wide — countryside** (Stanza 2)\n(Other pairs: *swing — thing*, *blue — do*, *brown — down*.)",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Write two rhyming pairs from the poem."
+        },
+        {
+          "answer_outline_bn": "What the child sees from high up on the swing across the three stanzas:\n1. **Blue Sky & Wide View:** Looking up into the air so blue and over the wall across the wide land.\n2. **Countryside:** Seeing rivers, green trees, and grazing cattle stretching across the countryside.\n3. **Down Below:** Looking down on the **green garden** and the **brown roof** as the swing flies up and down.",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Describe what the child sees from up in the air."
+        },
+        {
+          "answer_outline_bn": "Four sentences describing my own joyful swinging experience:\n1. Last Friday afternoon, I went to our school playground with my friends to ride on the big swing.\n2. As my friend pushed me higher, I felt the cool breeze blowing across my face and hair.\n3. From up in the air, I could see green mango trees, blooming flowers, rooftops, and bright white clouds.\n4. Going up and down made me feel as light and free as a flying bird—it was truly wonderful!\nদোলনায় চড়া শৈশবের সবচেয়ে মজার ও সতেজ অভিজ্ঞতাগুলোর একটি।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write 4 sentences about your own swinging experience."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u10-fb1",
+      "items": [
+        {
+          "answer_bn": "blue",
+          "id": "en5-u10-fb1-1",
+          "pdf_page": 58,
+          "prompt_bn": "Up in the air so _____?"
+        },
+        {
+          "answer_bn": "pleasantest",
+          "id": "en5-u10-fb1-2",
+          "pdf_page": 58,
+          "prompt_bn": "Oh, I do think it the _____ thing ever a child can do!"
+        },
+        {
+          "answer_bn": "cattle",
+          "id": "en5-u10-fb1-3",
+          "pdf_page": 58,
+          "prompt_bn": "Rivers and trees and _____ and all"
+        },
+        {
+          "answer_bn": "countryside",
+          "id": "en5-u10-fb1-4",
+          "pdf_page": 58,
+          "prompt_bn": "Over the _____—"
+        },
+        {
+          "answer_bn": "brown",
+          "id": "en5-u10-fb1-5",
+          "pdf_page": 58,
+          "prompt_bn": "Down on the roof so _____—"
+        }
+      ],
+      "pdf_page": 58,
+      "title_bn": "Complete the Poem Lines (কবিতার লাইন পূরণ করো)",
+      "word_bank": [
+        "blue",
+        "pleasantest",
+        "cattle",
+        "countryside",
+        "brown"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5101e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "'The Swing' কবিতার কবি Robert Louis Stevenson।",
+      "id": "en5-u10-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Margaret Wise Brown",
+        "Robert Louis Stevenson",
+        "Shel Silverstein",
+        "Robert Frost"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who wrote the poem 'The Swing'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 58,
+        "quote_bn": "Robert Louis Stevenson"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5102e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "দোলনায় চড়ে ওপরে ওঠাকে কবি সবচেয়ে আনন্দদায়ক কাজ বলেছেন।",
+      "id": "en5-u10-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Swimming",
+        "Going up in a swing",
+        "Sleeping",
+        "Reading"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What does the poet call 'the pleasantest thing ever a child can do'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 58,
+        "quote_bn": "go up in a swing"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5103e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "সবুজ বাগান (garden green) এবং বাদামি ছাদ (roof so brown)।",
+      "id": "en5-u10-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Brown",
+        "Blue",
+        "Green",
+        "Yellow"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What colour is the garden in the poem?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 58,
+        "quote_bn": "garden green"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5104e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "কবিতায় আছে: Down on the roof so brown।",
+      "id": "en5-u10-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Red",
+        "Green",
+        "Brown",
+        "White"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What colour is the roof in the poem?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 58,
+        "quote_bn": "roof so brown"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5105e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "wide এর সাথে countryside ছন্দ মেলে।",
+      "id": "en5-u10-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "brown",
+        "countryside",
+        "blue",
+        "swing"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which word rhymes with 'wide'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 58,
+        "quote_bn": "wide ... countryside"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5106e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "কবি নদী, গাছপালা ও গবাদিপশু (rivers, trees, cattle) সবই দেখতে পান।",
+      "id": "en5-u10-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "i and ii",
+        "ii and iii",
+        "i and iii",
+        "i, ii and iii"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What does the speaker see over the wall? (i) rivers (ii) trees (iii) cattle.",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 58,
+        "quote_bn": "Rivers and trees and cattle"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5107e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "wall ও all একই ছন্দে উচ্চারিত হয়।",
+      "id": "en5-u10-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "blue",
+        "all",
+        "down",
+        "thing"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is the rhyming pair for 'wall'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 58,
+        "quote_bn": "wall ... all"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "The poem is about the joy and excitement of a child riding high on a swing and seeing the beauty around.",
+      "id": "en5-u10-sq1",
+      "marks": 2,
+      "pdf_page": 59,
+      "prompt_bn": "2.1 a. What is the poem about?"
+    },
+    {
+      "answer_bn": "The speaker sees rivers, trees, cattle, the wide countryside, the green garden, and the brown roof.",
+      "id": "en5-u10-sq2",
+      "marks": 2,
+      "pdf_page": 59,
+      "prompt_bn": "2.1 b. What does the speaker see when the swing goes up?"
+    },
+    {
+      "answer_bn": "The speaker feels very joyful and thinks swinging is the pleasantest thing a child can ever do.",
+      "id": "en5-u10-sq3",
+      "marks": 2,
+      "pdf_page": 59,
+      "prompt_bn": "2.1 c. How does the speaker feel while swinging?"
+    },
+    {
+      "answer_bn": "Yes, we have a swing on our school playground. From it, I can see green trees, flower beds, rooftops, and the blue sky.",
+      "id": "en5-u10-sq4",
+      "marks": 2,
+      "pdf_page": 59,
+      "prompt_bn": "2.1 d. Do you have a swing at your school or home? What do you see from it?"
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.1 Full Poem: 'The Swing' — লাইন বাই লাইন বাংলা অনুবাদসহ (বই: p.52)",
+      "pdf_page": 58,
+      "points_bn": [
+        "Stanza 1 (স্তবক ১):",
+        "How do you like to go up in a swing, / Up in the air so blue? — দোলনায় চড়ে ওপরে উঠতে তোমার কেমন লাগে, ওই নীল আকাশের বাতাসে?",
+        "Oh, I do think it the pleasantest thing / Ever a child can do! — ওহ, আমার তো মনে হয় কোনো শিশু যা করতে পারে, এটিই সবচেয়ে আনন্দদায়ক কাজ!",
+        "Stanza 2 (স্তবক ২):",
+        "Up in the air and over the wall, / Till I can see so wide, — বাতাসে ওপরে উঠে দেওয়ালেরও ওপারে, যতদূর চোখে পড়ে বিস্তৃত দৃশ্য,",
+        "Rivers and trees and cattle and all / Over the countryside— — নদী, গাছপালা, গবাদিপশু আর সবকিছু — ওই গ্রামীণ প্রান্তর জুড়ে—",
+        "Stanza 3 (স্তবক ৩):",
+        "Till I look down on the garden green, / Down on the roof so brown— — যতক্ষণ না নিচে সবুজ বাগানের দিকে তাকাই, তাকাই বাদামি ছাদের ওপর—",
+        "Up in the air I go flying again, / Up in the air and down! — আবার আমি বাতাসে উড়ে যাই ওপরে, ওপরে আর নিচে!"
+      ]
+    }
+  ],
+  "title_bn": "Unit 10: Poem: The Swing (কবিতা: দোলনা — Robert Louis Stevenson)",
+  "title_en": "Unit 10: Poem: The Swing",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    },
+    {
+      "description_bn": "ধাপে ধাপে ইংরেজি গল্প ও বাংলা অনুবাদ সাজিয়ে শেখো।",
+      "id": "en5-vis-story",
+      "kind": "svg-eng-story-sequencer",
+      "pdf_page": 112,
+      "title_bn": "Story Builder: Sequence & Plot (গল্প সাজানো ল্যাব)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Go up in a swing.",
+      "id": "en5-u10-v1",
+      "meaning_bn": "দোলনা",
+      "pdf_page": 58,
+      "word_bn": "swing"
+    },
+    {
+      "example_bn": "Up in the air so blue.",
+      "id": "en5-u10-v2",
+      "meaning_bn": "নীল আকাশের বাতাস",
+      "pdf_page": 58,
+      "word_bn": "air so blue"
+    },
+    {
+      "example_bn": "The pleasantest thing.",
+      "id": "en5-u10-v3",
+      "meaning_bn": "সবচেয়ে আনন্দদায়ক (superlative)",
+      "pdf_page": 58,
+      "word_bn": "pleasantest"
+    },
+    {
+      "example_bn": "Over the wall.",
+      "id": "en5-u10-v4",
+      "meaning_bn": "দেওয়াল",
+      "pdf_page": 58,
+      "word_bn": "wall"
+    },
+    {
+      "example_bn": "Till I can see so wide.",
+      "id": "en5-u10-v5",
+      "meaning_bn": "বিস্তৃত / অনেক দূর পর্যন্ত",
+      "pdf_page": 58,
+      "word_bn": "wide"
+    },
+    {
+      "example_bn": "Rivers and trees and cattle.",
+      "id": "en5-u10-v6",
+      "meaning_bn": "গবাদিপশু (গরু-ছাগল)",
+      "pdf_page": 58,
+      "word_bn": "cattle"
+    },
+    {
+      "example_bn": "Over the countryside.",
+      "id": "en5-u10-v7",
+      "meaning_bn": "গ্রামাঞ্চল / গ্রামীণ প্রান্তর",
+      "pdf_page": 58,
+      "word_bn": "countryside"
+    },
+    {
+      "example_bn": "Down on the garden green.",
+      "id": "en5-u10-v8",
+      "meaning_bn": "সবুজ বাগান",
+      "pdf_page": 58,
+      "word_bn": "garden green"
+    },
+    {
+      "example_bn": "Down on the roof so brown.",
+      "id": "en5-u10-v9",
+      "meaning_bn": "বাদামি রঙের ছাদ",
+      "pdf_page": 58,
+      "word_bn": "roof so brown"
+    },
+    {
+      "example_bn": "I go flying again.",
+      "id": "en5-u10-v10",
+      "meaning_bn": "উড়ে যাওয়া",
+      "pdf_page": 58,
+      "word_bn": "flying"
+    },
+    {
+      "example_bn": "Swing rhymes with thing.",
+      "id": "en5-u10-v11",
+      "meaning_bn": "ছন্দের মিলযুক্ত শব্দ",
+      "pdf_page": 59,
+      "word_bn": "rhyme / rhyming"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+# Dependencies & builds
+node_modules/
+dist/
+.wrangler/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/target/
+.dart_tool/
+build/
+apps/mobile-dart/.flutter-plugins*
+apps/mobile-dart/pubspec.lock
+apps/web-mobile/android/
+apps/web-mobile/ios/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Databases (root & nested)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Local data, caches & large generated/source folders (root & nested)
+**/data/private/
+**/data/reports/
+**/data/cache/
+**/data/source_pdfs/
+**/data/public_books/
+**/data/tts_cache/
+**/data/nctb-packs/
+**/data/nctb-bangla-5/
+
+# Large binaries & generated media/archives
+*.pdf
+!apps/web-mobile/public/samples/phy9-ch03-sample.pdf
+*.mp3
+*.apk
+*.aab
+*.ipa
+*.zip
+*.tar.gz
+
+# Browser QA / tooling / OS / editor artifacts
+.playwright-mcp/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/

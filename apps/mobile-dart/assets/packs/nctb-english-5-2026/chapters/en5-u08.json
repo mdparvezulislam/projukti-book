@@ -1,0 +1,525 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "I shared all my experiences with my family. It was truly an unforgettable day!",
+      "id": "en5-u08-bq1",
+      "intro_bn": "Last month, our class went on an exciting field trip to the Liberation War Museum in Agargaon, Dhaka.",
+      "marks": 5,
+      "pdf_page": 50,
+      "points_bn": [
+        "1. Departure: We started from our school by bus at 9:00 a.m. with our class teacher.",
+        "2. Arrival: We reached the museum at 10:00 a.m., and a friendly guide welcomed us.",
+        "3. Documentary: First, we watched a short documentary on the bravery and sacrifice of our freedom fighters.",
+        "4. Galleries: At 10:30 a.m., we visited the galleries and saw old photographs, handwritten letters, weapons, and personal belongings.",
+        "5. Return: We thanked our guide, left the museum at 12:30 p.m., and returned safely to school at 1:30 p.m."
+      ],
+      "prompt_bn": "4.1 Write a short composition about 'A Field Trip I Enjoyed' using a.m. and p.m. (মূল বই p.44)."
+    }
+  ],
+  "chapter_id": "en5-u08",
+  "chapter_number": 8,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Activity (কাজ)",
+        "Time (সময়)"
+      ],
+      "id": "en5-u08-cmp1",
+      "pdf_page": 47,
+      "rows": [
+        [
+          "Started from school by bus",
+          "9:00 a.m."
+        ],
+        [
+          "Reached the Liberation War Museum",
+          "10:00 a.m."
+        ],
+        [
+          "Started visiting different galleries",
+          "10:30 a.m. (half past ten)"
+        ],
+        [
+          "Left the museum",
+          "12:30 p.m."
+        ],
+        [
+          "Returned to school",
+          "1:30 p.m."
+        ]
+      ],
+      "title_bn": "2.2 Museum Trip Timeline (সময়সূচি সমাধান — p.41)"
+    },
+    {
+      "headers": [
+        "Digital Time",
+        "English Words",
+        "বাংলায় সময়"
+      ],
+      "id": "en5-u08-cmp2",
+      "pdf_page": 49,
+      "rows": [
+        [
+          "10:15",
+          "quarter past ten",
+          "দশটা পনেরো / সোয়া দশটা"
+        ],
+        [
+          "10:30",
+          "half past ten",
+          "সাড়ে দশটা"
+        ],
+        [
+          "10:45",
+          "quarter to eleven",
+          "পৌনে এগারোটা"
+        ],
+        [
+          "12:00 midnight",
+          "12:00 a.m.",
+          "রাত ১২টা (নতুন দিন শুরু)"
+        ],
+        [
+          "12:30 noon",
+          "12:30 p.m.",
+          "দুপুর সাড়ে ১২টা"
+        ]
+      ],
+      "title_bn": "Telling Time Cheat-Sheet (a.m./p.m., quarter, half — p.42–43)"
+    }
+  ],
+  "content_hash": "sha256:2027e5408f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e508c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u08-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 46,
+        "quote_bn": "Farhana Akhter"
+      },
+      "stem_bn": "Farhana Akhter filled out a form for a field trip on 03 June 2027. They started at 9:00 a.m., reached the museum at 10:00 a.m., saw the galleries at 10:30 a.m., and returned at 1:30 p.m.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "Farhana's friend **Rabeya** sat next to her during the bus ride to the museum.",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Who sat next to Farhana on the bus?"
+        },
+        {
+          "answer_outline_bn": "They started from school at **9:00 a.m.** and reached the Liberation War Museum at **10:00 a.m.**\nTherefore, the bus journey took exactly **one hour (60 minutes)**.",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "How long did the bus ride to the museum take?"
+        },
+        {
+          "answer_outline_bn": "The three digital times written properly in English words (Activity 3.2.1):\n1. **7:45** → **quarter to eight** (৮টা বাজতে ১৫ মিনিট বাকি / পৌনে আটটা)\n2. **3:15** → **quarter past three** (৩টা বেজে ১৫ মিনিট / সোয়া তিনটা)\n3. **11:30** → **half past eleven** (সাড়ে এগারোটা)।\nমনে রাখো: 15 min = *quarter past*, 30 min = *half past*, 45 min = *quarter to*।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Write in words: 7:45, 3:15, 11:30."
+        },
+        {
+          "answer_outline_bn": "Completed example of a Museum Field Trip Registration Form (Activity 5.1):\n1. **Name:** Nafisa Akhter | **Class:** Five | **Section:** A | **Roll:** 08\n2. **Emergency Contact No.:** +880 17XX-XXXXXX\n3. **Present Address:** House No. 12, Road No. 4, Wari, Sutrapur, Dhaka\n4. **Date & Signature:** 03 June 2027 — *Nafisa Akhter*\nসব তথ্য স্পষ্ট ও নির্ভুলভাবে লিখলে ফর্ম পূরণে পূর্ণ নম্বর পাওয়া যায়।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Fill in 4 fields of a museum trip form for yourself."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u08-fb1",
+      "items": [
+        {
+          "answer_bn": "10:15 a.m.",
+          "id": "en5-u08-fb1-1",
+          "pdf_page": 49,
+          "prompt_bn": "It is 10:15 in the morning → _____"
+        },
+        {
+          "answer_bn": "12:30 p.m.",
+          "id": "en5-u08-fb1-2",
+          "pdf_page": 49,
+          "prompt_bn": "It is 12:30 at noon → _____"
+        },
+        {
+          "answer_bn": "8:45 p.m.",
+          "id": "en5-u08-fb1-3",
+          "pdf_page": 49,
+          "prompt_bn": "It is 8:45 at night → _____"
+        },
+        {
+          "answer_bn": "12:00 a.m.",
+          "id": "en5-u08-fb1-4",
+          "pdf_page": 49,
+          "prompt_bn": "It is 12:00 o'clock at midnight → _____"
+        },
+        {
+          "answer_bn": "1:45 a.m.",
+          "id": "en5-u08-fb1-5",
+          "pdf_page": 49,
+          "prompt_bn": "It is 1:45 at midnight → _____"
+        }
+      ],
+      "pdf_page": 49,
+      "title_bn": "3.1.1 Fill in a.m. / p.m. Correctly (মূল বই — p.43)",
+      "word_bank": [
+        "10:15 a.m.",
+        "12:30 p.m.",
+        "8:45 p.m.",
+        "12:00 a.m.",
+        "1:45 a.m."
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5081e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মুক্তিযুদ্ধ জাদুঘর ঢাকার আগারগাঁওয়ে (Agargaon, Dhaka) অবস্থিত।",
+      "id": "en5-u08-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Mirpur, Dhaka",
+        "Agargaon, Dhaka",
+        "Wari, Dhaka",
+        "Dhanmondi, Dhaka"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Where is the Liberation War Museum located?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 46,
+        "quote_bn": "Agargaon, Dhaka"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5082e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "শ্রেণিশিক্ষক ছিলেন Mr. Khan, আর গাইড ছিলেন Mr. Kamal।",
+      "id": "en5-u08-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Mr. Kamal",
+        "Mr. Khan",
+        "Mr. Rakib",
+        "Ms. Anita"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who was the class teacher on the trip?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 46,
+        "quote_bn": "class teacher, Mr. Khan"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5083e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "সকাল ৯টায় রওনা দিয়ে ১০টায় জাদুঘরে পৌঁছায়।",
+      "id": "en5-u08-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "9:00 a.m.",
+        "10:00 a.m.",
+        "10:30 a.m.",
+        "12:30 p.m."
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What time did they reach the museum?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 46,
+        "quote_bn": "reached the museum at 10:00 a.m."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5084e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "১১টা বাজতে ১৫ মিনিট বাকি = quarter to eleven।",
+      "id": "en5-u08-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "quarter past ten",
+        "half past ten",
+        "quarter to eleven",
+        "quarter to ten"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "How do you say '10:45' in English?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 49,
+        "quote_bn": "quarter to eleven"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5085e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "রাত ১২টা থেকে দুপুর ১১:৫৯ পর্যন্ত a.m. বসে।",
+      "id": "en5-u08-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "1:45 p.m.",
+        "1:45 a.m.",
+        "13:45 p.m.",
+        "12:45 a.m."
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which time is '1:45 at midnight'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 49,
+        "quote_bn": "1:45 a.m."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5086e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ফ্লাইট নম্বর BG037, পাসপোর্ট নম্বর B01234567।",
+      "id": "en5-u08-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "B01234567",
+        "BG037",
+        "2030",
+        "037BG"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is the flight number in the Departure Card (5.2)?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 52,
+        "quote_bn": "BG037"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5087e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "পুরনো ছবি, মুক্তিযোদ্ধাদের চিঠি, অস্ত্র ও ব্যক্তিগত জিনিসপত্র সবই ছিল।",
+      "id": "en5-u08-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "i and ii",
+        "ii and iii",
+        "i and iii",
+        "i, ii and iii"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did they see inside the museum galleries? (i) old photographs (ii) handwritten letters (iii) weapons.",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 46,
+        "quote_bn": "photographs ... letters ... weapons"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "They reached the Liberation War Museum by bus. They started at 9:00 a.m. and arrived at 10:00 a.m.",
+      "id": "en5-u08-sq1",
+      "marks": 2,
+      "pdf_page": 47,
+      "prompt_bn": "2.1 a. How did the students reach the museum?"
+    },
+    {
+      "answer_bn": "The museum guide, Mr. Kamal, welcomed them warmly.",
+      "id": "en5-u08-sq2",
+      "marks": 2,
+      "pdf_page": 47,
+      "prompt_bn": "2.1 b. Who welcomed the students at the museum?"
+    },
+    {
+      "answer_bn": "The bravery, patriotism, and sacrifice of the freedom fighters inspired them deeply.",
+      "id": "en5-u08-sq3",
+      "marks": 2,
+      "pdf_page": 47,
+      "prompt_bn": "2.1 c. How did the students feel after watching the documentary?"
+    },
+    {
+      "answer_bn": "They saw old war photographs, handwritten letters of freedom fighters, weapons, and personal belongings of war heroes.",
+      "id": "en5-u08-sq4",
+      "marks": 2,
+      "pdf_page": 47,
+      "prompt_bn": "2.1 d. What did they see in the museum?"
+    },
+    {
+      "answer_bn": "It was memorable because they enjoyed the bus journey with friends and learned inspiring real stories about the Liberation War.",
+      "id": "en5-u08-sq5",
+      "marks": 2,
+      "pdf_page": 47,
+      "prompt_bn": "2.1 e. Why do you think the trip will be memorable?"
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.2 Full Story: Liberation War Museum Trip (সম্পূর্ণ গল্প ও বাংলা অনুবাদ — p.40–41)",
+      "pdf_page": 46,
+      "points_bn": [
+        "Farhana's school planned a field trip for the students of class Five. They asked the students to fill up a registration form for the trip. On a sunny morning, they started for the **Liberation War Museum** at **Agargaon, Dhaka**. Their class teacher, **Mr. Khan**, went with them. — ফারহানার স্কুল পঞ্চম শ্রেণির জন্য ঢাকার আগারগাঁওয়ে মুক্তিযুদ্ধ জাদুঘরে শিক্ষা সফরের আয়োজন করল। শ্রেণিশিক্ষক মিস্টার খান তাদের সাথে ছিলেন।",
+        "They started from their school by bus at **9:00 a.m.** The bus ride was filled with chatter and laughter. Farhana sat next to her friend, **Rabeya**. They sang songs together. — সকাল ৯টায় বাসে রওনা দিল। ফারহানা তার বন্ধু রাবেয়ার পাশে বসে গান গাইল।",
+        "When they reached the museum at **10:00 a.m.**, the museum guide, **Mr. Kamal**, greeted them. His welcoming attitude pleased them. — সকাল ১০টায় পৌঁছালে জাদুঘরের গাইড মিস্টার কামাল তাদের স্বাগত জানালেন।",
+        "First, they watched a short **documentary**. It showed the bravery of the freedom fighters during the Liberation War. Their patriotism and sacrifice inspired them. — প্রথমে তারা একটি সংক্ষিপ্ত প্রামাণ্যচিত্র (documentary) দেখল, যা মুক্তিযোদ্ধাদের সাহস, দেশপ্রেম ও আত্মত্যাগ দেখায়।",
+        "Around **half past ten (10:30 a.m.)**, they started visiting different galleries. Old photographs of the war, handwritten letters of the freedom fighters, their weapons, and personal belongings of the war heroes were displayed. — সকাল ১০:৩০টার দিকে তারা গ্যালারিগুলোতে পুরনো ছবি, মুক্তিযোদ্ধাদের হাতে লেখা চিঠি, অস্ত্র ও ব্যক্তিগত জিনিসপত্র দেখল।",
+        "Finally, they thanked their guide for his support and assistance. They left the museum at **12:30 p.m.** and returned to school at **1:30 p.m.** They shared their feelings and experiences with their families. — দুপুর ১২:৩০টায় জাদুঘর ছেড়ে ১:৩০টায় স্কুলে ফিরল।"
+      ]
+    },
+    {
+      "heading_bn": "2.2 Timeline Table & 3.1–3.2.1 Telling Time + Clocks (সময় বলা ও ঘড়ি — p.41–44)",
+      "pdf_page": 48,
+      "points_bn": [
+        "a.m. (ante meridiem): রাত ১২:০০টা থেকে দুপুর ১১:৫৯টা পর্যন্ত। p.m. (post meridiem): দুপুর ১২:০০টা থেকে রাত ১১:৫৯টা পর্যন্ত।",
+        "1 hour = 60 minutes | half an hour = 30 minutes | a quarter of an hour = 15 minutes।",
+        "3.1.1 সমাধান: a. 10:15 morning → **10:15 a.m.** | b. 12:30 noon → **12:30 p.m.** | c. 8:45 night → **8:45 p.m.** | d. 12:00 midnight → **12:00 a.m.** | e. 1:45 midnight → **1:45 a.m.**",
+        "3.2.1 Clock Faces Solved (p.44): Top-left = **quarter to eight (7:45)** | Top-right = **quarter past three (3:15)** | Bottom-left = **half past eleven (11:30)** | Bottom-right = **quarter to three (2:45)**।"
+      ]
+    },
+    {
+      "heading_bn": "5.1 Farhana's Registration Form & 5.2 Departure Card (ফর্ম পূরণ — p.45–46)",
+      "pdf_page": 51,
+      "points_bn": [
+        "5.1 Registration Form: Name: **Farhana Akhter**, Class: Five, Section: A, Roll: 08 | House No: **21/2**, Road: **Narinda Road**, Ward: **41**, Post Office: **Wari**, Thana: **Sutrapur**, District: **Dhaka**, Date: **03 June 2027**.",
+        "5.2 Departure Card (প্রদত্ত তথ্য): Passport Number = **B01234567**, Date of Expiry = **31 December 2030**, Flight Number = **BG037**। (বাকি ঘরে নিজের নাম, জন্মতারিখ, Nationality: Bangladeshi, Purpose of Visit: Travel/Tourism লিখতে হয়।)"
+      ]
+    }
+  ],
+  "title_bn": "Unit 8: A Field Trip to Remember (মনে রাখার মতো শিক্ষা সফর)",
+  "title_en": "Unit 8: A Field Trip to Remember",
+  "visuals": [
+    {
+      "description_bn": "ধাপে ধাপে ইংরেজি গল্প ও বাংলা অনুবাদ সাজিয়ে শেখো।",
+      "id": "en5-vis-story",
+      "kind": "svg-eng-story-sequencer",
+      "pdf_page": 112,
+      "title_bn": "Story Builder: Sequence & Plot (গল্প সাজানো ল্যাব)"
+    },
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "A field trip to the museum.",
+      "id": "en5-u08-v1",
+      "meaning_bn": "শিক্ষা সফর",
+      "pdf_page": 46,
+      "word_bn": "field trip"
+    },
+    {
+      "example_bn": "Fill up a registration form.",
+      "id": "en5-u08-v2",
+      "meaning_bn": "নিবন্ধন ফর্ম",
+      "pdf_page": 46,
+      "word_bn": "registration form"
+    },
+    {
+      "example_bn": "Filled with chatter and laughter.",
+      "id": "en5-u08-v3",
+      "meaning_bn": "আলাপচারিতা / খুটিনাটি গল্প",
+      "pdf_page": 46,
+      "word_bn": "chatter"
+    },
+    {
+      "example_bn": "Mr. Kamal was the museum guide.",
+      "id": "en5-u08-v4",
+      "meaning_bn": "পথপ্রদর্শক / গাইড",
+      "pdf_page": 46,
+      "word_bn": "guide"
+    },
+    {
+      "example_bn": "They watched a short documentary.",
+      "id": "en5-u08-v5",
+      "meaning_bn": "প্রামাণ্যচিত্র",
+      "pdf_page": 46,
+      "word_bn": "documentary"
+    },
+    {
+      "example_bn": "Bravery of the freedom fighters.",
+      "id": "en5-u08-v6",
+      "meaning_bn": "মুক্তিযোদ্ধা",
+      "pdf_page": 46,
+      "word_bn": "freedom fighter"
+    },
+    {
+      "example_bn": "Their patriotism inspired them.",
+      "id": "en5-u08-v7",
+      "meaning_bn": "দেশপ্রেম",
+      "pdf_page": 46,
+      "word_bn": "patriotism"
+    },
+    {
+      "example_bn": "Honoured their great sacrifice.",
+      "id": "en5-u08-v8",
+      "meaning_bn": "আত্মত্যাগ",
+      "pdf_page": 46,
+      "word_bn": "sacrifice"
+    },
+    {
+      "example_bn": "Visited different galleries.",
+      "id": "en5-u08-v9",
+      "meaning_bn": "প্রদর্শনী কক্ষ / গ্যালারি",
+      "pdf_page": 46,
+      "word_bn": "galleries"
+    },
+    {
+      "example_bn": "Personal belongings of war heroes.",
+      "id": "en5-u08-v10",
+      "meaning_bn": "ব্যক্তিগত জিনিসপত্র",
+      "pdf_page": 47,
+      "word_bn": "belongings"
+    },
+    {
+      "example_bn": "It was a memorable trip.",
+      "id": "en5-u08-v11",
+      "meaning_bn": "স্মরণীয়",
+      "pdf_page": 47,
+      "word_bn": "memorable"
+    },
+    {
+      "example_bn": "10:15 = quarter past ten.",
+      "id": "en5-u08-v12",
+      "meaning_bn": "সোয়া / সাড়ে",
+      "pdf_page": 49,
+      "word_bn": "quarter / half past"
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "I love my school library very much and always keep it quiet and tidy. — আমি আমার স্কুলের লাইব্রেরি খুব ভালোবাসি এবং সবসময় এটি শান্ত ও পরিপাটি রাখি।",
+      "id": "en5-u01-bq1",
+      "intro_bn": "A library is a quiet place where many books are kept for reading and borrowing. — লাইব্রেরি হলো এমন একটি শান্ত জায়গা যেখানে পড়া ও ধার নেওয়ার জন্য অনেক বই রাখা হয়।",
+      "marks": 5,
+      "pdf_page": 8,
+      "points_bn": [
+        "1. Our school has a big and clean library on the first floor. (আমাদের স্কুলে দোতলায় একটি বড় ও পরিষ্কার লাইব্রেরি আছে।)",
+        "2. It has many bookshelves full of storybooks, science fiction, biographies, and reference books. (এখানে গল্প, কল্পবিজ্ঞান, জীবনী ও সহায়ক বইয়ে ভরা অনেক তাক আছে।)",
+        "3. I go there with my friends during tiffin break to read books silently. (আমি বন্ধুদের সাথে টিফিনের সময় নীরবে বই পড়তে যাই।)",
+        "4. We can borrow books for a week using our library card. (আমরা লাইব্রেরি কার্ড ব্যবহার করে এক সপ্তাহের জন্য বই ধার নিতে পারি।)",
+        "5. Reading books in the library increases our knowledge and makes us happy. (লাইব্রেরিতে বই পড়লে আমাদের জ্ঞান বাড়ে ও মন আনন্দিত হয়।)"
+      ],
+      "prompt_bn": "Write a short composition (5 sentences / paragraph) about 'Our School Library' (or 'A Visit to a Library') with Bangla meaning."
+    },
+    {
+      "conclusion_bn": "Exam tip: Use greetings with rising tone (↗) and WH-questions with falling tone (↘). — সংলাপে সম্ভাষণ ও প্রাসঙ্গিক প্রশ্ন-উত্তর রাখলে পূর্ণ নম্বর পাওয়া যায়।",
+      "id": "en5-u01-bq2",
+      "intro_bn": "Introducing yourself politely and asking about hobbies builds friendship. — ভদ্রভাবে পরিচয় দেওয়া ও শখ নিয়ে কথা বলা বন্ধুত্ব গড়ে তোলে।",
+      "marks": 5,
+      "pdf_page": 8,
+      "points_bn": [
+        "Me: Hello! My name is Tahsin. Are you new in this class? (হ্যালো! আমার নাম তাহসিন। তুমি কি এই ক্লাসে নতুন?)",
+        "Friend: Hi! I'm Rafi. Yes, my family recently moved here. (হাই! আমি রাফি। হ্যাঁ, আমার পরিবার সম্প্রতি এখানে এসেছে।)",
+        "Me: Nice to meet you! Do you enjoy reading books? (পরিচিত হয়ে ভালো লাগলো! তোমার কি বই পড়তে ভালো লাগে?)",
+        "Friend: Yes, I love storybooks and science fiction. What about you? (হ্যাঁ, আমি গল্প ও কল্পবিজ্ঞান ভালোবাসি। তোমার?)",
+        "Me: I enjoy biographies of famous people. Let's visit our library tomorrow! (আমি বিখ্যাত ব্যক্তিদের জীবনী পছন্দ করি। চলো কাল লাইব্রেরিতে যাই!)"
+      ],
+      "prompt_bn": "Write a short dialogue between you and a new classmate about your favourite books and hobbies (with Bangla)."
+    }
+  ],
+  "chapter_id": "en5-u01",
+  "chapter_number": 1,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Sentence (বাক্য)",
+        "Tone (সুর)",
+        "কেন? (বাংলা নিয়ম)"
+      ],
+      "id": "en5-u01-cmp1",
+      "pdf_page": 12,
+      "rows": [
+        [
+          "My name is Rina.",
+          "Fall (↘)",
+          "সাধারণ বিবৃতিমূলক বাক্য (Statement)"
+        ],
+        [
+          "Are you new here?",
+          "Rise (↗)",
+          "Yes/No দিয়ে উত্তর দেওয়া যায়"
+        ],
+        [
+          "What about your hobby?",
+          "Fall (↘)",
+          "WH-প্রশ্ন (What)"
+        ],
+        [
+          "I enjoy painting colourful pictures.",
+          "Fall (↘)",
+          "সাধারণ বিবৃতিমূলক বাক্য"
+        ],
+        [
+          "Can you speak English?",
+          "Rise (↗)",
+          "Yes/No প্রশ্ন"
+        ],
+        [
+          "Good morning!",
+          "Rise (↗)",
+          "সম্ভাষণ (Greeting)"
+        ],
+        [
+          "How are you?",
+          "Fall (↘)",
+          "WH-প্রশ্ন (How)"
+        ],
+        [
+          "Do you like fruits?",
+          "Rise (↗)",
+          "Yes/No প্রশ্ন"
+        ],
+        [
+          "Why are you late today?",
+          "Fall (↘)",
+          "WH-প্রশ্ন (Why)"
+        ]
+      ],
+      "title_bn": "Rising (↗) vs Falling (↘) Tone — 3.3.1 পূর্ণ সমাধান (p.5–6)"
+    },
+    {
+      "headers": [
+        "Character (চরিত্র)",
+        "Favourite Books (প্রিয় বই)",
+        "অর্থ"
+      ],
+      "id": "en5-u01-cmp2",
+      "pdf_page": 8,
+      "rows": [
+        [
+          "Rupa (রূপা)",
+          "Storybooks & Science fiction",
+          "গল্পের বই ও কল্পবিজ্ঞান"
+        ],
+        [
+          "Omar (ওমর)",
+          "Biographies of famous people",
+          "বিখ্যাত ব্যক্তিদের জীবনী"
+        ],
+        [
+          "Rina (রিনা)",
+          "Science fiction",
+          "কল্পবিজ্ঞান"
+        ]
+      ],
+      "title_bn": "Characters' Book Choices (কে কোন বই পছন্দ করে?)"
+    }
+  ],
+  "content_hash": "sha256:2027e5401f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e501c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u01-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 8,
+        "quote_bn": "waiting for my library card"
+      },
+      "stem_bn": "Read the extract: Rina and Omar met a new girl Rupa at the public library. Rupa loved storybooks and science fiction. She couldn't borrow a book because she was waiting for her library card.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "Rupa was waiting for her library card to borrow books. — রূপা বই ধার নেওয়ার জন্য তার লাইব্রেরি কার্ডের অপেক্ষা করছিল।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Who was waiting for a library card?"
+        },
+        {
+          "answer_outline_bn": "Rupa loves reading two main kinds of books in her free time:\n1. She loves to read **storybooks** because they are joyful and imaginative. — সে গল্পের বই পড়তে ভালোবাসে।\n2. She is also fond of **science fiction**, just like her new friend Rina. — রিনার মতো সে-ও কল্পবিজ্ঞান পছন্দ করে।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Write two kinds of books Rupa likes to read."
+        },
+        {
+          "answer_outline_bn": "A library plays three vital roles in a student's life:\n1. **Reading Habit:** It provides a quiet, peaceful place to read regularly without distraction.\n2. **Variety of Books:** Students can borrow storybooks, science fiction, and biographies of famous people using a library card.\n3. **Knowledge & Growth:** Free access to many books improves vocabulary, imagination, and exam preparation.\nলাইব্রেরি শিক্ষার্থীদের পড়ার অভ্যাস গড়ে, নানা ধরনের বই দেয় এবং জ্ঞান ও শব্দভান্ডার বাড়ায়।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Write 3 sentences about why a library is important for students."
+        },
+        {
+          "answer_outline_bn": "According to the Rising (↗) and Falling (↘) intonation rules (Activity 3.3):\n1. **Are you new here? (↗)** — Yes/No question; our voice rises at the end.\n2. **Hello! (↗)** — Greeting; our voice rises politely.\n3. **What kind of books do you like? (↘)** — WH-question (What); our voice falls at the end.\n4. **I love reading books. (↘)** — Simple statement; our voice falls at the end.\nহ্যাঁ/না প্রশ্ন ও সম্ভাষণে সুর উপরে ওঠে (↗), আর বিবৃতিমূলক বাক্য ও WH-প্রশ্নে সুর নিচে নামে (↘)।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Rewrite 4 sentences from the dialogue with Rising (↗) or Falling (↘) tone marks."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u01-fb1",
+      "items": [
+        {
+          "answer_bn": "recently",
+          "id": "en5-u01-fb1-1",
+          "pdf_page": 7,
+          "prompt_bn": "Rupa's family has _____ moved to this neighbourhood."
+        },
+        {
+          "answer_bn": "biographies",
+          "id": "en5-u01-fb1-2",
+          "pdf_page": 8,
+          "prompt_bn": "Omar enjoys reading _____ of famous people."
+        },
+        {
+          "answer_bn": "science fiction",
+          "id": "en5-u01-fb1-3",
+          "pdf_page": 8,
+          "prompt_bn": "Rina finds _____ very interesting."
+        },
+        {
+          "answer_bn": "card",
+          "id": "en5-u01-fb1-4",
+          "pdf_page": 8,
+          "prompt_bn": "Rupa is waiting for her library _____."
+        },
+        {
+          "answer_bn": "borrow",
+          "id": "en5-u01-fb1-5",
+          "pdf_page": 8,
+          "prompt_bn": "We can _____ books from a public library."
+        }
+      ],
+      "pdf_page": 8,
+      "title_bn": "Unit 1 Extra Fill in the Blanks (Dialogue Practice)",
+      "word_bank": [
+        "recently",
+        "biographies",
+        "borrow",
+        "science fiction",
+        "card",
+        "neighbourhood"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5011e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "তারা বই পড়তে public library (পাবলিক লাইব্রেরি)-তে গিয়েছিল।",
+      "id": "en5-u01-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Bookshop",
+        "Public library",
+        "School hall",
+        "Park"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Where do Rina and Omar go to read books?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 7,
+        "quote_bn": "come to the public library"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5012e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "রূপা (Rupa) সম্প্রতি এই পাড়ায় এসেছে।",
+      "id": "en5-u01-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Rina",
+        "Sadia",
+        "Rupa",
+        "Upala"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who is the new girl in the library?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 7,
+        "quote_bn": "Hi, I'm Rupa."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5013e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ওমর বিখ্যাত ব্যক্তিদের জীবনী (biographies) পড়তে ভালোবাসে।",
+      "id": "en5-u01-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Comics",
+        "Storybooks",
+        "Biographies of famous people",
+        "Poetry"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What kind of books does Omar enjoy reading?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 8,
+        "quote_bn": "biographies of famous people"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5014e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "রূপার এখনো লাইব্রেরি কার্ড হয়নি; সে সেটার অপেক্ষায় আছে।",
+      "id": "en5-u01-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "She lost her bag",
+        "She is waiting for her library card",
+        "The library was closed",
+        "She didn't like any book"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Why has Rupa NOT borrowed any book today?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 8,
+        "quote_bn": "waiting for my library card"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5015e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "বইয়ের 3.1 অনুযায়ী সঠিক স্ট্রেস: to-MOR-row।",
+      "id": "en5-u01-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "TO-mor-row",
+        "to-MOR-row",
+        "to-mor-ROW",
+        "All equal"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which syllable is stressed in 'tomorrow'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 9,
+        "quote_bn": "to-MOR-row"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5016e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "Yes/No প্রশ্ন এবং সম্ভাষণে সুর উপরে ওঠে (Rising Tone ↗)।",
+      "id": "en5-u01-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "What is your name?",
+        "Are you new here?",
+        "I love reading.",
+        "Why are you late today?"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which sentence ends with a RISING tone (↗)?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 11,
+        "quote_bn": "Are you new here?"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5017e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "WH-প্রশ্ন (Who, What, When, Where, Why, How)-এর শেষে সুর নিচে নামে।",
+      "id": "en5-u01-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Hello!",
+        "Good morning!",
+        "Do you like fruits?",
+        "How are you?"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which sentence ends with a FALLING tone (↘)?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 11,
+        "quote_bn": "How are you?"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5018e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "hard",
+      "explanation_bn": "রিনা কল্পবিজ্ঞান পছন্দ করে এবং রূপা বলেছে সে-ও কল্পবিজ্ঞান (science fiction) পছন্দ করে।",
+      "id": "en5-u01-m8",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Only i",
+        "Only ii",
+        "i and iii",
+        "ii and iii"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which book type do BOTH Rina and Rupa like? (i) storybooks (ii) science fiction (iii) biographies. Select correct:",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 8,
+        "quote_bn": "also fond of reading science fiction"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "Rina and Omar are in the public library. — রিনা ও ওমর পাবলিক লাইব্রেরিতে আছে।",
+      "id": "en5-u01-sq1",
+      "marks": 2,
+      "pdf_page": 9,
+      "prompt_bn": "2.1 a. Where are Rina and Omar?"
+    },
+    {
+      "answer_bn": "They go there to read books. — তারা সেখানে বই পড়তে যায়।",
+      "id": "en5-u01-sq2",
+      "marks": 2,
+      "pdf_page": 9,
+      "prompt_bn": "2.1 b. Why do they go there?"
+    },
+    {
+      "answer_bn": "Rupa is the new person there. Her family has recently moved to the neighbourhood. — রূপা সেখানে নতুন। তার পরিবার সম্প্রতি এই পাড়ায় এসেছে।",
+      "id": "en5-u01-sq3",
+      "marks": 2,
+      "pdf_page": 9,
+      "prompt_bn": "2.1 c. Who is the new person there?"
+    },
+    {
+      "answer_bn": "Rina likes science fiction books and Omar enjoys reading biographies of famous people. — রিনা কল্পবিজ্ঞান ও ওমর বিখ্যাত ব্যক্তিদের জীবনী পছন্দ করে।",
+      "id": "en5-u01-sq4",
+      "marks": 2,
+      "pdf_page": 9,
+      "prompt_bn": "2.1 d. What kinds of books do Rina and Omar like?"
+    },
+    {
+      "answer_bn": "Rupa loves to read storybooks and she is also fond of science fiction. — রূপা গল্পের বই পড়তে ভালোবাসে এবং কল্পবিজ্ঞানও তার পছন্দ।",
+      "id": "en5-u01-sq5",
+      "marks": 2,
+      "pdf_page": 9,
+      "prompt_bn": "2.1 e. What is Rupa's favourite kind of books?"
+    },
+    {
+      "answer_bn": "Our voice rises for greetings and yes/no questions (e.g., Hello! Are you new here?). It falls for statements and WH-questions (e.g., My name is Rina. How are you?). — সম্ভাষণ ও হ্যাঁ/না প্রশ্নে সুর ওঠে; বিবৃতি ও WH-প্রশ্নে সুর নামে।",
+      "id": "en5-u01-sq6",
+      "marks": 2,
+      "pdf_page": 11,
+      "prompt_bn": "Extra: When does our voice rise (↗) and when does it fall (↘)?"
+    },
+    {
+      "answer_bn": "A stressed syllable is the part of a word pronounced slightly louder and stronger, like en-JOY and LI-brar-y. — শব্দের যে অংশ একটু বেশি জোরে উচ্চারিত হয় তা-ই stressed syllable।",
+      "id": "en5-u01-sq7",
+      "marks": 2,
+      "pdf_page": 9,
+      "prompt_bn": "Extra: What is a stressed syllable? Give two examples."
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.1–1.2 Full Dialogue: Rina, Omar & Rupa (সম্পূর্ণ কথোপকথন — বই: p.1–2)",
+      "pdf_page": 7,
+      "points_bn": [
+        "Scene: Rina and Omar come to the public library to read books. They see a new girl in the library today. She is looking for some books on the bookshelves. On their way back home, they introduce themselves to her. — রিনা ও ওমর বই পড়তে পাবলিক লাইব্রেরিতে এসেছে। আজ তারা লাইব্রেরিতে একটি নতুন মেয়েকে দেখে। সে বইয়ের তাকে কিছু বই খুঁজছে। বাড়ি ফেরার পথে তারা তার সাথে পরিচিত হয়।",
+        "Rina: Hello! My name's Rina. Are you new here? — হ্যালো! আমার নাম রিনা। তুমি কি এখানে নতুন?",
+        "Rupa: Hi, I'm Rupa. My family has recently moved to this neighbourhood. — হাই, আমি রূপা। আমার পরিবার সম্প্রতি এই পাড়ায় (মহল্লায়) এসেছে।",
+        "Omar: Hi, Rupa! I'm Omar. You were looking for books in the library. Do you enjoy reading? — হাই রূপা! আমি ওমর। তুমি লাইব্রেরিতে বই খুঁজছিলে। তোমার কি পড়তে ভালো লাগে?",
+        "Rupa: Yes, I love reading books. — হ্যাঁ, আমি বই পড়তে ভালোবাসি।",
+        "Rina: What kind of books do you like to read? — তুমি কোন ধরনের বই পড়তে পছন্দ করো?",
+        "Rupa: I love to read storybooks. What about you, Omar? — আমি গল্পের বই পড়তে ভালোবাসি। ওমর, তোমার কেমন বই পছন্দ?",
+        "Omar: I enjoy reading biographies of famous people. — আমি বিখ্যাত ব্যক্তিদের জীবনী পড়তে উপভোগ করি।",
+        "Rupa: That sounds wonderful! What's your favourite kind of book, Rina? — দারুণ শোনাচ্ছে! রিনা, তোমার প্রিয় ধরনের বই কোনটি?",
+        "Rina: Oh, I find science fiction very interesting. — ওহ, আমার কাছে কল্পবিজ্ঞান (science fiction) খুব মজার লাগে।",
+        "Rupa: I'm also fond of reading science fiction. — আমিও কল্পবিজ্ঞান পড়তে খুব পছন্দ করি।",
+        "Rina: Have you borrowed any books today? — তুমি কি আজ কোনো বই ধার করেছো?",
+        "Rupa: No, I haven't. I'm waiting for my library card. — না, করিনি। আমি আমার লাইব্রেরি কার্ডের জন্য অপেক্ষা করছি।",
+        "Rina: It's nice to meet you, Rupa. — তোমার সাথে পরিচিত হয়ে ভালো লাগলো, রূপা।",
+        "Rupa: Pleased to meet you both. Will you come to the library tomorrow? — তোমাদের দুজনের সাথে দেখা হয়ে খুশি হলাম। তোমরা কি আগামীকাল লাইব্রেরিতে আসবে?",
+        "Omar: Yes. I hope to be here after school. — হ্যাঁ। স্কুলের পর এখানে আসার আশা করছি।",
+        "Rina: Great! See you tomorrow. — দারুণ! আগামীকাল দেখা হবে।"
+      ]
+    },
+    {
+      "heading_bn": "3.1 Stressed Syllables (শব্দের জোর দেওয়া অংশ / সিলেবল — p.3)",
+      "pdf_page": 9,
+      "points_bn": [
+        "নিয়ম: ইংরেজি শব্দে কিছু সিলেবল (অক্ষর-অংশ) একটু বেশি জোরে উচ্চারণ করা হয় — এগুলোকে Stressed Syllable বলে।",
+        "মূল পাঠের ৯টি শব্দ: en-JOY | FIC-tion | FA-mous | WON-der-ful | LI-brar-y | to-MOR-row | bi-o-GRAPH-ies | NEIGH-bour-hood | to-DAY।",
+        "3.1.1 তালি দিয়ে বলো (Clap words): AP-ple, TEA-cher, BIRTH-day, PIC-nic, po-TA-to, ba-NA-na, re-MEM-ber, com-PU-ter, to-DAY, thir-TEEN, THIR-ty, de-CIDE।"
+      ]
+    },
+    {
+      "heading_bn": "3.2 Stressed Words in Sentences (বাক্যে জোর দেওয়া শব্দ — p.4)",
+      "pdf_page": 10,
+      "points_bn": [
+        "কথা বলার সময় আমরা বাক্যের গুরুত্বপূর্ণ শব্দে একটু বেশি জোর দিই, যাতে শ্রোতা আসল তথ্যটি দ্রুত বোঝে।",
+        "My family has **recently** moved to this neighbourhood. — সময় বোঝায় (কখন এসেছে)।",
+        "I love to read **storybooks**. — কোন ধরনের বই বোঝায়।",
+        "What **kind** of books do you like to read? — রূপার পছন্দ জিজ্ঞাসা করে।",
+        "I find **science fiction** very interesting. — প্রিয় বইয়ের ধরন বোঝায়।",
+        "Will you come to the library **tomorrow**? — সময় সম্পর্কে জিজ্ঞাসা করে।",
+        "3.2.1 অনুশীলন: Do you like **ice-cream**? | We play football **every day**. | She has a **red** bicycle. | Are you ready for the **test**? | I study in class **Five**."
+      ]
+    },
+    {
+      "heading_bn": "3.3 Rising (↗) & Falling (↘) Tones (সুরের ওঠা-নামা / Intonation — p.5–6)",
+      "pdf_page": 11,
+      "points_bn": [
+        "Rising Tone (↗ — সুর উপরে ওঠে): (১) Greetings/সম্ভাষণ — Hello! Hi! Good morning! (২) Yes/No প্রশ্ন — Are you new here? Have you borrowed any books? Will you come to the library tomorrow? Can you speak English? Do you like fruits?",
+        "Falling Tone (↘ — সুর নিচে নামে): (১) বিবৃতিমূলক বাক্য (Statements) ও উত্তর — Yes, I am. No, I haven't. Yes, I will. My name is Rina. I enjoy painting colourful pictures. (২) WH-প্রশ্ন (Who, What, When, Where, Why, How) — What kind of books do you like to read? What about you, Omar? What about your hobby? How are you? Why are you late today?"
+      ]
+    }
+  ],
+  "title_bn": "Unit 1: At the Library (গ্রন্থাগারে)",
+  "title_en": "Unit 1: At the Library",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "id": "en5-vis-dialogue",
+      "kind": "svg-eng-dialogue-lab",
+      "pdf_page": 7,
+      "title_bn": "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)"
+    },
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Rina and Omar come to the public library.",
+      "id": "en5-u01-v1",
+      "meaning_bn": "গ্রন্থাগার / পাঠাগার",
+      "pdf_page": 7,
+      "word_bn": "library"
+    },
+    {
+      "example_bn": "Anyone can read books in a public library.",
+      "id": "en5-u01-v2",
+      "meaning_bn": "সাধারণের জন্য উন্মুক্ত পাঠাগার",
+      "pdf_page": 7,
+      "word_bn": "public library"
+    },
+    {
+      "example_bn": "She was looking for books on the bookshelves.",
+      "id": "en5-u01-v3",
+      "meaning_bn": "বইয়ের তাক",
+      "pdf_page": 7,
+      "word_bn": "bookshelf / bookshelves"
+    },
+    {
+      "example_bn": "They introduce themselves to her.",
+      "id": "en5-u01-v4",
+      "meaning_bn": "পরিচয় করিয়ে দেওয়া",
+      "pdf_page": 7,
+      "word_bn": "introduce"
+    },
+    {
+      "example_bn": "My family has recently moved here.",
+      "id": "en5-u01-v5",
+      "meaning_bn": "সম্প্রতি / ইদানীং",
+      "pdf_page": 7,
+      "word_bn": "recently"
+    },
+    {
+      "example_bn": "A new girl moved to this neighbourhood.",
+      "id": "en5-u01-v6",
+      "meaning_bn": "পাড়া / প্রতিবেশী এলাকা",
+      "pdf_page": 7,
+      "word_bn": "neighbourhood"
+    },
+    {
+      "example_bn": "Do you enjoy reading?",
+      "id": "en5-u01-v7",
+      "meaning_bn": "উপভোগ করা / আনন্দ পাওয়া",
+      "pdf_page": 7,
+      "word_bn": "enjoy"
+    },
+    {
+      "example_bn": "Rupa loves to read storybooks.",
+      "id": "en5-u01-v8",
+      "meaning_bn": "গল্পের বই",
+      "pdf_page": 8,
+      "word_bn": "storybooks"
+    },
+    {
+      "example_bn": "Omar enjoys reading biographies.",
+      "id": "en5-u01-v9",
+      "meaning_bn": "জীবনীগ্রন্থ (বিখ্যাত মানুষের জীবনী)",
+      "pdf_page": 8,
+      "word_bn": "biography"
+    },
+    {
+      "example_bn": "He reads biographies of famous people.",
+      "id": "en5-u01-v10",
+      "meaning_bn": "বিখ্যাত / সুপরিচিত",
+      "pdf_page": 8,
+      "word_bn": "famous"
+    },
+    {
+      "example_bn": "Rina finds science fiction very interesting.",
+      "id": "en5-u01-v11",
+      "meaning_bn": "কল্পবিজ্ঞানভিত্তিক গল্প",
+      "pdf_page": 8,
+      "word_bn": "science fiction"
+    },
+    {
+      "example_bn": "Rupa is fond of reading science fiction.",
+      "id": "en5-u01-v12",
+      "meaning_bn": "খুব পছন্দ করা / অনুরাগী",
+      "pdf_page": 8,
+      "word_bn": "fond of"
+    },
+    {
+      "example_bn": "Have you borrowed any books today?",
+      "id": "en5-u01-v13",
+      "meaning_bn": "ধার নেওয়া (পরে ফেরত দেওয়ার শর্তে)",
+      "pdf_page": 8,
+      "word_bn": "borrow"
+    },
+    {
+      "example_bn": "Pleased to meet you both.",
+      "id": "en5-u01-v14",
+      "meaning_bn": "খুশি / আনন্দিত",
+      "pdf_page": 8,
+      "word_bn": "pleased"
+    }
+  ]
+}

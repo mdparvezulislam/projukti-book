@@ -1,0 +1,547 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "I feel very proud of my home district and its rich culture. — আমার নিজ জেলা ও এর সমৃদ্ধ সংস্কৃতির জন্য আমি গর্বিত।",
+      "id": "en5-u04-bq1",
+      "intro_bn": "The name of my home district is Kishoreganj. It is situated in the northeastern part of Bangladesh. — আমার নিজ জেলার নাম কিশোরগঞ্জ, যা বাংলাদেশের উত্তর-পূর্বাঞ্চলে অবস্থিত।",
+      "marks": 5,
+      "pdf_page": 29,
+      "points_bn": [
+        "1. Naming story: It got its name from landlord Brojakishore Pramanik who built a 'ganj' (business centre) on the bank of the Brahmaputra.",
+        "2. Size & Rivers: Its area is 2,688 sq km with 8 municipalities and 13 upazilas. The Narasunda river flows through the town.",
+        "3. Famous people: First female poet Chandrabati, writers Upendrakishore Roy Chowdhury & Sukumar Roy, and painter Zainul Abedin belong here.",
+        "4. Tourist attractions: Solakia Eidgah, Shahidi Mosque, Pagla Mosque, Shiva Temple of Chandrabati, Fort of Isha Khan, and Shah Mahmud Mosque.",
+        "5. Natural beauty: Rivers, haors, and green fields inspired Maimansingha Gitika."
+      ],
+      "prompt_bn": "4.1 Write a short paragraph about 'My Home District' (Kishoreganj model + cues so you can adapt to your own district)."
+    }
+  ],
+  "chapter_id": "en5-u04",
+  "chapter_number": 4,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Rule (নিয়ম)",
+        "Example (উদাহরণ)"
+      ],
+      "id": "en5-u04-cmp1",
+      "pdf_page": 27,
+      "rows": [
+        [
+          "Beginning of a sentence",
+          "Rice is our staple food."
+        ],
+        [
+          "Names of people & titles",
+          "Kazi Nazrul Islam is called the 'Rebel Poet'."
+        ],
+        [
+          "Names of places & countries",
+          "I'm from Kushtia, Bangladesh."
+        ],
+        [
+          "Holidays, days & months",
+          "Saturday, 12 July 2014; Eid-ul-Fitr"
+        ],
+        [
+          "Festivals, organisations & events",
+          "Cub Scouts; International Mathematical Olympiad"
+        ],
+        [
+          "The pronoun 'I'",
+          "Last night, I had my dinner at 8:00 o'clock."
+        ]
+      ],
+      "title_bn": "Use of Capital Letters (বড় হাতের অক্ষরের ৬টি নিয়ম — p.21)"
+    },
+    {
+      "headers": [
+        "Category",
+        "Names in Textbook"
+      ],
+      "id": "en5-u04-cmp2",
+      "pdf_page": 25,
+      "rows": [
+        [
+          "First Female Poet",
+          "Chandrabati (চন্দ্রাবতী)"
+        ],
+        [
+          "Children's Writers",
+          "Upendrakishore Roy Chowdhury, Sukumar Roy"
+        ],
+        [
+          "Famous Painter",
+          "Zainul Abedin (শিল্পাচার্য জয়নুল আবেদিন)"
+        ],
+        [
+          "Historical Places",
+          "Solakia Eidgah, Shahidi Mosque, Pagla Mosque, Fort of Isha Khan (Jangalbari), Shah Mahmud Mosque (Egarosindur), Shiva Temple of Chandrabati"
+        ]
+      ],
+      "title_bn": "Famous People & Places of Kishoreganj (p.19–20)"
+    }
+  ],
+  "content_hash": "sha256:2027e5404f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e504c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u04-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 24,
+        "quote_bn": "2,688 square kilometres"
+      },
+      "stem_bn": "Kishoreganj covers 2,688 sq km in northeastern Bangladesh. The Narasunda river flows through the town. Chandrabati, Sukumar Roy, and Zainul Abedin were born here. Solakia Eidgah and the Fort of Isha Khan attract many tourists.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The total area of Kishoreganj district is **2,688 square kilometres** (২,৬৮৮ বর্গ কিলোমিটার)।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What is the total area of Kishoreganj?"
+        },
+        {
+          "answer_outline_bn": "Famous writers from Kishoreganj mentioned in the essay:\n1. **Chandrabati** — the first female poet of Bangla literature.\n2. **Upendrakishore Roy Chowdhury** and **Sukumar Roy** — beloved writers of children's literature.",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Name two famous writers from Kishoreganj."
+        },
+        {
+          "answer_outline_bn": "Capitalization rules applied properly to the sentence:\n• Incorrect: *zainul abedin visited dhaka on sunday.*\n• Correct: **Zainul Abedin visited Dhaka on Sunday.**\nRules applied: (1) **Zainul Abedin** — proper name of a person and first word of sentence; (2) **Dhaka** — name of a city/place; (3) **Sunday** — name of a day of the week.",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Use capital letters properly: 'zainul abedin visited dhaka on sunday.'"
+        },
+        {
+          "answer_outline_bn": "Correct articles inserted with clear grammar reasons:\n• Sentence: *I saw **an** old temple near **the** Narasunda river. It was **an** amazing sight for **a/the** boy.*\n1. **an old temple** — *old* begins with a vowel sound (**o**).\n2. **the Narasunda river** — *the* is always used before names of rivers.\n3. **an amazing sight** — *amazing* begins with a vowel sound (**a**).\n4. **a / the boy** — *a* before a consonant sound (or *the* if referring to a specific boy).\nসঠিক Article ব্যবহার করলে ইংরেজি বাক্য নির্ভুল ও অর্থপূর্ণ হয়।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Insert correct articles: 'I saw ___ old temple near ___ Narasunda river. It was ___ amazing sight for ___ boy.'"
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u04-fb1",
+      "items": [
+        {
+          "answer_bn": "an",
+          "id": "en5-u04-fb1-1",
+          "pdf_page": 29,
+          "prompt_bn": "I have _____ uncle who is a firefighter."
+        },
+        {
+          "answer_bn": "the",
+          "id": "en5-u04-fb1-2",
+          "pdf_page": 29,
+          "prompt_bn": "The district is located at _____ northern part of Bangladesh."
+        },
+        {
+          "answer_bn": "a",
+          "id": "en5-u04-fb1-3",
+          "pdf_page": 29,
+          "prompt_bn": "He saved the life of _____ child from a fire."
+        },
+        {
+          "answer_bn": "an",
+          "id": "en5-u04-fb1-4",
+          "pdf_page": 29,
+          "prompt_bn": "The child was trapped in _____ old building."
+        },
+        {
+          "answer_bn": "an",
+          "id": "en5-u04-fb1-5",
+          "pdf_page": 29,
+          "prompt_bn": "What _____ exciting incident it was!"
+        }
+      ],
+      "pdf_page": 29,
+      "title_bn": "3.2.2 Articles Practice: a / an / the (Firefighter Passage — p.23)",
+      "word_bank": [
+        "a",
+        "an",
+        "the"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5041e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "পাঠে বলা হয়েছে: a ganj (business centre)।",
+      "id": "en5-u04-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "A river",
+        "A business centre",
+        "A big temple",
+        "A mountain"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What does the word 'ganj' mean?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 23,
+        "quote_bn": "a ganj (business centre)"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 0,
+      "content_hash": "sha256:20272e5042e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "কিশোরগঞ্জে ৮টি পৌরসভা ও ১৩টি উপজেলা রয়েছে।",
+      "id": "en5-u04-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "8 municipalities, 13 upazilas",
+        "10 municipalities, 12 upazilas",
+        "6 municipalities, 10 upazilas",
+        "13 municipalities, 8 upazilas"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "How many municipalities and upazilas are in Kishoreganj?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 24,
+        "quote_bn": "8 municipalities and 13 upazilas"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5043e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "শহরের মাঝ দিয়ে নরসুন্দা (Narasunda) নদী প্রবাহিত হয়েছে।",
+      "id": "en5-u04-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "The Padma",
+        "The Narasunda",
+        "The Jamuna",
+        "The Surma"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which river flows through Kishoreganj town?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 24,
+        "quote_bn": "river Narasunda flows through the town"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5044e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "বাংলা সাহিত্যের প্রথম মহিলা কবি হলেন চন্দ্রাবতী।",
+      "id": "en5-u04-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Begum Rokeya",
+        "Sufia Kamal",
+        "Chandrabati",
+        "Jahanara Imam"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who is the first female poet of Bangla literature?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 25,
+        "quote_bn": "first female poet of Bangla literature Chandrabati"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5045e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ঈসা খাঁর দুর্গ জঙ্গলবাড়িতে (Jangalbari) অবস্থিত।",
+      "id": "en5-u04-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Egarosindur",
+        "Jangalbari",
+        "Kishoreganj Sadar",
+        "Bhairab"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Where is the Fort of Isha Khan located?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 26,
+        "quote_bn": "Fort of Isha Khan in Jangalbari"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5046e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "'hour'-এর 'h' অনুচ্চারিত থাকে (vowel sound), তাই an বসে।",
+      "id": "en5-u04-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Choose the correct article: 'It took half ___ hour to reach the station.'",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 29,
+        "quote_bn": "an hour"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5047e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "বিখ্যাত চিত্রশিল্পী জয়নুল আবেদিন কিশোরগঞ্জের কৃতি সন্তান।",
+      "id": "en5-u04-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "S.M. Sultan",
+        "Zainul Abedin",
+        "Quamrul Hassan",
+        "Rafiqun Nabi"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which famous painter came from Kishoreganj?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 25,
+        "quote_bn": "Famous painter Zainul Abedin"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5048e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "hard",
+      "explanation_bn": "পুরাতন ব্রহ্মপুত্র, মেঘনা, কালনী, সুতি ও নরসুন্দা—এই ৫টি নদী কিশোরগঞ্জের মধ্য দিয়ে গেছে।",
+      "id": "en5-u04-m8",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "i and ii",
+        "ii and iii",
+        "i and iii",
+        "i, ii and iii"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which rivers run through Kishoreganj? (i) Old Brahmaputra (ii) Meghna (iii) Narasunda. Choose correct:",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 24,
+        "quote_bn": "old Brahmaputra, the Meghna, the Kaalni, the Suti and the Narasunda"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "In the 6th century, landlord Brojakishore (or Nandakishore) Pramanik established a ganj (business centre) on the bank of the Brahmaputra. The name comes from 'Kishore' and 'ganj'.",
+      "id": "en5-u04-sq1",
+      "marks": 2,
+      "pdf_page": 23,
+      "prompt_bn": "1.4 a & b. How did Kishoreganj get its name?"
+    },
+    {
+      "answer_bn": "Solakia is famous for being the largest Eidgah ground in Bangladesh, located in Kishoreganj Sadar.",
+      "id": "en5-u04-sq2",
+      "marks": 2,
+      "pdf_page": 25,
+      "prompt_bn": "2.3 a. What is Solakia famous for?"
+    },
+    {
+      "answer_bn": "The Fort of Isha Khan is located in Jangalbari in Kishoreganj.",
+      "id": "en5-u04-sq3",
+      "marks": 2,
+      "pdf_page": 26,
+      "prompt_bn": "2.3 b. Where is the Fort of Isha Khan located?"
+    },
+    {
+      "answer_bn": "Solakia Eidgah, the historical Shahidi Mosque, the Pagla Mosque, and the Fort of Isha Khan are famous attractions.",
+      "id": "en5-u04-sq4",
+      "marks": 2,
+      "pdf_page": 26,
+      "prompt_bn": "2.3 c. Mention two tourist attractions of Kishoreganj."
+    },
+    {
+      "answer_bn": "Chandrabati is the first female poet of Bangla literature. — চন্দ্রাবতী।",
+      "id": "en5-u04-sq5",
+      "marks": 2,
+      "pdf_page": 25,
+      "prompt_bn": "2.3 d. Name the first female poet of Bangla literature."
+    },
+    {
+      "answer_bn": "1. Five rivers including the Narasunda and Old Brahmaputra flow through Kishoreganj. 2. Its vast haors and green fields look very peaceful. 3. This scenic land inspired many folk tales and Maimansingha Gitika.",
+      "id": "en5-u04-sq6",
+      "marks": 2,
+      "pdf_page": 25,
+      "prompt_bn": "2.3 e. Write three sentences about the natural beauty of Kishoreganj."
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.3 Fatiha & Grandfather Dialogue (কিশোরগঞ্জের নামকরণের ইতিহাস — p.17)",
+      "pdf_page": 23,
+      "points_bn": [
+        "Fatiha is a student of class Five at Tomaltola Government Primary School in Kishoreganj. — ফাতিহা কিশোরগঞ্জের তমালতলা সরকারি প্রাথমিক বিদ্যালয়ের পঞ্চম শ্রেণির ছাত্রী।",
+        "Grandfather explains: In the 6th century, there was a landlord known as **Brojakishore Pramanik** or **Nandakishore Pramanik**. He established a **ganj** (business centre / ব্যবসাকেন্দ্র) on the bank of the river **Brahmaputra**. — ষষ্ঠ শতাব্দীতে ব্রজকিশোর প্রামাণিক বা নন্দকিশোর প্রামাণিক নামে একজন জমিদার ব্রহ্মপুত্র নদের তীরে একটি 'গঞ্জ' (ব্যবসাকেন্দ্র) স্থাপন করেন।",
+        "Most people believe that the name 'Kishoreganj' came from the two words **Kishore** and **ganj**. — অধিকাংশ মানুষ মনে করেন 'কিশোর' ও 'গঞ্জ' শব্দ দুটি থেকে 'কিশোরগঞ্জ' নামটি এসেছে।",
+        "বাংলাদেশে 'গঞ্জ' যুক্ত আরও কিছু জেলার নাম: Narayanganj, Munshiganj, Sirajganj, Habiganj, Sunamganj, Chuadanga নয় — শুধু শেষের '-ganj' গুলো।"
+      ]
+    },
+    {
+      "heading_bn": "2.1 Full Essay: My Home District — Kishoreganj (সম্পূর্ণ প্রবন্ধ — p.18–20)",
+      "pdf_page": 24,
+      "points_bn": [
+        "Location & Size: Kishoreganj is situated in the **northeastern** part of Bangladesh. It has **8 municipalities** (পৌরসভা) and **13 upazilas** (উপজেলা). Total area: **2,688 square kilometres**. The municipality area is about **10 square kilometres**. — কিশোরগঞ্জ বাংলাদেশের উত্তর-পূর্বাঞ্চলে অবস্থিত। ৮টি পৌরসভা ও ১৩টি উপজেলা; মোট আয়তন ২,৬৮৮ বর্গ কিমি।",
+        "Rivers: Five rivers run through this district — the **Old Brahmaputra**, the **Meghna**, the **Kaalni**, the **Suti**, and the **Narasunda**. The river **Narasunda** flows through the town. — পুরাতন ব্রহ্মপুত্র, মেঘনা, কালনী, সুতি ও নরসুন্দা নদী প্রবাহিত; শহরের মাঝ দিয়ে নরসুন্দা নদী বয়ে গেছে।",
+        "Literature & Art: Most of the lyrics of **Maimansingha Gitika** (মৈমনসিংহ গীতিকা) were composed here. It is the home of the **first female poet of Bangla literature, Chandrabati** (চন্দ্রাবতী). Children's writers **Upendrakishore Roy Chowdhury** and **Sukumar Roy**, and famous painter **Zainul Abedin** also come from Kishoreganj.",
+        "Tourist & Historical Places: **Solakia** (the largest Eidgah of Bangladesh, in Kishoreganj Sadar), historical **Shahidi Mosque**, **Pagla Mosque**, **Shiva Temple of Chandrabati**, **Fort of Isha Khan** in Jangalbari (জঙ্গলবাড়ি), and **Shah Mahmud Mosque** in Egarosindur (এগারোসিন্দুর)।"
+      ]
+    },
+    {
+      "heading_bn": "2.2 True/False Solved (p.20) & 3.1 Capital Letters + 3.2 Articles (p.21–23)",
+      "pdf_page": 26,
+      "points_bn": [
+        "2.2 True/False: a. True (northeastern); b. True (Narasunda through town); c. **False** — Maimansingha Gitika IS a part of Bangla folk literature; d. True (Sukumar Roy); e. **False** — Solakia is NOT the only attraction (also Shahidi Mosque, Pagla Mosque, Fort of Isha Khan, Shiva Temple, Shah Mahmud Mosque).",
+        "3.1.1 Capital Letters সমাধান: a. **B**angladesh is my motherland. | b. **O**ur class starts on **S**unday. | c. **H**e visited the **D**haka **I**nternational **T**rade **F**air. | d. **Z**ainul **A**bedin is a great artist. | e. **H**ave you enjoyed the final match of **P**rimary **S**chool **G**old **C**up **F**ootball **T**ournament 2026?",
+        "3.2.1 Article Error Correction: a. an small → **a** small village; b. an story → **a** story; c. A Meghna → **The** Meghna (নদীর আগে the); d. half a hour → half **an** hour (silent 'h' → vowel sound!); e. an lion and a elephant → **a** lion and **an** elephant.",
+        "3.2.2 Firefighter Passage Solved (p.23): I have **an** uncle who is **a** firefighter. ... at **the** northern part of Bangladesh. ... saved **the** life of **a** child from **a** fire. ... trapped in **an** old building. ... What **an** exciting incident it was! ... received **an** award ... from **the** Fire Service and Civil Defence Department."
+      ]
+    }
+  ],
+  "title_bn": "Unit 4: My Home District (আমার নিজ জেলা — কিশোরগঞ্জ)",
+  "title_en": "Unit 4: My Home District",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "id": "en5-vis-dialogue",
+      "kind": "svg-eng-dialogue-lab",
+      "pdf_page": 7,
+      "title_bn": "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)"
+    },
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Brojakishore Pramanik was a landlord.",
+      "id": "en5-u04-v1",
+      "meaning_bn": "জমিদার",
+      "pdf_page": 23,
+      "word_bn": "landlord"
+    },
+    {
+      "example_bn": "A ganj means a business centre.",
+      "id": "en5-u04-v2",
+      "meaning_bn": "ব্যবসাকেন্দ্র / বাজার",
+      "pdf_page": 23,
+      "word_bn": "ganj"
+    },
+    {
+      "example_bn": "Kishoreganj is in the northeastern part.",
+      "id": "en5-u04-v3",
+      "meaning_bn": "উত্তর-পূর্বাঞ্চলীয়",
+      "pdf_page": 24,
+      "word_bn": "northeastern"
+    },
+    {
+      "example_bn": "It has 8 municipalities.",
+      "id": "en5-u04-v4",
+      "meaning_bn": "পৌরসভা",
+      "pdf_page": 24,
+      "word_bn": "municipality"
+    },
+    {
+      "example_bn": "It has 13 upazilas.",
+      "id": "en5-u04-v5",
+      "meaning_bn": "উপজেলা",
+      "pdf_page": 24,
+      "word_bn": "upazila"
+    },
+    {
+      "example_bn": "Maimansingha Gitika is Bangla folk literature.",
+      "id": "en5-u04-v6",
+      "meaning_bn": "লোকসাহিত্য",
+      "pdf_page": 25,
+      "word_bn": "folk literature"
+    },
+    {
+      "example_bn": "Lyrics were composed in this land.",
+      "id": "en5-u04-v7",
+      "meaning_bn": "রচয়িতা / রচিত",
+      "pdf_page": 25,
+      "word_bn": "composer / composed"
+    },
+    {
+      "example_bn": "Zainul Abedin is a famous painter.",
+      "id": "en5-u04-v8",
+      "meaning_bn": "চিত্রশিল্পী",
+      "pdf_page": 25,
+      "word_bn": "painter"
+    },
+    {
+      "example_bn": "Solakia is a major tourist attraction.",
+      "id": "en5-u04-v9",
+      "meaning_bn": "দর্শণীয় স্থান",
+      "pdf_page": 25,
+      "word_bn": "tourist attraction"
+    },
+    {
+      "example_bn": "The Fort of Isha Khan is historical.",
+      "id": "en5-u04-v10",
+      "meaning_bn": "ঐতিহাসিক",
+      "pdf_page": 26,
+      "word_bn": "historical"
+    },
+    {
+      "example_bn": "Use 'an' before vowel sounds.",
+      "id": "en5-u04-v11",
+      "meaning_bn": "পদাশ্রিত নির্দেশক (a, an, the)",
+      "pdf_page": 28,
+      "word_bn": "article"
+    },
+    {
+      "example_bn": "He received an award for his bravery.",
+      "id": "en5-u04-v12",
+      "meaning_bn": "সাহসী / সাহসিকতা",
+      "pdf_page": 29,
+      "word_bn": "brave / bravery"
+    }
+  ]
+}

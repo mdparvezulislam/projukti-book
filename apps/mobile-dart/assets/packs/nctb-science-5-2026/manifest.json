@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0.0",
+  "generated_by": "pb-core/pbs (Rust)",
+  "generated_at": "2026-12-30T14:39:18.912300+00:00",
+  "book": {
+    "chapters": [
+      {
+        "chapter_id": "sci5-2026-ch01",
+        "chapter_number": 1,
+        "page_end": 16,
+        "page_start": 7,
+        "title_bn": "জীবের আবাসস্থল"
+      },
+      {
+        "chapter_id": "sci5-2026-ch02",
+        "chapter_number": 2,
+        "page_end": 27,
+        "page_start": 17,
+        "title_bn": "জীব ও পরিবেশের পারস্পরিক নির্ভরশীলতা"
+      },
+      {
+        "chapter_id": "sci5-2026-ch03",
+        "chapter_number": 3,
+        "page_end": 36,
+        "page_start": 28,
+        "title_bn": "খাদ্য"
+      },
+      {
+        "chapter_id": "sci5-2026-ch04",
+        "chapter_number": 4,
+        "page_end": 44,
+        "page_start": 37,
+        "title_bn": "বয়ঃসন্ধিকাল"
+      },
+      {
+        "chapter_id": "sci5-2026-ch05",
+        "chapter_number": 5,
+        "page_end": 52,
+        "page_start": 45,
+        "title_bn": "পদার্থের গঠন"
+      },
+      {
+        "chapter_id": "sci5-2026-ch06",
+        "chapter_number": 6,
+        "page_end": 65,
+        "page_start": 53,
+        "title_bn": "শক্তির রূপান্তর"
+      },
+      {
+        "chapter_id": "sci5-2026-ch07",
+        "chapter_number": 7,
+        "page_end": 76,
+        "page_start": 66,
+        "title_bn": "বলের ধারণা ও প্রয়োগ"
+      },
+      {
+        "chapter_id": "sci5-2026-ch08",
+        "chapter_number": 8,
+        "page_end": 90,
+        "page_start": 77,
+        "title_bn": "ভূমিরূপ"
+      },
+      {
+        "chapter_id": "sci5-2026-ch09",
+        "chapter_number": 9,
+        "page_end": 97,
+        "page_start": 91,
+        "title_bn": "পরিবেশ সংরক্ষণ"
+      },
+      {
+        "chapter_id": "sci5-2026-ch10",
+        "chapter_number": 10,
+        "page_end": 108,
+        "page_start": 98,
+        "title_bn": "পৃথিবীর গতি"
+      },
+      {
+        "chapter_id": "sci5-2026-ch11",
+        "chapter_number": 11,
+        "page_end": 124,
+        "page_start": 109,
+        "title_bn": "জলবায়ু পরিবর্তন"
+      },
+      {
+        "chapter_id": "sci5-2026-ch12",
+        "chapter_number": 12,
+        "page_end": 136,
+        "page_start": 125,
+        "title_bn": "আমাদের জীবনে প্রযুক্তি"
+      },
+      {
+        "chapter_id": "sci5-2026-ch13",
+        "chapter_number": 13,
+        "page_end": 156,
+        "page_start": 137,
+        "title_bn": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি"
+      }
+    ],
+    "class_label_bn": "পঞ্চম শ্রেণি",
+    "compression_profile": "balanced",
+    "edition_year": 2027,
+    "id": "nctb-science-5-2026",
+    "is_private": false,
+    "pdf_page_count": 161,
+    "pdf_size_bytes": 0,
+    "pdf_status": "quota-exceeded-attach-local",
+    "pdf_url": "",
+    "source_drive_url": "https://drive.google.com/file/d/14ejrQyTTMfy5JDPDcnPOcekBAn1b9Kdf/view?usp=drive_link",
+    "subject_bn": "বিজ্ঞান",
+    "title_bn": "প্রাথমিক বিজ্ঞান (পঞ্চম শ্রেণি — ২০২৭)",
+    "title_en": "Elementary Science (Class 5, 2027 Edition)",
+    "visibility": "public-nctb"
+  },
+  "stats": {
+    "book_id": "nctb-science-5-2026",
+    "chapter_count": 13,
+    "total_concepts": 190,
+    "total_mcqs": 123,
+    "total_short_q": 48,
+    "total_broad_q": 39,
+    "total_cqs": 13,
+    "pack_sha256": "sha256:eb1cc41e6991eab12ff7da3ef78097706109559ac4bbd0e9af2ae9260d416029"
+  },
+  "chapters": [
+    {
+      "chapter_id": "sci5-2026-ch01",
+      "chapter_number": 1,
+      "title_bn": "জীবের আবাসস্থল ও অভিযোজন",
+      "file": "chapters/sci5-2026-ch01.json",
+      "content_hash": "sha256:20275c1501c0100001234567890abcdef0000000000000000000000000000000",
+      "concept_count": 26,
+      "mcq_count": 12
+    },
+    {
+      "chapter_id": "sci5-2026-ch02",
+      "chapter_number": 2,
+      "title_bn": "জীব ও পরিবেশের পারস্পরিক নির্ভরশীলতা",
+      "file": "chapters/sci5-2026-ch02.json",
+      "content_hash": "sha256:20275c1502c0200001234567890abcdef0000000000000000000000000000000",
+      "concept_count": 24,
+      "mcq_count": 12
+    },
+    {
+      "chapter_id": "sci5-2026-ch03",
+      "chapter_number": 3,
+      "title_bn": "খাদ্য",
+      "file": "chapters/sci5-2026-ch03.json",
+      "content_hash": "sha256:20275c1503d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 16,
+      "mcq_count": 10
+    },
+    {
+      "chapter_id": "sci5-2026-ch04",
+      "chapter_number": 4,
+      "title_bn": "বয়ঃসন্ধিকাল",
+      "file": "chapters/sci5-2026-ch04.json",
+      "content_hash": "sha256:20275c1504d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 14,
+      "mcq_count": 10
+    },
+    {
+      "chapter_id": "sci5-2026-ch05",
+      "chapter_number": 5,
+      "title_bn": "পদার্থের গঠন",
+      "file": "chapters/sci5-2026-ch05.json",
+      "content_hash": "sha256:20275c1505d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 13,
+      "mcq_count": 10
+    },
+    {
+      "chapter_id": "sci5-2026-ch06",
+      "chapter_number": 6,
+      "title_bn": "শক্তির রূপান্তর",
+      "file": "chapters/sci5-2026-ch06.json",
+      "content_hash": "sha256:20275c1506d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 13,
+      "mcq_count": 10
+    },
+    {
+      "chapter_id": "sci5-2026-ch07",
+      "chapter_number": 7,
+      "title_bn": "বলের ধারণা ও প্রয়োগ",
+      "file": "chapters/sci5-2026-ch07.json",
+      "content_hash": "sha256:20275c1507d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 12,
+      "mcq_count": 10
+    },
+    {
+      "chapter_id": "sci5-2026-ch08",
+      "chapter_number": 8,
+      "title_bn": "ভূমিরূপ",
+      "file": "chapters/sci5-2026-ch08.json",
+      "content_hash": "sha256:20275c1508d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 14,
+      "mcq_count": 8
+    },
+    {
+      "chapter_id": "sci5-2026-ch09",
+      "chapter_number": 9,
+      "title_bn": "পরিবেশ সংরক্ষণ",
+      "file": "chapters/sci5-2026-ch09.json",
+      "content_hash": "sha256:20275c1509d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 12,
+      "mcq_count": 8
+    },
+    {
+      "chapter_id": "sci5-2026-ch10",
+      "chapter_number": 10,
+      "title_bn": "পৃথিবীর গতি",
+      "file": "chapters/sci5-2026-ch10.json",
+      "content_hash": "sha256:20275c1510d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 12,
+      "mcq_count": 8
+    },
+    {
+      "chapter_id": "sci5-2026-ch11",
+      "chapter_number": 11,
+      "title_bn": "জলবায়ু পরিবর্তন",
+      "file": "chapters/sci5-2026-ch11.json",
+      "content_hash": "sha256:20275c1511d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 12,
+      "mcq_count": 8
+    },
+    {
+      "chapter_id": "sci5-2026-ch12",
+      "chapter_number": 12,
+      "title_bn": "আমাদের জীবনে প্রযুক্তি",
+      "file": "chapters/sci5-2026-ch12.json",
+      "content_hash": "sha256:20275c1512d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 11,
+      "mcq_count": 8
+    },
+    {
+      "chapter_id": "sci5-2026-ch13",
+      "chapter_number": 13,
+      "title_bn": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+      "file": "chapters/sci5-2026-ch13.json",
+      "content_hash": "sha256:20275c1513d005a1b2c3d4e50000000000000000000000000000000000000000",
+      "concept_count": 11,
+      "mcq_count": 9
+    }
+  ]
+}

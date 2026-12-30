@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0.0",
+  "generated_by": "pb-core/pbs (Rust)",
+  "generated_at": "2026-12-30T14:39:18.952319+00:00",
+  "book": {
+    "chapters": [
+      {
+        "chapter_id": "en5-u01",
+        "chapter_number": 1,
+        "page_end": 12,
+        "page_start": 7,
+        "title_bn": "Unit 1: At the Library (গ্রন্থাগারে)"
+      },
+      {
+        "chapter_id": "en5-u02",
+        "chapter_number": 2,
+        "page_end": 17,
+        "page_start": 13,
+        "title_bn": "Unit 2: Our School Garden (আমাদের স্কুলের বাগান)"
+      },
+      {
+        "chapter_id": "en5-u03",
+        "chapter_number": 3,
+        "page_end": 21,
+        "page_start": 18,
+        "title_bn": "Unit 3: Be Quiet, Please (দয়া করে চুপ করো)"
+      },
+      {
+        "chapter_id": "en5-u04",
+        "chapter_number": 4,
+        "page_end": 29,
+        "page_start": 22,
+        "title_bn": "Unit 4: My Home District (আমার নিজ জেলা — কিশোরগঞ্জ)"
+      },
+      {
+        "chapter_id": "en5-u05",
+        "chapter_number": 5,
+        "page_end": 35,
+        "page_start": 30,
+        "title_bn": "Unit 5: Student Council (স্টুডেন্ট কাউন্সিল)"
+      },
+      {
+        "chapter_id": "en5-u06",
+        "chapter_number": 6,
+        "page_end": 40,
+        "page_start": 36,
+        "title_bn": "Unit 6: An Email from Indonesia (ইন্দোনেশিয়া থেকে ইমেইল)"
+      },
+      {
+        "chapter_id": "en5-u07",
+        "chapter_number": 7,
+        "page_end": 44,
+        "page_start": 41,
+        "title_bn": "Unit 7: The Sundarbans (সুন্দরবন)"
+      },
+      {
+        "chapter_id": "en5-u08",
+        "chapter_number": 8,
+        "page_end": 52,
+        "page_start": 45,
+        "title_bn": "Unit 8: A Field Trip to Remember (মনে রাখার মতো শিক্ষা সফর)"
+      },
+      {
+        "chapter_id": "en5-u09",
+        "chapter_number": 9,
+        "page_end": 57,
+        "page_start": 53,
+        "title_bn": "Unit 9: Get Ready to Listen (মনোযোগ দিয়ে শোনো)"
+      },
+      {
+        "chapter_id": "en5-u10",
+        "chapter_number": 10,
+        "page_end": 59,
+        "page_start": 58,
+        "title_bn": "Unit 10: Poem: The Swing (কবিতা: দোলনা)"
+      },
+      {
+        "chapter_id": "en5-u11",
+        "chapter_number": 11,
+        "page_end": 66,
+        "page_start": 60,
+        "title_bn": "Unit 11: Making Request (ভদ্র অনুরোধ ও দিকনির্দেশনা)"
+      },
+      {
+        "chapter_id": "en5-u12",
+        "chapter_number": 12,
+        "page_end": 74,
+        "page_start": 67,
+        "title_bn": "Unit 12: Eating Healthy Food (স্বাস্থ্যকর খাবার খাওয়া)"
+      },
+      {
+        "chapter_id": "en5-u13",
+        "chapter_number": 13,
+        "page_end": 79,
+        "page_start": 75,
+        "title_bn": "Unit 13: Quality Time Together (একসাথে সুন্দর সময় কাটানো)"
+      },
+      {
+        "chapter_id": "en5-u14",
+        "chapter_number": 14,
+        "page_end": 84,
+        "page_start": 80,
+        "title_bn": "Unit 14: The Champion Girl (চ্যাম্পিয়ন মেয়েটি)"
+      },
+      {
+        "chapter_id": "en5-u15",
+        "chapter_number": 15,
+        "page_end": 87,
+        "page_start": 85,
+        "title_bn": "Unit 15: Poem: The Secret Song (কবিতা: গোপন গান)"
+      },
+      {
+        "chapter_id": "en5-u16",
+        "chapter_number": 16,
+        "page_end": 96,
+        "page_start": 88,
+        "title_bn": "Unit 16: The Giving Tree (দানশীল গাছ)"
+      },
+      {
+        "chapter_id": "en5-u17",
+        "chapter_number": 17,
+        "page_end": 102,
+        "page_start": 97,
+        "title_bn": "Unit 17: The Air We Share (যে বাতাসে আমরা শ্বাস নিই)"
+      },
+      {
+        "chapter_id": "en5-u18",
+        "chapter_number": 18,
+        "page_end": 105,
+        "page_start": 103,
+        "title_bn": "Unit 18: Nakshi Kantha (নকশিকাঁথা)"
+      },
+      {
+        "chapter_id": "en5-u19",
+        "chapter_number": 19,
+        "page_end": 111,
+        "page_start": 106,
+        "title_bn": "Unit 19: The Wind and the Sun (বাতাস ও সূর্য)"
+      },
+      {
+        "chapter_id": "en5-u20",
+        "chapter_number": 20,
+        "page_end": 118,
+        "page_start": 112,
+        "title_bn": "Unit 20: Writing a Story (গল্প লেখা: তৃষ্ণার্ত কাক ও দয়ালু বালক)"
+      }
+    ],
+    "class_label_bn": "পঞ্চম শ্রেণি",
+    "compression_profile": "balanced",
+    "edition_year": 2027,
+    "id": "nctb-english-5-2026",
+    "is_private": false,
+    "pdf_page_count": 118,
+    "pdf_size_bytes": 0,
+    "pdf_status": "quota-exceeded-attach-local",
+    "pdf_url": "",
+    "source_drive_url": "https://drive.google.com/file/d/1zMTa3Xo26hByw7UJdAubIJlMg-jEZLMX/view?usp=drive_link",
+    "subject_bn": "English",
+    "title_bn": "English For Today — Class 5 (২০২৭, English + বাংলা পূর্ণ গাইড)",
+    "title_en": "English For Today (Class 5, 2027 Edition)",
+    "visibility": "public-nctb"
+  },
+  "stats": {
+    "book_id": "nctb-english-5-2026",
+    "chapter_count": 20,
+    "total_concepts": 256,
+    "total_mcqs": 142,
+    "total_short_q": 102,
+    "total_broad_q": 27,
+    "total_cqs": 20,
+    "pack_sha256": "sha256:2cad556cf538e945f8dc93b696955a3d716df0790cc410b3cc1eede18b29bb2c"
+  },
+  "chapters": [
+    {
+      "chapter_id": "en5-u01",
+      "chapter_number": 1,
+      "title_bn": "Unit 1: At the Library (গ্রন্থাগারে)",
+      "file": "chapters/en5-u01.json",
+      "content_hash": "sha256:2027e5401f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 29,
+      "mcq_count": 8
+    },
+    {
+      "chapter_id": "en5-u02",
+      "chapter_number": 2,
+      "title_bn": "Unit 2: Our School Garden (আমাদের স্কুলের বাগান)",
+      "file": "chapters/en5-u02.json",
+      "content_hash": "sha256:2027e5402f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 25,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u03",
+      "chapter_number": 3,
+      "title_bn": "Unit 3: Be Quiet, Please (দয়া করে চুপ করো)",
+      "file": "chapters/en5-u03.json",
+      "content_hash": "sha256:2027e5403f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 23,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u04",
+      "chapter_number": 4,
+      "title_bn": "Unit 4: My Home District (আমার নিজ জেলা — কিশোরগঞ্জ)",
+      "file": "chapters/en5-u04.json",
+      "content_hash": "sha256:2027e5404f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 12,
+      "mcq_count": 8
+    },
+    {
+      "chapter_id": "en5-u05",
+      "chapter_number": 5,
+      "title_bn": "Unit 5: Student Council (স্টুডেন্ট কাউন্সিল)",
+      "file": "chapters/en5-u05.json",
+      "content_hash": "sha256:2027e5405f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 20,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u06",
+      "chapter_number": 6,
+      "title_bn": "Unit 6: An Email from Indonesia (ইন্দোনেশিয়া থেকে ইমেইল)",
+      "file": "chapters/en5-u06.json",
+      "content_hash": "sha256:2027e5406f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 11,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u07",
+      "chapter_number": 7,
+      "title_bn": "Unit 7: The Sundarbans (সুন্দরবন)",
+      "file": "chapters/en5-u07.json",
+      "content_hash": "sha256:2027e5407f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 13,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u08",
+      "chapter_number": 8,
+      "title_bn": "Unit 8: A Field Trip to Remember (মনে রাখার মতো শিক্ষা সফর)",
+      "file": "chapters/en5-u08.json",
+      "content_hash": "sha256:2027e5408f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 12,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u09",
+      "chapter_number": 9,
+      "title_bn": "Unit 9: Get Ready to Listen (মনোযোগ দিয়ে শোনো — ঘোষণা ও নোটিশ)",
+      "file": "chapters/en5-u09.json",
+      "content_hash": "sha256:2027e5409f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u10",
+      "chapter_number": 10,
+      "title_bn": "Unit 10: Poem: The Swing (কবিতা: দোলনা — Robert Louis Stevenson)",
+      "file": "chapters/en5-u10.json",
+      "content_hash": "sha256:2027e5410f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 9,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u11",
+      "chapter_number": 11,
+      "title_bn": "Unit 11: Making Request (ভদ্র অনুরোধ ও দিকনির্দেশনা)",
+      "file": "chapters/en5-u11.json",
+      "content_hash": "sha256:2027e5411f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 17,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u12",
+      "chapter_number": 12,
+      "title_bn": "Unit 12: Eating Healthy Food (স্বাস্থ্যকর খাবার খাওয়া)",
+      "file": "chapters/en5-u12.json",
+      "content_hash": "sha256:2027e5412f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 12,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u13",
+      "chapter_number": 13,
+      "title_bn": "Unit 13: Quality Time Together (একসাথে সুন্দর সময় কাটানো)",
+      "file": "chapters/en5-u13.json",
+      "content_hash": "sha256:2027e5413f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 10,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u14",
+      "chapter_number": 14,
+      "title_bn": "Unit 14: The Champion Girl (চ্যাম্পিয়ন মেয়েটি — লিপি)",
+      "file": "chapters/en5-u14.json",
+      "content_hash": "sha256:2027e5414f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 9,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u15",
+      "chapter_number": 15,
+      "title_bn": "Unit 15: Poem: The Secret Song (কবিতা: গোপন গান — Margaret Wise Brown)",
+      "file": "chapters/en5-u15.json",
+      "content_hash": "sha256:2027e5415f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 7,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u16",
+      "chapter_number": 16,
+      "title_bn": "Unit 16: The Giving Tree (দানশীল গাছ — Shel Silverstein)",
+      "file": "chapters/en5-u16.json",
+      "content_hash": "sha256:2027e5416f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u17",
+      "chapter_number": 17,
+      "title_bn": "Unit 17: The Air We Share (যে বাতাসে আমরা শ্বাস নিই — বায়ু দূষণ)",
+      "file": "chapters/en5-u17.json",
+      "content_hash": "sha256:2027e5417f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u18",
+      "chapter_number": 18,
+      "title_bn": "Unit 18: Nakshi Kantha (নকশিকাঁথা)",
+      "file": "chapters/en5-u18.json",
+      "content_hash": "sha256:2027e5418f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 7,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u19",
+      "chapter_number": 19,
+      "title_bn": "Unit 19: The Wind and the Sun (বাতাস ও সূর্য — কল্পকাহিনি)",
+      "file": "chapters/en5-u19.json",
+      "content_hash": "sha256:2027e5419f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 7
+    },
+    {
+      "chapter_id": "en5-u20",
+      "chapter_number": 20,
+      "title_bn": "Unit 20: Writing a Story (গল্প লেখা: তৃষ্ণার্ত কাক ও দয়ালু বালক)",
+      "file": "chapters/en5-u20.json",
+      "content_hash": "sha256:2027e5420f000000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 7
+    }
+  ]
+}

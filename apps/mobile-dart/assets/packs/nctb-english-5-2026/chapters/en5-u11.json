@@ -1,0 +1,488 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "Always use 'Excuse me', 'Could you', and clear prepositions like 'next to' and 'opposite to'.",
+      "id": "en5-u11-bq1",
+      "intro_bn": "Knowing how to ask for and give clear directions is an essential everyday skill.",
+      "marks": 5,
+      "pdf_page": 61,
+      "points_bn": [
+        "Rafi: Excuse me, Mina. Could you tell me how to get to the City Library? (মাফ করবে মিনা, সিটি লাইব্রেরিতে কীভাবে যাবো বলবে?)",
+        "Mina: Sure! Go straight down this road until you reach College Road. (নিশ্চয়ই! এই রাস্তা ধরে সোজা যাও কলেজ রোড পর্যন্ত।)",
+        "Rafi: Should I turn right or left there? (ওখানে ডানে ঘুরবো না বামে?)",
+        "Mina: Turn left on College Road. It is next to the government college, on your right. (কলেজ রোডে বামে ঘোরো। সরকারি কলেজের পাশে ডান দিকে পাবে।)",
+        "Rafi: Thank you very much for your help! / Mina: You're welcome. (সাহায্যের জন্য অনেক ধন্যবাদ! / স্বাগতম।)"
+      ],
+      "prompt_bn": "Write a polite dialogue between two friends asking for directions to the nearest library or bookshop (with Bangla)."
+    }
+  ],
+  "chapter_id": "en5-u11",
+  "chapter_number": 11,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Request (অনুরোধ)",
+        "Accept (হ্যাঁ)",
+        "Polite Refusal + Reason (না)"
+      ],
+      "id": "en5-u11-cmp1",
+      "pdf_page": 63,
+      "rows": [
+        [
+          "May I use your pen, please?",
+          "Sure, here you are.",
+          "Sorry, I'm writing with it."
+        ],
+        [
+          "Could you please open the door?",
+          "Of course!",
+          "Sorry, I can't. My hands are full."
+        ],
+        [
+          "Could you lend me your Maths book?",
+          "Sure, take it.",
+          "Sorry, I can't. It's at home."
+        ],
+        [
+          "Could I have your exercise book?",
+          "Why not? Here it is.",
+          "Sorry, I need it to finish homework."
+        ]
+      ],
+      "title_bn": "Polite Requests & Responses (ভদ্র অনুরোধ ও উত্তর — p.57)"
+    }
+  ],
+  "content_hash": "sha256:2027e5411f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e511c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u11-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 61,
+        "quote_bn": "City Library"
+      },
+      "stem_bn": "Salma needed a new drawing book because she had only two pages left. Mamun told her to visit the City Library on College Road, next to the government college.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "Salma had forgotten to bring her **sharpener** (পেন্সিল কাটার যন্ত্র) to class.",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What did Salma forget to bring?"
+        },
+        {
+          "answer_outline_bn": "Two polite ways to make a request (Activity 3.1):\n1. **Could you ... please?** (e.g., *Could you lend me your pen, please?*)\n2. **May I ... please?** / **Would you ...?** (Always start with *Excuse me.* to draw attention politely.)",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Write two ways to make a polite request."
+        },
+        {
+          "answer_outline_bn": "Mamun's directions to the City Library in three clear steps:\n1. **Step 1:** Go straight down this road.\n2. **Step 2:** Turn left onto **College Road**.\n3. **Step 3:** Look to your right — the **City Library** is **next to** the government college.",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Give Mamun's directions to the City Library in 3 steps."
+        },
+        {
+          "answer_outline_bn": "Four clear, grammatically accurate sentences using the prepositions of place:\n1. **behind:** The shy girl is hiding **behind** the big mango tree.\n2. **next to:** My school library is **next to** the headmaster's office.\n3. **opposite to:** Our primary school stands **opposite to** the green park.\n4. **in front of:** A white jeep is parked **in front of** the new house.\nএই Preposition-গুলো কোনো স্থান বা বস্তুর সঠিক অবস্থান বোঝাতে সাহায্য করে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write sentences with: behind, next to, opposite to, in front of."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u11-fb1",
+      "items": [
+        {
+          "answer_bn": "in front of",
+          "id": "en5-u11-fb1-1",
+          "pdf_page": 65,
+          "prompt_bn": "The jeep is _____ the house."
+        },
+        {
+          "answer_bn": "opposite to",
+          "id": "en5-u11-fb1-2",
+          "pdf_page": 65,
+          "prompt_bn": "The school is _____ the park."
+        },
+        {
+          "answer_bn": "next to",
+          "id": "en5-u11-fb1-3",
+          "pdf_page": 65,
+          "prompt_bn": "The cow is _____ the cow-shed."
+        },
+        {
+          "answer_bn": "behind",
+          "id": "en5-u11-fb1-4",
+          "pdf_page": 65,
+          "prompt_bn": "The girl is _____ the tree."
+        },
+        {
+          "answer_bn": "outside",
+          "id": "en5-u11-fb1-5",
+          "pdf_page": 65,
+          "prompt_bn": "The butterflies are _____ the window."
+        }
+      ],
+      "pdf_page": 65,
+      "title_bn": "3.2.1 Prepositions from Pictures (মূল বই — p.59)",
+      "word_bank": [
+        "behind",
+        "in front of",
+        "next to",
+        "opposite to",
+        "outside"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5111e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "কারো দৃষ্টি আকর্ষণ করতে ভদ্রভাবে 'Excuse me' বলা হয়।",
+      "id": "en5-u11-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "To say goodbye",
+        "To draw someone's attention politely",
+        "To shout",
+        "To apologize for breaking something"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Why do we say 'Excuse me'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 63,
+        "quote_bn": "to draw someone's attention"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5112e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মামুন বলল: you have only two pages left।",
+      "id": "en5-u11-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "One page",
+        "Two pages",
+        "Five pages",
+        "Ten pages"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "How many pages are left in Salma's drawing book?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 61,
+        "quote_bn": "only two pages left"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5113e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "সিটি লাইব্রেরি কলেজ রোডে সরকারি কলেজের পাশে (next to)।",
+      "id": "en5-u11-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Beside the park",
+        "On College Road, next to the govt college",
+        "Opposite the station",
+        "Near the river"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Where is the City Library located?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 61,
+        "quote_bn": "on the College Road, next to the government college"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5114e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "ভদ্রভাবে 'না' বললে একটি কারণ (reason) বলা ভালো।",
+      "id": "en5-u11-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Nothing",
+        "A reason",
+        "An anger word",
+        "A question"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "If we politely refuse a request, what should we add?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 63,
+        "quote_bn": "give a reason"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 0,
+      "content_hash": "sha256:20272e5115e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "সঠিক: Go to the end of this road।",
+      "id": "en5-u11-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "to, of",
+        "in, on",
+        "at, by",
+        "from, to"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Fill in: 'Go ___ the end ___ this road.'",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 65,
+        "quote_bn": "Go to the end of this road"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5116e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ছবিতে মেয়েটি গাছের পেছনে (behind the tree) লুকিয়ে আছে।",
+      "id": "en5-u11-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "outside the window",
+        "behind the tree",
+        "opposite the park",
+        "in front of the house"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "In activity 3.2.1, where is the girl?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 65,
+        "quote_bn": "behind the tree"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5117e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "Excuse me + Could you ... please? সবচেয়ে ভদ্র অনুরোধ।",
+      "id": "en5-u11-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Tell me time.",
+        "Give time now!",
+        "Excuse me. Could you tell me the time, please?",
+        "What time, hey?"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which phrase asks MOST politely for the time from a stranger?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 66,
+        "quote_bn": "Excuse me. Could you"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "Excuse me. Could you please tell me the time? My watch has stopped working.",
+      "id": "en5-u11-sq1",
+      "marks": 2,
+      "pdf_page": 66,
+      "prompt_bn": "4.2 a. Ask a stranger politely for the time."
+    },
+    {
+      "answer_bn": "Excuse me. Could you please give me these medicines from the prescription?",
+      "id": "en5-u11-sq2",
+      "marks": 2,
+      "pdf_page": 66,
+      "prompt_bn": "4.2 b. Ask politely for medicines at a pharmacy."
+    },
+    {
+      "answer_bn": "Could you please pass me the water jug?",
+      "id": "en5-u11-sq3",
+      "marks": 2,
+      "pdf_page": 66,
+      "prompt_bn": "4.2 c. Ask your brother to pass the jug at lunch."
+    },
+    {
+      "answer_bn": "Excuse me. Could you please tell me when the next train to Sylhet is?",
+      "id": "en5-u11-sq4",
+      "marks": 2,
+      "pdf_page": 66,
+      "prompt_bn": "4.2 d. Ask the station master about the next train to Sylhet."
+    },
+    {
+      "answer_bn": "Would you please lend me your umbrella? It is raining outside.",
+      "id": "en5-u11-sq5",
+      "marks": 2,
+      "pdf_page": 66,
+      "prompt_bn": "4.2 e. Ask your friend to lend you an umbrella in the rain."
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.2 Full Dialogue: Salma & Mamun (সম্পূর্ণ সংলাপ — বই: p.54–55)",
+      "pdf_page": 60,
+      "points_bn": [
+        "Salma: Excuse me. Do you have an extra pencil? — মাফ করবেন (শুনুন)। তোমার কাছে কি অতিরিক্ত পেন্সিল আছে?",
+        "Mamun: Sure, Salma. Here you are. — নিশ্চয়ই সালমা। এই নাও।",
+        "Salma: Thanks. Can I use your sharpener, please? I have forgotten to bring mine. — ধন্যবাদ। দয়া করে তোমার শার্পনারটা ব্যবহার করতে পারি? আমি আমারটা আনতে ভুলে গেছি।",
+        "Mamun: I'm sorry. I don't have a sharpener. / Salma: That's okay. — দুঃখিত, আমার কাছে শার্পনার নেই। / ঠিক আছে।",
+        "Mamun: Can I see the pictures you have coloured? / Salma: Why not? Here is my drawing book. — তোমার রং করা ছবিগুলো কি দেখতে পারি? / কেন নয়? এই নাও আমার ড্রয়িং খাতা।",
+        "Mamun: Nice drawings, Salma. But you have only two pages left. — সুন্দর ছবি, সালমা। কিন্তু তোমার মাত্র দুই পৃষ্ঠা বাকি আছে।",
+        "Salma: Oh, really? Then, I need to buy a new one. Can you suggest a place where I can buy this? — ওহ তাই? তাহলে নতুন একটা কিনতে হবে। কোথায় কিনব বলতে পারবে?",
+        "Mamun: Sure. You can find your necessary items at the **City Library**. — নিশ্চয়ই। সিটি লাইব্রেরিতে তোমার প্রয়োজনীয় জিনিস পাবে।",
+        "Salma: Could you tell me how to get there? — ওখানে কীভাবে যাবো বলবে?",
+        "Mamun: Yes. It is on the **College Road**, **next to** the government college. Go straight and then turn left on the College Road. The library will be on your right. — হ্যাঁ। ওটা কলেজ রোডে, সরকারি কলেজের পাশে। সোজা গিয়ে কলেজ রোডে বামে ঘুরবে। লাইব্রেরিটি তোমার ডান পাশে পড়বে।",
+        "Salma: Thanks for your help, Mamun. / Mamun: You're welcome. Thank you. — সাহায্যের জন্য ধন্যবাদ মামুন। / স্বাগতম।"
+      ]
+    },
+    {
+      "heading_bn": "3.1 Polite Requests & 3.2 Directions / Prepositions (ব্যাকরণ — p.57–59)",
+      "pdf_page": 63,
+      "points_bn": [
+        "দৃষ্টি আকর্ষণ: **Excuse me.** | ভদ্র অনুরোধ: **Could I / May I / Could you / Would you... please?**",
+        "উত্তর দেওয়া: রাজি হলে → **Sure / Of course / Why not? / Here you are.** | না হলে (ভদ্রভাবে কারণসহ!) → **Sorry, I can't. It's broken. / Sorry, I don't have one.**",
+        "দিকনির্দেশনার বাক্য: **Turn left. Turn right. Go straight. Go to the left/right. At your right/left.**",
+        "অবস্থানসূচক Prepositions: **opposite to** (বিপরীতে), **next to** (পাশে), **near** (কাছে), **behind** (পেছনে), **in front of** (সামনে), **outside** (বাইরে)।",
+        "3.2.1 ছবির সমাধান (p.59): a. The jeep is **in front of** the house. | b. The school is **opposite to** the park. | c. The cow is **next to** the cow-shed. | d. The girl is **behind** the tree. | e. The butterflies are **outside** the window.",
+        "4.1 Preposition Conversation (p.59): How do I get **to** the public library? — Go **to** the end **of** this road and turn right. This will bring you **to** the main road and you'll find the library **on** your left."
+      ]
+    }
+  ],
+  "title_bn": "Unit 11: Making Request (ভদ্র অনুরোধ ও দিকনির্দেশনা)",
+  "title_en": "Unit 11: Making Request",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "id": "en5-vis-dialogue",
+      "kind": "svg-eng-dialogue-lab",
+      "pdf_page": 7,
+      "title_bn": "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)"
+    },
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Excuse me. Do you have a pencil?",
+      "id": "en5-u11-v1",
+      "meaning_bn": "শুনুন / মাফ করবেন",
+      "pdf_page": 60,
+      "word_bn": "excuse me"
+    },
+    {
+      "example_bn": "Do you have an extra pencil?",
+      "id": "en5-u11-v2",
+      "meaning_bn": "অতিরিক্ত",
+      "pdf_page": 60,
+      "word_bn": "extra"
+    },
+    {
+      "example_bn": "Can I use your sharpener?",
+      "id": "en5-u11-v3",
+      "meaning_bn": "পেন্সিল কাটার যন্ত্র (শার্পনার)",
+      "pdf_page": 60,
+      "word_bn": "sharpener"
+    },
+    {
+      "example_bn": "I have forgotten to bring mine.",
+      "id": "en5-u11-v4",
+      "meaning_bn": "ভুলে যাওয়া",
+      "pdf_page": 60,
+      "word_bn": "forgotten"
+    },
+    {
+      "example_bn": "Can you suggest a place?",
+      "id": "en5-u11-v5",
+      "meaning_bn": "পরামর্শ দেওয়া / বলা",
+      "pdf_page": 61,
+      "word_bn": "suggest"
+    },
+    {
+      "example_bn": "Find necessary items at the library.",
+      "id": "en5-u11-v6",
+      "meaning_bn": "প্রয়োজনীয় জিনিসপত্র",
+      "pdf_page": 61,
+      "word_bn": "necessary items"
+    },
+    {
+      "example_bn": "Go straight and turn left.",
+      "id": "en5-u11-v7",
+      "meaning_bn": "সোজা যাও",
+      "pdf_page": 64,
+      "word_bn": "go straight"
+    },
+    {
+      "example_bn": "Turn left on the College Road.",
+      "id": "en5-u11-v8",
+      "meaning_bn": "বামে / ডানে ঘোরো",
+      "pdf_page": 64,
+      "word_bn": "turn left / right"
+    },
+    {
+      "example_bn": "Next to the government college.",
+      "id": "en5-u11-v9",
+      "meaning_bn": "পাশে / সংলগ্ন",
+      "pdf_page": 64,
+      "word_bn": "next to"
+    },
+    {
+      "example_bn": "The school is opposite to the park.",
+      "id": "en5-u11-v10",
+      "meaning_bn": "ঠিক বিপরীতে",
+      "pdf_page": 65,
+      "word_bn": "opposite to"
+    },
+    {
+      "example_bn": "The jeep is in front of the house.",
+      "id": "en5-u11-v11",
+      "meaning_bn": "সামনে",
+      "pdf_page": 65,
+      "word_bn": "in front of"
+    },
+    {
+      "example_bn": "Behind the tree / outside the window.",
+      "id": "en5-u11-v12",
+      "meaning_bn": "পেছনে / বাইরে",
+      "pdf_page": 65,
+      "word_bn": "behind / outside"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "Take care and write me back soon. Your friend, Shahin.",
+      "id": "en5-u06-bq1",
+      "intro_bn": "To: intan_id@gmail.com | Subject: About a grand festival of Bangladesh (Pahela Baishakh / Eid-ul-Fitr).",
+      "marks": 5,
+      "pdf_page": 40,
+      "points_bn": [
+        "Dear Intan, How are you? I am very happy to tell you about Eid-ul-Fitr (or Pahela Baishakh), one of the biggest festivals in Bangladesh.",
+        "People wear new traditional clothes like panjabi, saree, and salwar-kameez and greet each other warmly.",
+        "On Eid morning, Muslims go to the Eidgah for special prayers and hug each other after the prayer.",
+        "Mothers cook delicious traditional foods like semai, payesh, polao, and korma, and we share them with neighbours and the poor.",
+        "In the afternoon, we visit relatives and enjoy fairground rides. I hope you will visit Bangladesh during our festival someday!"
+      ],
+      "prompt_bn": "4.1 Write an email to your friend (e.g., Intan) describing a festival of Bangladesh (Eid-ul-Fitr / Pahela Baishakh) — মূল বই p.34."
+    },
+    {
+      "conclusion_bn": "Everyone dreams of visiting Indonesia to see its islands and rich culture.",
+      "id": "en5-u06-bq2",
+      "intro_bn": "Indonesia is a large and beautiful country made up of more than 17,000 islands. — ইন্দোনেশিয়া ১৭,০০০-এর বেশি দ্বীপ নিয়ে গঠিত একটি বিশাল ও সুন্দর দেশ।",
+      "marks": 5,
+      "pdf_page": 37,
+      "points_bn": [
+        "1. Its main islands are Bali, Java, Sumatra, and Kalimantan.",
+        "2. Jakarta is the capital city, and Indonesian is the national language.",
+        "3. Bali has one of the most popular sea beaches in the world, with warm and sunny weather.",
+        "4. People enjoy traditional dances, music, and a fried-rice dish called nasi goreng.",
+        "5. Grand festivals like Eid-ul-Fitr and Independence Day are celebrated joyfully."
+      ],
+      "prompt_bn": "Write a short paragraph describing Indonesia based on Intan's email (5 full sentences + Bangla)."
+    }
+  ],
+  "chapter_id": "en5-u06",
+  "chapter_number": 6,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Fact (তথ্য)",
+        "Indonesia (Unit 6)",
+        "Bangladesh (উত্তর দেওয়ার জন্য)"
+      ],
+      "id": "en5-u06-cmp1",
+      "pdf_page": 37,
+      "rows": [
+        [
+          "Capital City",
+          "Jakarta",
+          "Dhaka"
+        ],
+        [
+          "National Language",
+          "Indonesian (+ local languages)",
+          "Bangla"
+        ],
+        [
+          "Famous Beach",
+          "Bali",
+          "Cox's Bazar / Kuakata"
+        ],
+        [
+          "Famous Food",
+          "Nasi goreng (fried rice)",
+          "Biriyani / Pitha / Hilsa & Rice"
+        ],
+        [
+          "Major Festivals",
+          "Eid-ul-Fitr, Independence Day",
+          "Eid-ul-Fitr, Eid-ul-Azha, Pahela Baishakh, Victory Day"
+        ]
+      ],
+      "title_bn": "Quick Fact Sheet: Indonesia vs Bangladesh (ইন্দোনেশিয়া পরিচিতি)"
+    }
+  ],
+  "content_hash": "sha256:2027e5406f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e506c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u06-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 37,
+        "quote_bn": "Jakarta, the capital city"
+      },
+      "stem_bn": "Intan lives in Jakarta, the capital of Indonesia. She writes an email to Shahin about more than 17,000 islands, Bali sea beach, nasi goreng, and grand festivals like Eid-ul-Fitr and Independence Day.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "Intan lives in **Jakarta**, the capital city of Indonesia (ইন্দোনেশিয়ার রাজধানী জাকার্তা)।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Where does Intan live?"
+        },
+        {
+          "answer_outline_bn": "**Nasi goreng** is a famous traditional food of Indonesia which is like **fried rice**.\nAmong Indonesia's grand festivals, **Eid-ul-Fitr** matches the major festival celebrated widely in Bangladesh.",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "What is nasi goreng? Which festival matches Bangladesh?"
+        },
+        {
+          "answer_outline_bn": "Six main written parts of an email in proper order (Activity 3.1):\n1. **To (Email address):** Type the receiver's address accurately (e.g., *shahinahmed12@gmail.com*).\n2. **Subject:** A short title explaining the email (*About my country Indonesia*).\n3. **Greeting & First Paragraph:** Friendly opening (*Dear Shahin,*) and the reason for writing.\n4. **Body, Closing & Name:** Share full details, ask to write back, close with *Your friend,* and sign your name before pressing *Send*.",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "List the 6 main written parts of an email in order."
+        },
+        {
+          "answer_outline_bn": "Four sentences replying to Intan about my motherland Bangladesh:\n1. Hello Intan! Thank you for telling me about Indonesia; now I am happy to share about my country, **Bangladesh**.\n2. Our capital city is **Dhaka**, and our national language is **Bangla**.\n3. We have **Cox's Bazar**, the longest natural sea beach in the world, and the green mangrove forest, **the Sundarbans**.\n4. We love traditional foods like rice, fish, and pitha, and we celebrate **Eid-ul-Fitr, Eid-ul-Azha, Durga Puja, and Pahela Baishakh** with great joy.\nআশা করি তুমিও কোনো একদিন আমাদের সুন্দর বাংলাদেশ ভ্রমণে আসবে!",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write 4 sentences about your country Bangladesh to reply to Intan."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u06-fb1",
+      "items": [
+        {
+          "answer_bn": "Indonesia",
+          "id": "en5-u06-fb1-1",
+          "pdf_page": 38,
+          "prompt_bn": "Intan is from _____."
+        },
+        {
+          "answer_bn": "Bali",
+          "id": "en5-u06-fb1-2",
+          "pdf_page": 38,
+          "prompt_bn": "_____ is a popular beach in the world."
+        },
+        {
+          "answer_bn": "islands",
+          "id": "en5-u06-fb1-3",
+          "pdf_page": 38,
+          "prompt_bn": "Indonesia is a large country with many _____."
+        },
+        {
+          "answer_bn": "food",
+          "id": "en5-u06-fb1-4",
+          "pdf_page": 38,
+          "prompt_bn": "Nasi goreng is a traditional _____ of Indonesia."
+        },
+        {
+          "answer_bn": "festivals",
+          "id": "en5-u06-fb1-5",
+          "pdf_page": 38,
+          "prompt_bn": "Eid-ul-Fitr and Independence Day are grand _____ in Indonesia."
+        }
+      ],
+      "pdf_page": 38,
+      "title_bn": "2.1 Fill in the Blanks from the Email (মূল বই — p.32)",
+      "word_bank": [
+        "Indonesia",
+        "Bali",
+        "islands",
+        "food",
+        "festivals"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5061e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ইন্দোনেশিয়ার বন্ধু ইনতান (Intan) শাহিনকে ইমেইলটি লিখেছিল।",
+      "id": "en5-u06-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Rina",
+        "Fatiha",
+        "Intan",
+        "Naima"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who wrote the email to Shahin?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 37,
+        "quote_bn": "Your friend, Intan"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5062e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ইমেইলে আছে: more than 17,000 islands।",
+      "id": "en5-u06-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "About 1,700",
+        "More than 17,000",
+        "About 700",
+        "More than 70,000"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "How many islands are there in Indonesia?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 37,
+        "quote_bn": "more than 17,000 islands"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5063e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ইন্দোনেশিয়ার রাজধানী হলো জাকার্তা (Jakarta)।",
+      "id": "en5-u06-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Bali",
+        "Java",
+        "Sumatra",
+        "Jakarta"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is the capital city of Indonesia?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 37,
+        "quote_bn": "Jakarta, the capital city"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5064e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "নাসি গোরেং ভাজা ভাতের (fried rice) মতো একটি ঐতিহ্যবাহী খাবার।",
+      "id": "en5-u06-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "A traditional dance",
+        "A fried rice dish",
+        "A sea beach",
+        "A festival"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is 'nasi goreng'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 37,
+        "quote_bn": "nasi goreng which is like fried rice"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5065e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "বালি, জাভা, সুমাত্রা ও কালিমান্তান ইন্দোনেশিয়ার প্রধান দ্বীপ।",
+      "id": "en5-u06-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "i and ii",
+        "ii and iii",
+        "i and iii",
+        "i, ii and iii"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which of the following are main islands of Indonesia? (i) Bali (ii) Java (iii) Sumatra. Select:",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 37,
+        "quote_bn": "Bali, Java, Sumatra and Kalimantan"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5066e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "সবশেষে 'Send' বোতামে চাপ দিতে হয় (Step 9)।",
+      "id": "en5-u06-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Write Subject",
+        "Write Greeting",
+        "Press 'Send'",
+        "Type your name"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "In email writing, what is the LAST step before delivering your email?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 39,
+        "quote_bn": "Press 'Send'"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5067e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "আবহাওয়া সাধারণত উষ্ণ ও রোদ্রোজ্জ্বল (warm and sunny)।",
+      "id": "en5-u06-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "It is very snowy",
+        "Weather is warm and sunny",
+        "It is dark",
+        "No water there"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Why do people in Indonesia love going to the beach?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 37,
+        "quote_bn": "warm and sunny"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "Bali, Java, Sumatra, and Kalimantan are main islands of Indonesia (any two).",
+      "id": "en5-u06-sq1",
+      "marks": 2,
+      "pdf_page": 38,
+      "prompt_bn": "2.2 a. Name two main islands of Indonesia mentioned in the email."
+    },
+    {
+      "answer_bn": "They love going to the beach because the weather is usually warm and sunny.",
+      "id": "en5-u06-sq2",
+      "marks": 2,
+      "pdf_page": 38,
+      "prompt_bn": "2.2 b. Why do people in Indonesia love going to the beach?"
+    },
+    {
+      "answer_bn": "Intan hopes Shahin will visit Indonesia someday and enjoy the beauty of her country.",
+      "id": "en5-u06-sq3",
+      "marks": 2,
+      "pdf_page": 38,
+      "prompt_bn": "2.2 c. What does Intan hope Shahin will do someday?"
+    },
+    {
+      "answer_bn": "Their national language is Indonesian, and many people also speak local languages.",
+      "id": "en5-u06-sq4",
+      "marks": 2,
+      "pdf_page": 38,
+      "prompt_bn": "2.2 d. What does Intan inform about the language of Indonesia?"
+    },
+    {
+      "answer_bn": "The main purpose is to introduce her country Indonesia—its islands, capital, language, food, and festivals—to her friend Shahin.",
+      "id": "en5-u06-sq5",
+      "marks": 2,
+      "pdf_page": 38,
+      "prompt_bn": "2.2 e. What is the main purpose of Intan's email to Shahin?"
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.2 Full Email: Intan to Shahin (সম্পূর্ণ ইমেইল ও বাংলা অনুবাদ — বই: p.31)",
+      "pdf_page": 37,
+      "points_bn": [
+        "To: shahinahmed12@gmail.com | Subject: About my country Indonesia — প্রাপক: শাহিন; বিষয়: আমার দেশ ইন্দোনেশিয়া সম্পর্কে।",
+        "Dear Shahin, Hello! How are you? I am very happy to write to you about my country, Indonesia. — প্রিয় শাহিন, হ্যালো! কেমন আছো? আমার দেশ ইন্দোনেশিয়া সম্পর্কে তোমাকে লিখতে পেরে আমি খুব খুশি।",
+        "Indonesia is a large country consisting of many islands. There are more than **17,000 islands**. Some of the main islands are **Bali, Java, Sumatra and Kalimantan**. — ইন্দোনেশিয়া অনেক দ্বীপ নিয়ে গঠিত একটি বিশাল দেশ। এখানে ১৭,০০০-এর বেশি দ্বীপ আছে। প্রধান দ্বীপগুলোর মধ্যে আছে বালি, জাভা, সুমাত্রা ও কালিমান্তান।",
+        "Bali is one of the most popular sea beaches of the world. The weather here is usually warm and sunny, so people love going to the beach. — বালি বিশ্বের অন্যতম জনপ্রিয় সমুদ্রসৈকত। এখানকার আবহাওয়া সাধারণত উষ্ণ ও রোদ্রোজ্জ্বল, তাই মানুষ সৈকতে যেতে ভালোবাসে।",
+        "I live in **Jakarta**, the capital city of Indonesia. Our national language is **Indonesian** but many people also speak local languages. — আমি ইন্দোনেশিয়ার রাজধানী জাকার্তায় বাস করি। আমাদের জাতীয় ভাষা ইন্দোনেশিয়ান, তবে অনেকে স্থানীয় ভাষাতেও কথা বলে।",
+        "Indonesia is famous for its traditional dances and music. We love eating traditional foods. One of our favourite foods is **nasi goreng** which is like fried rice. — ইন্দোনেশিয়া তার ঐতিহ্যবাহী নাচ ও গানের জন্য বিখ্যাত। আমাদের একটি প্রিয় খাবার হলো 'নাসি গোরেং', যা ভাজা ভাতের (fried rice) মতো।",
+        "We also celebrate grand festivals like **Eid-ul-Fitr** and **Independence Day**. I hope you will visit Indonesia someday and enjoy the beauty of my country. Take care and write me back soon. Your friend, **Intan**. — আমরা ঈদুল ফিতর ও স্বাধীনতা দিবসের মতো বড় উৎসবও পালন করি। আশা করি তুমি কোনো একদিন ইন্দোনেশিয়া ভ্রমণে আসবে। ভালো থেকো ও শিগগিরই উত্তর দিও। তোমার বন্ধু, ইনতান।"
+      ]
+    },
+    {
+      "heading_bn": "3.1 Language Focus: 9 Parts of Email Writing (ইমেইল লেখার ৯টি ধাপ — p.33)",
+      "pdf_page": 39,
+      "points_bn": [
+        "1. Email address ('To' box): shahinahmed12@gmail.com | 2. Subject: About my country Indonesia | 3. Greetings: Dear Shahin,",
+        "4. First paragraph (কেন লিখছো): I am very happy to write to you about my country, Indonesia.",
+        "5. Body (মূল তথ্য): Indonesia has more than 17,000 islands... Bali, Java, Sumatra, Kalimantan, Jakarta, nasi goreng...",
+        "6. Last paragraph (উত্তর চাওয়া): Take care and write me back soon. | 7. Closing: Your friend, | 8. Name: Intan | 9. Press 'Send' button!"
+      ]
+    }
+  ],
+  "title_bn": "Unit 6: An Email from Indonesia (ইন্দোনেশিয়া থেকে ইমেইল)",
+  "title_en": "Unit 6: An Email from Indonesia",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "id": "en5-vis-dialogue",
+      "kind": "svg-eng-dialogue-lab",
+      "pdf_page": 7,
+      "title_bn": "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)"
+    },
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Intan sent an email to Shahin.",
+      "id": "en5-u06-v1",
+      "meaning_bn": "বৈদ্যুতিক চিঠি (ইমেইল)",
+      "pdf_page": 37,
+      "word_bn": "email"
+    },
+    {
+      "example_bn": "Indonesia is consisting of many islands.",
+      "id": "en5-u06-v2",
+      "meaning_bn": "নিয়ে গঠিত",
+      "pdf_page": 37,
+      "word_bn": "consisting of"
+    },
+    {
+      "example_bn": "There are more than 17,000 islands.",
+      "id": "en5-u06-v3",
+      "meaning_bn": "দ্বীপ (চারদিকে পানি ঘেরা ভূমি)",
+      "pdf_page": 37,
+      "word_bn": "island"
+    },
+    {
+      "example_bn": "Bali is a popular sea beach.",
+      "id": "en5-u06-v4",
+      "meaning_bn": "জনপ্রিয়",
+      "pdf_page": 37,
+      "word_bn": "popular"
+    },
+    {
+      "example_bn": "People love going to the beach.",
+      "id": "en5-u06-v5",
+      "meaning_bn": "সমুদ্রসৈকত",
+      "pdf_page": 37,
+      "word_bn": "sea beach"
+    },
+    {
+      "example_bn": "The weather is warm and sunny.",
+      "id": "en5-u06-v6",
+      "meaning_bn": "আবহাওয়া",
+      "pdf_page": 37,
+      "word_bn": "weather"
+    },
+    {
+      "example_bn": "Jakarta is the capital of Indonesia.",
+      "id": "en5-u06-v7",
+      "meaning_bn": "রাজধানী শহর",
+      "pdf_page": 37,
+      "word_bn": "capital city"
+    },
+    {
+      "example_bn": "Famous for traditional dances and music.",
+      "id": "en5-u06-v8",
+      "meaning_bn": "ঐতিহ্যবাহী",
+      "pdf_page": 37,
+      "word_bn": "traditional"
+    },
+    {
+      "example_bn": "Nasi goreng is like fried rice.",
+      "id": "en5-u06-v9",
+      "meaning_bn": "নাসি গোরেং (ভাজা ভাতের মতো খাবার)",
+      "pdf_page": 37,
+      "word_bn": "nasi goreng"
+    },
+    {
+      "example_bn": "Eid-ul-Fitr is a grand festival.",
+      "id": "en5-u06-v10",
+      "meaning_bn": "বড় উৎসব",
+      "pdf_page": 37,
+      "word_bn": "grand festival"
+    },
+    {
+      "example_bn": "Begin with a friendly greeting.",
+      "id": "en5-u06-v11",
+      "meaning_bn": "সম্ভাষণ (Dear ...)",
+      "pdf_page": 39,
+      "word_bn": "greeting"
+    },
+    {
+      "example_bn": "End your email politely.",
+      "id": "en5-u06-v12",
+      "meaning_bn": "বিদায়ী সম্ভাষণ (Your friend,)",
+      "pdf_page": 39,
+      "word_bn": "closing"
+    }
+  ]
+}

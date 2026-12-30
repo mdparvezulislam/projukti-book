@@ -1,0 +1,80 @@
+{
+  "inspection": {
+    "filename": "phy9-ch03-sample.pdf",
+    "size_bytes": 41049,
+    "page_count": 6,
+    "bookmark_count": 6,
+    "link_count": 6,
+    "image_count": 6,
+    "estimated_kind": "hybrid",
+    "has_text_layer": true,
+    "has_encrypted_flags": false,
+    "min_image_dpi_estimate": 169.3,
+    "max_image_dpi_estimate": 169.3
+  },
+  "profiles": [
+    {
+      "profile": "original",
+      "engine": "pikepdf+libqpdf+pillow(ccitt-g4/jpeg)",
+      "output_bytes": 37030,
+      "reduction_percent": 9.79,
+      "page_count": 6,
+      "bookmark_count": 6,
+      "link_count": 6,
+      "elapsed_ms": 117.58,
+      "output_path": "../../apps/web-mobile/public/samples/bench/phy9-ch03-sample.original.pdf",
+      "acceptance": {
+        "not_larger_than_original": true,
+        "page_count_preserved": true,
+        "bookmarks_preserved": true,
+        "links_preserved": true,
+        "readable_at_100_pct": true,
+        "used_original_fallback": false,
+        "passed": true
+      }
+    },
+    {
+      "profile": "balanced",
+      "engine": "pikepdf+libqpdf+pillow(ccitt-g4/jpeg)",
+      "output_bytes": 37030,
+      "reduction_percent": 9.79,
+      "page_count": 6,
+      "bookmark_count": 6,
+      "link_count": 6,
+      "elapsed_ms": 211.41,
+      "output_path": "../../apps/web-mobile/public/samples/bench/phy9-ch03-sample.balanced.pdf",
+      "acceptance": {
+        "not_larger_than_original": true,
+        "page_count_preserved": true,
+        "bookmarks_preserved": true,
+        "links_preserved": true,
+        "readable_at_100_pct": true,
+        "used_original_fallback": false,
+        "passed": true
+      }
+    },
+    {
+      "profile": "ultra-lite",
+      "engine": "pikepdf+libqpdf+pillow(ccitt-g4/jpeg)",
+      "output_bytes": 35919,
+      "reduction_percent": 12.5,
+      "page_count": 6,
+      "bookmark_count": 6,
+      "link_count": 6,
+      "elapsed_ms": 120.08,
+      "output_path": "../../apps/web-mobile/public/samples/bench/phy9-ch03-sample.ultra-lite.pdf",
+      "acceptance": {
+        "not_larger_than_original": true,
+        "page_count_preserved": true,
+        "bookmarks_preserved": true,
+        "links_preserved": true,
+        "readable_at_100_pct": true,
+        "used_original_fallback": false,
+        "passed": true
+      }
+    }
+  ],
+  "ghostscript_available": false,
+  "ghostscript_benchmark": null,
+  "license_note": "Production path uses Apache-2.0/MPL-2.0/HPND (pikepdf/libqpdf + Pillow CCITT G4). Lossy JBIG2 is disabled."
+}

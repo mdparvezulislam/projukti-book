@@ -1,0 +1,501 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "Yours sincerely, Nafisa Rahman, Roll: 05, Section: A, Class: Five, Raipur Government Primary School.",
+      "id": "en5-u05-bq1",
+      "intro_bn": "20 April 2027 | The Headmistress, Raipur Government Primary School, Dhaka. — Subject: Request for a library membership card.",
+      "marks": 5,
+      "pdf_page": 35,
+      "points_bn": [
+        "Dear Madam,",
+        "With due respect, I would like to state that I am a student of class Five, Section A, of your school.",
+        "My name is Nafisa Rahman and my Roll number is 05.",
+        "I love reading books very much. I would like to read and borrow books from our school library. Therefore, I need a library membership card.",
+        "So, I humbly request you to issue me a library card and oblige thereby."
+      ],
+      "prompt_bn": "5.2 Complete Application for a Library Membership Card (মূল বই — p.29 পূর্ণ সমাধান)."
+    },
+    {
+      "conclusion_bn": "Therefore, I humbly request you to grant me permission and oblige thereby. Yours obediently, Tanvir Ahmed, Roll: 02, Class: Five.",
+      "id": "en5-u05-bq2",
+      "intro_bn": "25 April 2027 | The Headmaster, Tomaltola Government Primary School, Kishoreganj. — Subject: Application for permission to attend the Junior Mathematical Olympiad.",
+      "marks": 5,
+      "pdf_page": 35,
+      "points_bn": [
+        "Dear Sir,",
+        "With due respect, I would like to inform you that I have been selected for the Junior Mathematical Olympiad 2027 to be held at the District Shilpakala Academy on 30 April 2027.",
+        "Mathematics is my favourite subject, and representing our school will be a great honour for me.",
+        "I need your kind permission and one day's leave on 30 April to attend the Olympiad.",
+        "I promise to cover all missed class lessons afterwards."
+      ],
+      "prompt_bn": "5.3 Write an application for permission to attend the Junior Mathematical Olympiad (মূল বই — p.29)."
+    }
+  ],
+  "chapter_id": "en5-u05",
+  "chapter_number": 5,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Part (অংশ)",
+        "Example from 5.1 (Rashed Alam)"
+      ],
+      "id": "en5-u05-cmp1",
+      "pdf_page": 34,
+      "rows": [
+        [
+          "1. Date (তারিখ)",
+          "19 April 2027"
+        ],
+        [
+          "2. Recipient's Address",
+          "The Headmaster, Raipur Government Primary School"
+        ],
+        [
+          "3. Subject (বিষয়)",
+          "Application for leave in advance."
+        ],
+        [
+          "4. Salutation (সম্বোধন)",
+          "Dear Sir, / Dear Madam,"
+        ],
+        [
+          "5. Body & Request",
+          "Reason (mother is sick, 20–21 April 2027) + polite prayer"
+        ],
+        [
+          "6. Closing & Applicant Details",
+          "Yours obediently, Rashed Alam, Roll-04, Class-Five"
+        ]
+      ],
+      "title_bn": "Parts of a Formal Application (আবেদনপত্রের ৬টি অংশ — p.28)"
+    }
+  ],
+  "content_hash": "sha256:2027e5405f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e505c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u05-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 30,
+        "quote_bn": "Seventeen candidates"
+      },
+      "stem_bn": "Today is the student council election at Upala's school. Seventeen candidates from Classes 3 to 5 are competing for seven positions. Sadia says she will keep the school clean and assist teachers.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "There are **seven positions** in the school's student council election (৭টি পদ)।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "How many positions are there?"
+        },
+        {
+          "answer_outline_bn": "Structure of Simple Future Tense:\n**Subject + will / won't ('ll) + base form of the verb + object/complement.**\nExample from the text: *We **will vote** for our leaders.* / *I **will assist** the teachers.*",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Write the structure of Simple Future Tense with one example."
+        },
+        {
+          "answer_outline_bn": "All three sentences changed cleanly into Simple Future Tense:\n1. *They clean the yard.* → **They will clean the yard.** (তারা উঠান পরিষ্কার করবে।)\n2. *She helps students.* → **She will help students.** (সে শিক্ষার্থীদের সাহায্য করবে।)\n3. *We vote today.* → **We will vote today.** (আজ আমরা ভোট দেবো।)\nভবিষ্যতে ঘটবে এমন কাজ বোঝাতে মূল verb-এর আগে **will** বসে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Change to Simple Future: (i) They clean the yard. (ii) She helps students. (iii) We vote today."
+        },
+        {
+          "answer_outline_bn": "Four future plans I will follow as an elected student council member:\n1. **Cleanliness:** I **will keep** the classrooms, corridors, and playground clean every day.\n2. **Discipline:** I **will assist** teachers in keeping lines neat during assembly and tiffin breaks.\n3. **School Garden:** I **will help** water the plants and protect our flower garden regularly.\n4. **Helping Friends:** I **will support** junior and weak classmates with their books and studies.\nএকজন ভালো নেতা সব সময় সবার কল্যাণে কাজ করে এবং বিদ্যালয়কে সুন্দর রাখে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write 4 sentences about your future plans as an elected student council member."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u05-fb1",
+      "items": [
+        {
+          "answer_bn": "will happen",
+          "id": "en5-u05-fb1-1",
+          "pdf_page": 33,
+          "prompt_bn": "The student council election _____ at our school tomorrow."
+        },
+        {
+          "answer_bn": "will choose",
+          "id": "en5-u05-fb1-2",
+          "pdf_page": 33,
+          "prompt_bn": "We _____ our leaders."
+        },
+        {
+          "answer_bn": "will keep",
+          "id": "en5-u05-fb1-3",
+          "pdf_page": 33,
+          "prompt_bn": "They _____ our school clean."
+        },
+        {
+          "answer_bn": "will help",
+          "id": "en5-u05-fb1-4",
+          "pdf_page": 33,
+          "prompt_bn": "The elected students _____ our teachers make the school a better place."
+        }
+      ],
+      "pdf_page": 33,
+      "title_bn": "3.1.2 Simple Future Tense Fill in the Blanks (মূল বই — p.27)",
+      "word_bank": [
+        "will happen",
+        "will choose",
+        "will keep",
+        "will help"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5051e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "তৃতীয় থেকে পঞ্চম শ্রেণির (class Three to class Five) যেকোনো শিক্ষার্থী প্রার্থী হতে পারে।",
+      "id": "en5-u05-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Only Class 5",
+        "Classes 3 to 5",
+        "Classes 1 to 5",
+        "Only teachers"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who can be a candidate in the student council election?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 30,
+        "quote_bn": "from class Three to class Five"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5052e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "৭টি পদের জন্য ১৭ জন প্রার্থী প্রতিদ্বন্দ্বিতা করছে।",
+      "id": "en5-u05-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "7 for 17",
+        "17 for 7",
+        "10 for 5",
+        "15 for 6"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "How many candidates are competing for how many positions?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 30,
+        "quote_bn": "Seventeen candidates are competing for seven positions."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5053e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "সাদিয়া শিক্ষকদের সাহায্য করবে, স্কুল পরিষ্কার রাখবে ও শিক্ষার্থীদের সহায়তা করবে।",
+      "id": "en5-u05-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Leave school",
+        "Assist teachers & keep school clean",
+        "Play all day",
+        "Take extra holidays"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What will Sadia do if she wins?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 30,
+        "quote_bn": "assist the teachers"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5054e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "I'll = I will + verb → Simple Future Tense।",
+      "id": "en5-u05-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Simple Present",
+        "Simple Past",
+        "Simple Future",
+        "Present Continuous"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which tense is 'I'll assist the teachers'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 32,
+        "quote_bn": "Simple Future Tense"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5055e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "রাশেদ আলমের মা খুব অসুস্থ; তাঁকে সময়মতো ওষুধ খাওয়াতে হবে।",
+      "id": "en5-u05-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "He is going to Dhaka",
+        "His mother is very sick",
+        "He has a match",
+        "His cousin's wedding"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Why does Rashed Alam need leave from 20 to 21 April 2027?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 34,
+        "quote_bn": "My mother is very sick."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5056e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "will not-এর সংক্ষিপ্ত রূপ won't (যেমন: I won't go)।",
+      "id": "en5-u05-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "willn't",
+        "won't",
+        "wasn't",
+        "wouldn't"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is the negative short form of 'will not'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 33,
+        "quote_bn": "I won't go"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5057e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "Dear Sir/Madam অংশকে Salutation (সম্বোধন) বলে।",
+      "id": "en5-u05-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Subject",
+        "Salutation",
+        "Closing",
+        "Date"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "In an application, 'Dear Sir,' is called the —",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 34,
+        "quote_bn": "Salutation"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "The student council election is going on at the school today.",
+      "id": "en5-u05-sq1",
+      "marks": 2,
+      "pdf_page": 32,
+      "prompt_bn": "2.2 a. What special event is going on at the school?"
+    },
+    {
+      "answer_bn": "Any student from class Three to class Five can be a candidate.",
+      "id": "en5-u05-sq2",
+      "marks": 2,
+      "pdf_page": 32,
+      "prompt_bn": "2.2 b. Who can be the candidates in the election?"
+    },
+    {
+      "answer_bn": "Seventeen candidates are competing for seven positions.",
+      "id": "en5-u05-sq3",
+      "marks": 2,
+      "pdf_page": 32,
+      "prompt_bn": "2.2 c. How many candidates are competing?"
+    },
+    {
+      "answer_bn": "She will assist the teachers, keep the school clean, and help students with their needs.",
+      "id": "en5-u05-sq4",
+      "marks": 2,
+      "pdf_page": 32,
+      "prompt_bn": "2.2 d. What does Sadia plan to do after winning the election?"
+    },
+    {
+      "answer_bn": "If I win, I will keep the classrooms clean, water the school garden, maintain discipline, and help weak classmates with their studies.",
+      "id": "en5-u05-sq5",
+      "marks": 2,
+      "pdf_page": 33,
+      "prompt_bn": "2.2 e / 4.1. What will you do if you win the student council election?"
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.1 Full Dialogue: Reporter, Upala & Sadia (সম্পূর্ণ সংলাপ — বই: p.24)",
+      "pdf_page": 30,
+      "points_bn": [
+        "Reporter: Hello, I'm a television reporter. May I ask you some questions? — হ্যালো, আমি একজন টেলিভিশন সাংবাদিক। আমি কি কিছু প্রশ্ন করতে পারি?",
+        "Upala: Yes, of course. — হ্যাঁ, অবশ্যই।",
+        "Reporter: What's going on at your school today? — আজ তোমাদের স্কুলে কী হচ্ছে?",
+        "Upala: Today is the student council election. — আজ স্টুডেন্ট কাউন্সিল নির্বাচন।",
+        "Reporter: Who are the candidates? — কারা প্রার্থী?",
+        "Upala: Any student from class Three to class Five can be a candidate. Seventeen candidates are competing for seven positions. — তৃতীয় থেকে পঞ্চম শ্রেণির যেকোনো শিক্ষার্থী প্রার্থী হতে পারে। ৭টি পদের জন্য ১৭ জন প্রার্থী প্রতিদ্বন্দ্বিতা করছে।",
+        "Reporter: How do you feel about the election? — নির্বাচন নিয়ে তোমাদের কেমন লাগছে?",
+        "Upala: We feel very excited today. — আজ আমরা খুব উত্তেজিত/আনন্দিত।",
+        "Reporter: May I talk to a candidate? — আমি কি একজন প্রার্থীর সাথে কথা বলতে পারি?",
+        "Upala: Sure. One of our candidates, Sadia, is coming this way. — নিশ্চয়ই। আমাদের একজন প্রার্থী সাদিয়া এদিকে আসছে।",
+        "Reporter: Hello, Sadia. You are competing in the election. What'll you do if you win? — হ্যালো সাদিয়া। জিতলে তুমি কী করবে?",
+        "Sadia: Thanks for your question. I'll assist the teachers to make our school a better place. I'll also try to keep the school clean and help the students with their needs. — ধন্যবাদ। আমি স্কুলকে আরও ভালো করতে শিক্ষকদের সাহায্য করব। স্কুল পরিষ্কার রাখতে চেষ্টা করব এবং শিক্ষার্থীদের প্রয়োজনে সাহায্য করব।",
+        "Reporter: That sounds great! Good luck. / Sadia: Thank you. — দারুণ! শুভকামনা। / ধন্যবাদ।"
+      ]
+    },
+    {
+      "heading_bn": "3.1 Simple Future Tense & 3.1.1–3.1.2 Solutions (ভবিষ্যৎ কাল — p.26–27)",
+      "pdf_page": 32,
+      "points_bn": [
+        "গঠন (Structure): **Subject + will / won't ('ll) + base verb + object/complement**। যেমন: I will assist the teachers. / I won't go to play. / We'll sing a song.",
+        "3.1.1 Verbs identified: a. will swim | b. will live | c. will be | d. won't go | e. Will ... help | f. 'll sing (will sing)।",
+        "3.1.2 Fill blanks solved: The student council election **will happen** at our school tomorrow. ... We **will vote / will choose** our leaders. They **will keep** our school clean. The elected students **will help** our teachers make the school a better place."
+      ]
+    },
+    {
+      "heading_bn": "5.1 Full Leave Application (মূল বই — Raipur Govt Primary School, p.28)",
+      "pdf_page": 34,
+      "points_bn": [
+        "Date: **19 April 2027** | Recipient: The Headmaster, Raipur Government Primary School",
+        "Subject: Application for leave in advance. | Salutation: Dear Sir,",
+        "Body: With due respect, I would like to state that I am **Rashed Alam**, a student of class Five of your school. My mother is very sick. I am the elder son of my family. I need to help my mother take medicines timely. So, I will not be able to come to school for the next two days. I need leave from **20 to 21 April 2027**.",
+        "Prayer & Closing: Therefore, I humbly request you to grant me leave in advance for the said period and oblige thereby. / Yours obediently, Rashed Alam, Roll- 04, Section- A, Class- Five, Raipur Government Primary School."
+      ]
+    }
+  ],
+  "title_bn": "Unit 5: Student Council (স্টুডেন্ট কাউন্সিল)",
+  "title_en": "Unit 5: Student Council",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "id": "en5-vis-dialogue",
+      "kind": "svg-eng-dialogue-lab",
+      "pdf_page": 7,
+      "title_bn": "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Today is the student council election.",
+      "id": "en5-u05-v1",
+      "meaning_bn": "ছাত্র পরিষদ / স্টুডেন্ট কাউন্সিল",
+      "pdf_page": 30,
+      "word_bn": "student council"
+    },
+    {
+      "example_bn": "Students stand in line to vote.",
+      "id": "en5-u05-v2",
+      "meaning_bn": "নির্বাচন",
+      "pdf_page": 30,
+      "word_bn": "election"
+    },
+    {
+      "example_bn": "Seventeen candidates are competing.",
+      "id": "en5-u05-v3",
+      "meaning_bn": "প্রার্থী",
+      "pdf_page": 30,
+      "word_bn": "candidate"
+    },
+    {
+      "example_bn": "Competing for seven positions.",
+      "id": "en5-u05-v4",
+      "meaning_bn": "প্রতিদ্বন্দ্বিতা করা",
+      "pdf_page": 30,
+      "word_bn": "compete / competing"
+    },
+    {
+      "example_bn": "There are seven positions.",
+      "id": "en5-u05-v5",
+      "meaning_bn": "পদ",
+      "pdf_page": 30,
+      "word_bn": "position"
+    },
+    {
+      "example_bn": "We feel very excited today.",
+      "id": "en5-u05-v6",
+      "meaning_bn": "উত্তেজিত / আনন্দিত",
+      "pdf_page": 30,
+      "word_bn": "excited"
+    },
+    {
+      "example_bn": "I'll assist the teachers.",
+      "id": "en5-u05-v7",
+      "meaning_bn": "সহায়তা করা",
+      "pdf_page": 30,
+      "word_bn": "assist"
+    },
+    {
+      "example_bn": "Application for leave in advance.",
+      "id": "en5-u05-v8",
+      "meaning_bn": "অগ্রিম / আগে থেকেই",
+      "pdf_page": 34,
+      "word_bn": "in advance"
+    },
+    {
+      "example_bn": "I humbly request you.",
+      "id": "en5-u05-v9",
+      "meaning_bn": "বিনয়ের সাথে",
+      "pdf_page": 34,
+      "word_bn": "humbly"
+    },
+    {
+      "example_bn": "Please grant me leave.",
+      "id": "en5-u05-v10",
+      "meaning_bn": "মঞ্জুর করা / দেওয়া",
+      "pdf_page": 34,
+      "word_bn": "grant"
+    },
+    {
+      "example_bn": "Issue me a library card.",
+      "id": "en5-u05-v11",
+      "meaning_bn": "প্রদান করা / ইস্যু করা",
+      "pdf_page": 35,
+      "word_bn": "issue"
+    },
+    {
+      "example_bn": "Grant me leave and oblige thereby.",
+      "id": "en5-u05-v12",
+      "meaning_bn": "বাধিত করা",
+      "pdf_page": 34,
+      "word_bn": "oblige"
+    }
+  ]
+}

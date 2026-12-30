@@ -1,0 +1,476 @@
+{
+  "book_id": "nctb-english-5-2026",
+  "broad_questions": [
+    {
+      "conclusion_bn": "If we pause and look closely, nature sings its secret song to us every day!",
+      "id": "en5-u15-bq1",
+      "intro_bn": "'The Secret Song' reminds us that nature is full of quiet wonders watched by silent creatures.",
+      "marks": 5,
+      "pdf_page": 85,
+      "points_bn": [
+        "1. Only the spider notices petals falling softly from a rose.",
+        "2. The fish sees sunset light flashing on a flying bird, and the sea pigeon watches fog over the sea.",
+        "3. The night owl greets the first green light of dawn, and the gray fox sees moss creeping on stone.",
+        "4. Around our school too, we can see green leaves and butterflies, hear birds chirping, and smell blooming flowers.",
+        "5. Observing nature quietly makes us calm, grateful, and eager to protect our environment."
+      ],
+      "prompt_bn": "Write the summary of 'The Secret Song' & describe 'The Beautiful Things around Our School' (4.2 poster ideas — 5 sentences + Bangla)."
+    }
+  ],
+  "chapter_id": "en5-u15",
+  "chapter_number": 15,
+  "class_label_bn": "পঞ্চম শ্রেণি",
+  "comparisons": [
+    {
+      "headers": [
+        "Rhyme Pair (Column A ↔ B)",
+        "Animal Witness",
+        "Secret Sight in Nature"
+      ],
+      "id": "en5-u15-cmp1",
+      "pdf_page": 86,
+      "rows": [
+        [
+          "rose ↔ knows",
+          "Spider (মাকড়সা)",
+          "Petals drop from the rose"
+        ],
+        [
+          "bird ↔ heard",
+          "Fish (মাছ)",
+          "Sunset flash on a bird"
+        ],
+        [
+          "sea ↔ me",
+          "Sea pigeon (সমুদ্র-কবুতর)",
+          "Fog come over the sea"
+        ],
+        [
+          "sun ↔ one",
+          "Night owl (নিশাচর পেঁচা)",
+          "First green light of the sun"
+        ],
+        [
+          "stone ↔ alone",
+          "Gray fox (ধূসর শিয়াল)",
+          "Moss creep over the stone"
+        ]
+      ],
+      "title_bn": "2.2 Rhyming Pairs & Who Saw What? (মূল বই p.80 সম্পূর্ণ সমাধান)"
+    }
+  ],
+  "content_hash": "sha256:2027e5415f000000000000000000000000000000000000000000000000000000",
+  "cqs": [
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e515c1e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u15-cq1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "moss creep over the stone"
+      },
+      "stem_bn": "Read stanza 5: 'Who saw the moss / creep over the stone? / I, said the gray fox, / All alone.'",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The English word **moss** means **শ্যাওলা** (tiny soft green plants growing on wet stones).",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What does 'moss' mean in Bangla?"
+        },
+        {
+          "answer_outline_bn": "Two rhyming word pairs from *The Secret Song* (Activity 2.2):\n1. **stone — alone** (Stanza 5)\n2. **rose — knows** (Stanza 1)\n(Also: *bird — heard*, *sea — me*, *sun — one*.)",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Write 2 rhyming pairs from the poem."
+        },
+        {
+          "answer_outline_bn": "Things we can observe in nature using our three senses (Activity 3.1):\n1. **See (দেখা):** Green leaves, colourful rose petals, golden sunset, fog, and moss.\n2. **Hear (শোনা):** Thunderstorm, birds chirping, rustling leaves, and sea waves.\n3. **Smell (গন্ধ নেওয়া):** Blooming flowers, fresh grass, and wet soil after rain.",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "List 1 thing you see, 1 you hear, and 1 you smell in nature."
+        },
+        {
+          "answer_outline_bn": "Four clear, meaningful sentences using the requested words (Activity 4.1):\n1. **petals:** Soft pink **petals** fell gently from the blooming rose.\n2. **sunset:** We sat by the river to enjoy the bright orange **sunset**.\n3. **fog:** Thick white **fog** covered our village road early in the winter morning.\n4. **sea:** Huge blue waves rolled across the wide **sea** near Cox's Bazar.\nপ্রতিটি শব্দ সঠিকভাবে ব্যবহার করলে ইংরেজি রচনা সমৃদ্ধ ও সুন্দর হয়।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Make sentences with: petals, sunset, fog, sea."
+        }
+      ]
+    }
+  ],
+  "edition_year": 2027,
+  "fill_blanks": [
+    {
+      "id": "en5-u15-fb1",
+      "items": [
+        {
+          "answer_bn": "spider",
+          "id": "en5-u15-fb1-1",
+          "pdf_page": 85,
+          "prompt_bn": "The _____ saw the petals drop from the rose."
+        },
+        {
+          "answer_bn": "fish",
+          "id": "en5-u15-fb1-2",
+          "pdf_page": 85,
+          "prompt_bn": "The _____ saw the sunset flash on a bird."
+        },
+        {
+          "answer_bn": "sea pigeon",
+          "id": "en5-u15-fb1-3",
+          "pdf_page": 85,
+          "prompt_bn": "The _____ saw the fog come over the sea."
+        },
+        {
+          "answer_bn": "night owl",
+          "id": "en5-u15-fb1-4",
+          "pdf_page": 85,
+          "prompt_bn": "The _____ saw the first green light of the sun."
+        },
+        {
+          "answer_bn": "gray fox",
+          "id": "en5-u15-fb1-5",
+          "pdf_page": 85,
+          "prompt_bn": "The _____ saw the moss creep over the stone."
+        }
+      ],
+      "pdf_page": 85,
+      "title_bn": "Complete the Poem Witnesses (কে কী দেখেছিল?)",
+      "word_bank": [
+        "spider",
+        "fish",
+        "sea pigeon",
+        "night owl",
+        "gray fox"
+      ]
+    }
+  ],
+  "formulas": [],
+  "is_private": false,
+  "mcqs": [
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5151e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "'The Secret Song'-এর কবি Margaret Wise Brown।",
+      "id": "en5-u15-m1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Robert Louis Stevenson",
+        "Margaret Wise Brown",
+        "Shel Silverstein",
+        "Sukumar Roy"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who wrote the poem 'The Secret Song'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "Margaret Wise Brown"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5152e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "প্রথম স্তবকে: I, said the spider।",
+      "id": "en5-u15-m2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "The fish",
+        "The spider",
+        "The fox",
+        "The owl"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who saw the petals drop from the rose?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "I, said the spider"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5153e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "চতুর্থ স্তবকে: first green light of the sun → night owl।",
+      "id": "en5-u15-m3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Fog over the sea",
+        "Moss on the stone",
+        "First green light of the sun",
+        "Sunset on a bird"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did the night owl see?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "first green light of the sun"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5154e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "stone-এর সাথে alone ছন্দ মেলে।",
+      "id": "en5-u15-m4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "knows",
+        "heard",
+        "alone",
+        "me"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which word rhymes with 'stone'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 86,
+        "quote_bn": "stone ... alone"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 0,
+      "content_hash": "sha256:20272e5155e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "সমুদ্র-কবুতর (sea pigeon) সাগরের কুয়াশা দেখেছিল।",
+      "id": "en5-u15-m5",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Sea pigeon",
+        "Fish",
+        "Spider",
+        "Gray fox"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who saw the fog come over the sea?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "sea pigeon"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5156e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "পাথরের ওপর শ্যাওলা (moss) জমেছিল।",
+      "id": "en5-u15-m6",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Petals",
+        "Fog",
+        "Moss",
+        "Water"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What crept over the stone?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "moss creep over the stone"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5157e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "কবিতাটিতে মোট ৫টি স্তবক আছে।",
+      "id": "en5-u15-m7",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "How many stanzas are in 'The Secret Song'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "5 stanzas"
+      }
+    }
+  ],
+  "pdf_page_count": 118,
+  "pdf_url": "",
+  "schema_version": "1.0.0",
+  "short_questions": [
+    {
+      "answer_bn": "The spider saw the petals drop from the rose.",
+      "id": "en5-u15-sq1",
+      "marks": 2,
+      "pdf_page": 86,
+      "prompt_bn": "2.1 a. Who saw the petals drop from the rose?"
+    },
+    {
+      "answer_bn": "The fish saw the sunset flash on a bird.",
+      "id": "en5-u15-sq2",
+      "marks": 2,
+      "pdf_page": 86,
+      "prompt_bn": "2.1 b. What did the fish see?"
+    },
+    {
+      "answer_bn": "The sea pigeon was the only one to see the fog coming over the sea.",
+      "id": "en5-u15-sq3",
+      "marks": 2,
+      "pdf_page": 86,
+      "prompt_bn": "2.1 c. Who was the only one to see the fog coming over the sea?"
+    },
+    {
+      "answer_bn": "The night owl saw the first green light of the sun.",
+      "id": "en5-u15-sq4",
+      "marks": 2,
+      "pdf_page": 86,
+      "prompt_bn": "2.1 d. What did the night owl see?"
+    },
+    {
+      "answer_bn": "The gray fox saw the moss creep over the stone.",
+      "id": "en5-u15-sq5",
+      "marks": 2,
+      "pdf_page": 86,
+      "prompt_bn": "2.1 e. Who saw the moss creep over the stone?"
+    },
+    {
+      "answer_bn": "I feel peaceful, curious, and amazed by the quiet secret beauty happening in nature all around us.",
+      "id": "en5-u15-sq6",
+      "marks": 2,
+      "pdf_page": 86,
+      "prompt_bn": "2.1 f. How do you feel after reading the poem?"
+    }
+  ],
+  "subject_bn": "English",
+  "summary_sections": [
+    {
+      "heading_bn": "1.2 Full 5-Stanza Poem: 'The Secret Song' (লাইন বাই লাইন বাংলা অনুবাদ — p.79)",
+      "pdf_page": 85,
+      "points_bn": [
+        "Stanza 1: Who saw the **petals** drop from the **rose**? / I, said the **spider**, / But nobody **knows**. — গোলাপের পাপড়ি ঝরতে কে দেখেছে? মাকড়সা বলল, আমি দেখেছি, কিন্তু কেউ জানে না।",
+        "Stanza 2: Who saw the **sunset** flash on a **bird**? / I, said the **fish**, / But nobody **heard**. — পাখির ডানায় সূর্যাস্তের আলো কে দেখেছে? মাছ বলল, আমি দেখেছি, কিন্তু কেউ শোনেনি।",
+        "Stanza 3: Who saw the **fog** come over the **sea**? / I, said the **sea pigeon**, / Only **me**. — সাগরের ওপর কুয়াশা নেমে আসতে কে দেখেছে? সমুদ্র-কবুতর বলল, শুধু আমি।",
+        "Stanza 4: Who saw the **first green light** of the **sun**? / I, said the **night owl**, / The only **one**. — সূর্যের প্রথম সবুজ আলো কে দেখেছে? নিশাচর পেঁচা বলল, একমাত্র আমি।",
+        "Stanza 5: Who saw the **moss** creep over the **stone**? / I, said the **gray fox**, / All **alone**. — পাথরের ওপর শ্যাওলা জমতে কে দেখেছে? ধূসর শিয়াল বলল, একদম একা।"
+      ]
+    },
+    {
+      "heading_bn": "3.1 Senses Table & 4.1 Sentence Making (বই: p.81)",
+      "pdf_page": 87,
+      "points_bn": [
+        "3.1 প্রকৃতিতে যা দেখি (See): leaves, petals, birds, clouds, sunset, moss | যা শুনি (Hear): thunderstorm, birds chirping, rustling leaves, sea waves | যা গন্ধ নিই (Smell): flowers, wet soil after rain, fresh grass।",
+        "4.1 Sentence Making: a. **petals**: Pink petals fell gently from the rose. | b. **sunset**: The orange sunset looked magical over the river. | c. **fog**: Thick fog covered the village road in winter. | d. **sea**: Big waves rolled across the blue sea. | e. **gray**: A gray fox walked quietly near the stone."
+      ]
+    }
+  ],
+  "title_bn": "Unit 15: Poem: The Secret Song (কবিতা: গোপন গান — Margaret Wise Brown)",
+  "title_en": "Unit 15: Poem: The Secret Song",
+  "visuals": [
+    {
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "id": "en5-vis-match",
+      "kind": "svg-eng-vocab-match",
+      "pdf_page": 103,
+      "title_bn": "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)"
+    }
+  ],
+  "vocab": [
+    {
+      "example_bn": "Petals drop from the rose.",
+      "id": "en5-u15-v1",
+      "meaning_bn": "ফুলের পাপড়ি",
+      "pdf_page": 85,
+      "word_bn": "petals"
+    },
+    {
+      "example_bn": "I, said the spider.",
+      "id": "en5-u15-v2",
+      "meaning_bn": "মাকড়সা",
+      "pdf_page": 85,
+      "word_bn": "spider"
+    },
+    {
+      "example_bn": "The sunset flash on a bird.",
+      "id": "en5-u15-v3",
+      "meaning_bn": "সূর্যাস্ত",
+      "pdf_page": 85,
+      "word_bn": "sunset"
+    },
+    {
+      "example_bn": "Sunset flash on a bird.",
+      "id": "en5-u15-v4",
+      "meaning_bn": "ঝলক / হঠাৎ আলো",
+      "pdf_page": 85,
+      "word_bn": "flash"
+    },
+    {
+      "example_bn": "The fog come over the sea.",
+      "id": "en5-u15-v5",
+      "meaning_bn": "কুয়াশা",
+      "pdf_page": 85,
+      "word_bn": "fog"
+    },
+    {
+      "example_bn": "I, said the sea pigeon.",
+      "id": "en5-u15-v6",
+      "meaning_bn": "সমুদ্র-কবুতর",
+      "pdf_page": 85,
+      "word_bn": "sea pigeon"
+    },
+    {
+      "example_bn": "I, said the night owl.",
+      "id": "en5-u15-v7",
+      "meaning_bn": "নিশাচর পেঁচা",
+      "pdf_page": 85,
+      "word_bn": "night owl"
+    },
+    {
+      "example_bn": "Moss creep over the stone.",
+      "id": "en5-u15-v8",
+      "meaning_bn": "শ্যাওলা",
+      "pdf_page": 85,
+      "word_bn": "moss"
+    },
+    {
+      "example_bn": "Moss creep over the stone.",
+      "id": "en5-u15-v9",
+      "meaning_bn": "ধীরে ধীরে ছড়িয়ে পড়া / হামাগুড়ি দেওয়া",
+      "pdf_page": 85,
+      "word_bn": "creep"
+    },
+    {
+      "example_bn": "I, said the gray fox.",
+      "id": "en5-u15-v10",
+      "meaning_bn": "ধূসর শিয়াল",
+      "pdf_page": 85,
+      "word_bn": "gray fox"
+    },
+    {
+      "example_bn": "All alone.",
+      "id": "en5-u15-v11",
+      "meaning_bn": "একা / একাকী",
+      "pdf_page": 85,
+      "word_bn": "alone"
+    }
+  ]
+}
