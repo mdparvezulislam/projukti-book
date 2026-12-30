@@ -42,6 +42,11 @@ import {
   EngVocabMatchLabSvg,
 } from "../visual3d/English2027InteractiveLabs";
 import {
+  MathArithStepLabSvg,
+  MathDecimalLabSvg,
+  MathMeasure3dLabSvg,
+} from "../visual3d/Math2027DemoLabs";
+import {
   MathLcmHcfLabSvg,
   MathPercentAvgLabSvg,
   MathPieDataLabSvg,
@@ -319,6 +324,12 @@ function renderVisualWidget(kind: string) {
       return <MathPercentAvgLabSvg />;
     case "svg-math-pie-data-lab":
       return <MathPieDataLabSvg />;
+    case "svg-math-arith-lab":
+      return <MathArithStepLabSvg />;
+    case "svg-math-decimal-lab":
+      return <MathDecimalLabSvg />;
+    case "svg-math-measure-3d-lab":
+      return <MathMeasure3dLabSvg />;
     case "svg-eng-dialogue-lab":
       return <EngDialogueLabSvg />;
     case "svg-eng-vocab-match":
@@ -379,6 +390,7 @@ export function GuidePanel({
   const [flippedCardIds, setFlippedCardIds] = useState<string[]>([]);
   const [expandAllQa, setExpandAllQa] = useState(false);
   const [scrollPct, setScrollPct] = useState(0);
+  const [activeSection, setActiveSection] = useState("sec-concept");
   const [guideWidth, setGuideWidth] = useState<"full" | "wide" | "reading">(() => {
     try {
       const saved = localStorage.getItem("bd-pdf-guide-width");
@@ -730,6 +742,20 @@ export function GuidePanel({
   const masteredLineCount = allChapterLineKeys.filter((k) => masteredLines.includes(k)).length;
   const sealDots = Math.min(20, allChapterLineKeys.length);
 
+  const sectionJumpItems = ([
+    ["sec-concept", "ধারণা"],
+    darkBandVisual ? ["sec-lab2", "হাতে-কলমে"] : null,
+    curatedChapter.comparisons?.length ? ["sec-cmp", "তুলনা"] : null,
+    curatedChapter.formulas.length ? ["sec-formulas", "সূত্র"] : null,
+    curatedChapter.vocab?.length ? ["sec-vocab", "শব্দার্থ"] : null,
+    ["sec-quiz", `কুইজ (${totalMcq})`],
+    curatedChapter.fill_blanks?.length ? ["sec-blanks", "শূন্যস্থান"] : null,
+    curatedChapter.cqs.length || curatedChapter.short_questions?.length || curatedChapter.broad_questions?.length
+      ? ["sec-cq", "প্রশ্নোত্তর"]
+      : null,
+    ["sec-notes", "নোট"],
+  ] as ([string, string] | null)[]).filter((x): x is [string, string] => Boolean(x));
+
   return (
     <section
       data-subject={themeKey}
@@ -738,6 +764,13 @@ export function GuidePanel({
         const el = e.currentTarget;
         const max = Math.max(1, el.scrollHeight - el.clientHeight);
         setScrollPct(Math.max(0, Math.min(1, el.scrollTop / max)));
+        let current = "sec-concept";
+        const scrollerTop = el.getBoundingClientRect().top;
+        for (const [id] of sectionJumpItems) {
+          const sec = el.querySelector<HTMLElement>(`#${id}`);
+          if (sec && sec.getBoundingClientRect().top - scrollerTop <= 120) current = id;
+        }
+        setActiveSection(current);
       }}
       style={
         {
@@ -970,32 +1003,21 @@ export function GuidePanel({
           aria-label="অধ্যায়ের অংশ"
           className="sticky top-0 z-10 flex gap-1 overflow-x-auto border-b border-[var(--subj-line,var(--border-hairline))] bg-[var(--surface-card)]/95 px-3 py-2 text-xs font-semibold backdrop-blur"
         >
-          {[
-            ["sec-concept", "ধারণা"],
-            darkBandVisual ? ["sec-lab2", "হাতে-কলমে"] : null,
-            curatedChapter.comparisons?.length ? ["sec-cmp", "তুলনা"] : null,
-            curatedChapter.formulas.length ? ["sec-formulas", "সূত্র"] : null,
-            curatedChapter.vocab?.length ? ["sec-vocab", "শব্দার্থ"] : null,
-            ["sec-quiz", `কুইজ (${totalMcq})`],
-            curatedChapter.fill_blanks?.length ? ["sec-blanks", "শূন্যস্থান"] : null,
-            curatedChapter.cqs.length ||
-            curatedChapter.short_questions?.length ||
-            curatedChapter.broad_questions?.length
-              ? ["sec-cq", "সংক্ষিপ্ত ও ৫-নম্বর"]
-              : null,
-            ["sec-notes", "নোট"],
-          ]
-            .filter((x): x is [string, string] => Boolean(x))
-            .map(([id, label]) => (
-              <button
-                key={id}
-                type="button"
-                onClick={() => scrollToSection(id)}
-                className="shrink-0 rounded-lg px-2.5 py-1.5 text-[var(--ink-primary)] transition hover:bg-[var(--subj-pale,var(--surface-subtle))]"
-              >
-                {label}
-              </button>
-            ))}
+          {sectionJumpItems.map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => scrollToSection(id)}
+              aria-current={activeSection === id ? "location" : undefined}
+              className={`shrink-0 rounded-lg px-2.5 py-1.5 transition ${
+                activeSection === id
+                  ? "bg-[var(--subj-pale,var(--surface-subtle))] text-[var(--subj-hot,var(--accent-ink))] shadow-sm ring-1 ring-[var(--subj-line,var(--border-hairline))]"
+                  : "text-[var(--ink-primary)] hover:bg-[var(--subj-pale,var(--surface-subtle))]"
+              }`}
+            >
+              {label}
+            </button>
+          ))}
         </nav>
       )}
 
@@ -1263,14 +1285,28 @@ export function GuidePanel({
                 প্রয়োজনীয় সূত্র ও হিসাব
               </h3>
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {curatedChapter.formulas.map((f) => (
+                {curatedChapter.formulas.map((f, fIdx) => (
                   <div
                     key={f.id}
-                    className="rounded-2xl border border-[var(--subj-line,var(--border-hairline))] bg-[var(--subj-pale,var(--surface-subtle))] p-4 text-center space-y-1.5"
+                    className="math-eq-box rounded-2xl border border-[#1f4e8c]/25 p-4 text-center space-y-2 shadow-xs"
                   >
-                    <p className="text-xs font-bold text-[var(--subj-hot,var(--accent-ink))]">{f.title_bn}</p>
-                    <MathTex latex={f.latex} display className="text-sm" />
-                    <p className="text-[11px] opacity-80">{f.notes_bn}</p>
+                    <div className="flex items-center justify-between gap-2 text-[11px] font-bold">
+                      <span className="text-[#1f4e8c] dark:text-sky-300">{f.title_bn}</span>
+                      <span className="rounded-md bg-[#1f4e8c]/10 px-1.5 py-0.5 text-[#1f4e8c] dark:bg-sky-900/40 dark:text-sky-200 tabular-nums">
+                        ({curatedChapter.chapter_number}.{fIdx + 1})
+                      </span>
+                    </div>
+                    <div className="overflow-x-auto py-1">
+                      <MathTex latex={f.latex} display className="text-sm" />
+                    </div>
+                    <p className="text-[11.5px] leading-relaxed text-[var(--ink-secondary)]">{f.notes_bn}</p>
+                    <button
+                      type="button"
+                      onClick={() => onJumpToPage(f.pdf_page)}
+                      className="text-[10.5px] font-semibold text-[#c2372a] hover:underline tabular-nums dark:text-rose-300"
+                    >
+                      বই: পৃ. {f.pdf_page}
+                    </button>
                   </div>
                 ))}
               </div>

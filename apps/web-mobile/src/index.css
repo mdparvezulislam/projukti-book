@@ -104,6 +104,17 @@ body {
 
 :where(button, select, textarea, input:not([type="checkbox"], [type="radio"]), [role="button"], nav a) {
   min-block-size: var(--target-size);
+  touch-action: manipulation;
+}
+
+:where(a, button, summary, select, input, textarea, [role="button"], [tabindex]):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+
+summary:focus-visible {
+  outline-offset: -3px;
 }
 
 :where(a, code) {
@@ -194,6 +205,29 @@ dialog::backdrop {
 
 .flip-card.is-flipped {
   transform: rotateY(180deg);
+}
+
+/* porashona.bd blueprint Math notebook accent styles */
+.math-blueprint-card {
+  background-image:
+    linear-gradient(to right, rgba(31, 78, 140, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(31, 78, 140, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dark .math-blueprint-card {
+  background-image:
+    linear-gradient(to right, rgba(96, 165, 250, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.08) 1px, transparent 1px);
+}
+
+.math-eq-box {
+  border-left: 4px solid #1f4e8c;
+  background: linear-gradient(90deg, rgba(31, 78, 140, 0.07), rgba(255, 255, 255, 0.9));
+}
+
+.dark .math-eq-box {
+  background: rgba(30, 58, 138, 0.25);
 }
 
 .flip-face {
