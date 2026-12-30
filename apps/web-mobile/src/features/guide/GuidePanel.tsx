@@ -1,15 +1,19 @@
 import { useEffect, useState } from "react";
 import type { BookRecord, ChapterBundle } from "@bd-pdf/schema";
 import {
+  AlertTriangle,
   Award,
   BookOpen,
+  Calculator,
   CheckCircle2,
   ClipboardCheck,
   Download,
   Layers,
+  Lightbulb,
   Loader2,
   RotateCcw,
   RotateCw,
+  Sigma,
   Sparkles,
   Star,
   StickyNote,
@@ -19,6 +23,11 @@ import {
   XCircle,
 } from "lucide-react";
 import { MathTex } from "../../components/MathTex";
+import {
+  renderMathStructuredBody,
+  renderRichInline,
+  splitConceptPoint,
+} from "./richText";
 import { getChapterMeta } from "../../lib/chapterIcons";
 import { speakText, stopSpeaking } from "../../lib/speech";
 import { db } from "../../lib/storage/adapter";
@@ -153,20 +162,7 @@ function formatTime(sec: number): string {
   return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
 }
 
-function renderBoldInline(text: string) {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
-  return parts.map((part, idx) =>
-    part.startsWith("**") && part.endsWith("**") && part.length > 4 ? (
-      <strong key={idx} className="font-bold text-[var(--ink-primary)]">
-        {part.slice(2, -2)}
-      </strong>
-    ) : (
-      <span key={idx}>{part}</span>
-    )
-  );
-}
-
-function renderBilingualText(text: string, isCompact = false) {
+function renderBilingualText(text: string, isCompact = false, isMath = false) {
   const match = text.match(/^(.*?)\s+—\s+(.+)$/s);
   const hasLatin = match ? /[A-Za-z]/.test(match[1]!) : false;
   const hasBangla = match ? /[\u0980-\u09FF]/.test(match[2]!) : false;
@@ -174,15 +170,15 @@ function renderBilingualText(text: string, isCompact = false) {
     return (
       <span className="block space-y-1.5">
         <span className={`block leading-[1.68] text-[var(--ink-primary)] ${isCompact ? "text-[14px]" : "text-[14.5px] font-medium"}`}>
-          {renderBoldInline(match[1]!.trim())}
+          {renderRichInline(match[1]!.trim(), { isMath, keyPrefix: "bl-en" })}
         </span>
         <span className="block border-t border-dashed border-[var(--border-hairline)] pt-1.5 text-[13.5px] leading-[1.68] text-[var(--ink-secondary)]">
-          {renderBoldInline(match[2]!.trim())}
+          {renderRichInline(match[2]!.trim(), { isMath, keyPrefix: "bl-bn" })}
         </span>
       </span>
     );
   }
-  return <>{renderBoldInline(text)}</>;
+  return <>{renderRichInline(text, { isMath })}</>;
 }
 
 function FlipCard({
@@ -848,16 +844,16 @@ export function GuidePanel({
               );
             })()}
           </p>
-          <div className="min-w-0 flex-1 space-y-0.5">
+          <div className="min-w-[13rem] flex-1 space-y-0.5">
             <h2 className="font-display text-2xl sm:text-[1.85rem] font-bold leading-snug text-[var(--pb-ink,var(--ink-primary))]">
               {curatedChapter.title_bn}
             </h2>
             {heroVisual && (
-              <p className="text-[13.5px] text-[var(--ink-secondary)]">{heroVisual.description_bn}</p>
+              <p className="text-[13.5px] leading-relaxed text-[var(--ink-secondary)]">{heroVisual.description_bn}</p>
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-1.5">
+          <div className="flex w-full flex-wrap items-center gap-1.5 sm:w-auto">
             {/* Width toggle (Full default!) */}
             <div
               className="hidden sm:inline-flex border border-[var(--pb-ink)] bg-[var(--surface-card)] p-0.5 text-[11px] font-bold text-[var(--pb-ink)]"
@@ -1112,7 +1108,7 @@ export function GuidePanel({
                         <div className="flex flex-wrap items-baseline justify-between gap-2">
                           <h4 className="flex flex-wrap items-center gap-2 font-display text-lg font-bold text-[var(--pb-ink,var(--ink-primary))]">
                             <span className="pb-no">{curatedChapter.chapter_number}.{si + 1}</span>
-                            <span>{sec.heading_bn.replace(/^\d+\.\d+\s*/, "")}</span>
+                            <span>{sec.heading_bn.replace(/^[০-৯0-9]+\.[০-৯0-9]+\s*/, "").replace(/[⚠️💡]/gu, "").replace(/\s{2,}/g, " ").trim()}</span>
                           </h4>
                           <button
                             type="button"
@@ -1127,21 +1123,19 @@ export function GuidePanel({
                             const lineKey = `${curatedChapter.chapter_id}:${si}:${pi}`;
                             const done = masteredLines.includes(lineKey);
                             const isSpk = speakingKey === lineKey;
-                            const colonIdx = pt.indexOf(":");
-                            const hasHeading = colonIdx > 0 && colonIdx <= 42;
-                            const head = hasHeading ? pt.slice(0, colonIdx).trim() : null;
-                            const body = hasHeading ? pt.slice(colonIdx + 1).trim() : pt;
-                            const isWide = body.length > 220;
-                            const isDef = Boolean(head && (head.includes("কাকে বলে") || head.endsWith("কী")));
-                            if (isDef && head) {
+                            const isMathBook = themeKey === "math";
+                            const { head, body, kind } = splitConceptPoint(pt);
+                            const isWide = body.length > 220 || (isMathBook && kind === "formula");
+                            const cleanSpeakText = pt.replace(/\*\*/g, "").replace(/`/g, "");
+                            if (kind === "def" && head) {
                               return (
-                                <article key={pt} data-t={head.replace(/\s*(কাকে বলে|কী)\s*$/, "")} className={`pb-def flex flex-col gap-1.5 ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "!border-[var(--pb-ok)]" : ""}`}>
+                                <article key={`${si}-${pi}`} data-t={head.replace(/\s*(কাকে বলে|কী)\s*$/, "")} className={`pb-def flex flex-col gap-1.5 ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "!border-[var(--pb-ok)]" : ""}`}>
                                   <div className="flex items-start justify-between gap-2">
                                     <div className="min-w-0 flex-1 text-[14px] leading-[1.7] text-[var(--ink-primary)]">
-                                      {renderBilingualText(body, true)}
+                                      {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, true, false)}
                                     </div>
                                     <div className="flex shrink-0 items-center gap-0.5">
-                                      <button type="button" onClick={() => handleSpeak(lineKey, pt)} aria-label="শুনো" className="inline-flex h-6 w-6 items-center justify-center rounded-md text-[var(--pb-teal)] hover:bg-[var(--pb-wash)]">
+                                      <button type="button" onClick={() => handleSpeak(lineKey, cleanSpeakText)} aria-label="শুনো" className="inline-flex h-6 w-6 items-center justify-center rounded-md text-[var(--pb-teal)] hover:bg-[var(--pb-wash)]">
                                         {isSpk ? <VolumeX className="h-3.5 w-3.5" aria-hidden="true" /> : <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />}
                                       </button>
                                       <button type="button" onClick={() => toggleMasteredLine(lineKey)} aria-label="বুঝেছি" aria-pressed={done} className={`inline-flex h-6 w-6 items-center justify-center rounded-md transition ${done ? "bg-[var(--pb-ok)] text-white" : "text-[var(--ink-secondary)] opacity-45 hover:opacity-100"}`}>
@@ -1152,18 +1146,54 @@ export function GuidePanel({
                                 </article>
                               );
                             }
+                            const kindClass =
+                              kind === "err"
+                                ? "pb-note-err"
+                                : kind === "tip"
+                                ? "pb-note-tip"
+                                : kind === "worked"
+                                ? "pb-worked"
+                                : kind === "formula"
+                                ? "pb-formula-card"
+                                : "";
+                            const kindTitleColor =
+                              kind === "err"
+                                ? "text-[#c2372a] dark:text-rose-300"
+                                : kind === "tip"
+                                ? "text-[#0f7a6c] dark:text-emerald-300"
+                                : kind === "worked"
+                                ? "text-[#1f4e8c] dark:text-sky-300"
+                                : kind === "formula"
+                                ? "text-[#a86b00] dark:text-amber-300"
+                                : "text-[var(--subj-hot,var(--accent-ink))]";
+                            const KindIcon =
+                              kind === "err"
+                                ? AlertTriangle
+                                : kind === "tip"
+                                ? Lightbulb
+                                : kind === "worked"
+                                ? Calculator
+                                : kind === "formula"
+                                ? Sigma
+                                : null;
                             return (
                               <article
-                                key={pt}
-                                className={`pb-concept-card flex flex-col gap-1.5 ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "is-done" : ""}`}
+                                key={`${si}-${pi}`}
+                                className={`pb-concept-card ${kindClass} flex flex-col gap-2 ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "is-done" : ""}`}
                               >
                                 <div className="flex items-start justify-between gap-2">
                                   <div className="flex items-center gap-2 min-w-0">
-                                    <span className="inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-md bg-[var(--subj-pale,var(--surface-subtle))] px-1 text-[10.5px] font-bold text-[var(--subj-hot,var(--accent-ink))] tabular-nums">
-                                      {String(pi + 1).padStart(2, "0")}
-                                    </span>
+                                    {KindIcon ? (
+                                      <span className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white/80 shadow-xs ring-1 ring-black/5 dark:bg-black/25 ${kindTitleColor}`}>
+                                        <KindIcon className="h-3.5 w-3.5" aria-hidden="true" />
+                                      </span>
+                                    ) : (
+                                      <span className="inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-md bg-[var(--subj-pale,var(--surface-subtle))] px-1 text-[10.5px] font-bold text-[var(--subj-hot,var(--accent-ink))] tabular-nums">
+                                        {String(pi + 1).padStart(2, "0")}
+                                      </span>
+                                    )}
                                     {head && (
-                                      <h5 className="font-display text-[14.5px] font-bold leading-snug text-[var(--subj-hot,var(--accent-ink))]">
+                                      <h5 className={`font-display text-[14.5px] font-extrabold leading-snug ${kindTitleColor}`}>
                                         {head}
                                       </h5>
                                     )}
@@ -1171,7 +1201,7 @@ export function GuidePanel({
                                   <div className="flex shrink-0 items-center gap-1">
                                     <button
                                       type="button"
-                                      onClick={() => handleSpeak(lineKey, pt)}
+                                      onClick={() => handleSpeak(lineKey, cleanSpeakText)}
                                       aria-label="শুনো"
                                       title="শুনো"
                                       className="inline-flex h-6 w-6 items-center justify-center rounded-md text-[var(--subj-hot,var(--accent))] hover:bg-[var(--subj-pale,var(--surface-subtle))]"
@@ -1199,7 +1229,7 @@ export function GuidePanel({
                                   </div>
                                 </div>
                                 <div className="max-w-[78ch] text-[14.5px] leading-[1.72] text-[var(--ink-primary)]">
-                                  {renderBilingualText(body)}
+                                  {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, false, false)}
                                 </div>
                               </article>
                             );
@@ -1275,7 +1305,7 @@ export function GuidePanel({
                                 key={ci}
                                 className={`px-4 py-3 align-top leading-relaxed ${ci === 0 ? "font-bold text-[var(--subj-hot,var(--accent-ink))]" : "text-[var(--ink-primary)]"}`}
                               >
-                                {cell}
+                                {renderRichInline(cell, { isMath: themeKey === "math" })}
                               </td>
                             ))}
                           </tr>
@@ -1360,7 +1390,7 @@ export function GuidePanel({
                             </button>
                           </div>
                           <dd className="mt-2 text-[14.5px] leading-[1.68] text-[var(--ink-primary)]">
-                            {v.meaning_bn}
+                            {renderRichInline(v.meaning_bn, { isMath: themeKey === "math" })}
                           </dd>
                         </div>
                         <button
@@ -1438,7 +1468,7 @@ export function GuidePanel({
                             </div>
                           ) : (
                             <p className="text-[15.5px] font-semibold leading-relaxed text-[var(--ink-primary)]">
-                              {text}
+                              {renderRichInline(text, { isMath: themeKey === "math" })}
                             </p>
                           )}
                         </div>
@@ -1495,7 +1525,7 @@ export function GuidePanel({
                               className={`mcq-opt-card w-full text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--subj-hot,var(--accent))] ${extra}`}
                             >
                               <span className="mcq-badge">{BN_LABELS[oIdx]}</span>
-                              <span className="flex-1">{opt}</span>
+                              <span className="flex-1">{renderRichInline(opt, { isMath: themeKey === "math" })}</span>
                               {hasPicked && isRight && (
                                 <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" aria-hidden="true" />
                               )}
@@ -1520,7 +1550,7 @@ export function GuidePanel({
                         <strong className={picked === mcq.answer_index ? "text-emerald-700 dark:text-emerald-300" : "text-rose-700 dark:text-rose-300"}>
                           {picked === mcq.answer_index ? "✓ সঠিক উত্তর! " : "✗ ভুল হয়েছে — সঠিক উত্তর " + BN_LABELS[mcq.answer_index] + ". "}
                         </strong>
-                        {mcq.explanation_bn}{" "}
+                        {renderRichInline(mcq.explanation_bn, { isMath: themeKey === "math" })}{" "}
                         <button
                           type="button"
                           onClick={() => onJumpToPage(mcq.source_citation.pdf_page)}
@@ -1723,7 +1753,13 @@ export function GuidePanel({
                             </span>
                           </summary>
                           <div className="space-y-2.5 border-t border-[var(--border-hairline)] pt-3 pb-4 text-[14.5px] leading-relaxed">
-                            <div className="max-w-[75ch] text-[var(--ink-primary)]">{renderBilingualText(sq.answer_bn, true)}</div>
+                            <div className="max-w-[75ch] space-y-1 text-[var(--ink-primary)]">
+                              {sq.answer_bn.split("\n").map((ln, li) => (
+                                <p key={li} className="m-0">
+                                  {renderBilingualText(ln.trim(), true, themeKey === "math")}
+                                </p>
+                              ))}
+                            </div>
                             <div className="flex items-center justify-between text-xs">
                               <button
                                 type="button"
@@ -1808,7 +1844,7 @@ export function GuidePanel({
                             </div>
                             <div className="max-w-[75ch] rounded-xl bg-[var(--subj-pale,var(--surface-subtle))] p-3.5 text-[14.5px] leading-relaxed">
                               <strong className="text-[var(--subj-hot,var(--accent-ink))]">ভূমিকা: </strong>
-                              {renderBilingualText(bq.intro_bn, true)}
+                              {renderBilingualText(bq.intro_bn, true, themeKey === "math")}
                             </div>
                             <ol className="grid gap-2 sm:grid-cols-2 list-none pl-0 text-[14.5px] leading-relaxed">
                               {bq.points_bn.map((pt, pi) => (
@@ -1819,13 +1855,13 @@ export function GuidePanel({
                                   <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--subj-hot,var(--accent))] text-xs font-bold text-white tabular-nums">
                                     {pi + 1}
                                   </span>
-                                  <span className="min-w-0 flex-1">{renderBilingualText(pt, true)}</span>
+                                  <span className="min-w-0 flex-1">{renderBilingualText(pt, true, themeKey === "math")}</span>
                                 </li>
                               ))}
                             </ol>
                             <div className="max-w-[75ch] rounded-xl border-l-4 border-emerald-500 bg-emerald-500/10 p-3.5 text-[14.5px] leading-relaxed">
                               <strong className="text-emerald-800 dark:text-emerald-300">উপসংহার: </strong>
-                              {renderBilingualText(bq.conclusion_bn, true)}{" "}
+                              {renderBilingualText(bq.conclusion_bn, true, themeKey === "math")}{" "}
                               <button
                                 type="button"
                                 onClick={() => onJumpToPage(bq.pdf_page)}
@@ -1886,7 +1922,7 @@ export function GuidePanel({
                                 <div className="max-w-[80ch] space-y-1.5 text-[var(--ink-primary)]">
                                   {sq.answer_outline_bn.split("\n").map((ln, li) => (
                                     <p key={li} className="m-0">
-                                      {renderBilingualText(ln.trim(), true)}
+                                      {renderBilingualText(ln.trim(), true, themeKey === "math")}
                                     </p>
                                   ))}
                                 </div>
