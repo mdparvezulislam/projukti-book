@@ -135,25 +135,25 @@ export const ENGLISH_5_UPGRADE_U12: Record<string, EnglishUpgrade> = {
         "stem": "Read the extract: Sarah says, 'I wish to have a chicken burger for tiffin every day.' Mong says, 'If you eat them regularly, you'll get fat and sick.' Shihab says, 'You shouldn't eat them too often, Sarah.'",
         "subs": [
           {
-            "label": "क",
+            "label": "ক",
             "marks": 1,
             "prompt": "What does Sarah want to eat every day?",
             "answer": "Sarah wants to eat a **chicken burger** for tiffin every day. — সারা প্রতিদিন টিফিনে চিকেন বার্গার খেতে চায়।"
           },
           {
-            "label": "ख",
+            "label": "খ",
             "marks": 2,
             "prompt": "Why shouldn't Sarah eat chicken burgers every day?",
             "answer": "Chicken burgers are junk food. If she eats them regularly, she will get fat and sick. So she shouldn't eat them too often.\nচিকেন বার্গার জাঙ্ক ফুড; নিয়মিত খেলে শরীর মোটা ও অসুস্থ হতে পারে, তাই প্রতিদিন খাওয়া উচিত নয়।"
           },
           {
-            "label": "ग",
+            "label": "গ",
             "marks": 3,
             "prompt": "Write three pieces of advice using should, shouldn't and must.",
             "answer": "1. **should:** You should eat fresh fruits and green vegetables regularly for vitamins and energy.\n2. **shouldn't:** You shouldn't eat sugary cakes, burgers and junk food too often.\n3. **must:** We must wash vegetables properly before cooking and drink pure water every day.\nএই তিনটি বাক্যে উপদেশ, নিষেধ ও অবশ্যই করণীয় বোঝানো হয়েছে।"
           },
           {
-            "label": "घ",
+            "label": "ঘ",
             "marks": 4,
             "prompt": "Write four sentences about your own tiffin and how you keep it healthy.",
             "answer": "1. I bring bread, a banana and an egg for my tiffin every day.\n2. My mother sometimes prepares fresh vegetable khichuri for me.\n3. I always wash my hands before eating and never eat hastily.\n4. I avoid sweet cakes and sugary juice because they are not good for my health.\nআমার টিফিনে রুটি, কলা ও ডিম থাকে; মা মাঝে মাঝে শাকসবজির খিচুড়ি বানান; আমি খাওয়ার আগে হাত ধুই এবং মিষ্টি খাবার এড়িয়ে চলি।"
@@ -166,25 +166,25 @@ export const ENGLISH_5_UPGRADE_U12: Record<string, EnglishUpgrade> = {
         "stem": "Read the extract: Nusair picked some yellow mangoes and some grapes. He also bought vegetables and potatoes. The mangoes were sweet, but the grapes were sour. He added sugar to the grapes and made juice. His mother made French fries with the potatoes.",
         "subs": [
           {
-            "label": "क",
+            "label": "ক",
             "marks": 1,
             "prompt": "What did Nusair pick first from the grocery shop?",
             "answer": "Nusair picked some **yellow mangoes** first. — নুসাইর প্রথমে কিছু পাকা হলুদ আম নিয়েছিল।"
           },
           {
-            "label": "ख",
+            "label": "খ",
             "marks": 2,
             "prompt": "How were the mangoes and the grapes?",
             "answer": "The mangoes were **sweet**, but the grapes were **sour**. Nusair added sugar to the grapes and blended them to make juice.\nআমগুলো মিষ্টি ছিল, কিন্তু আঙুর ছিল টক; নুসাইর আঙুরে চিনি মিশিয়ে জুস বানিয়েছিল।"
           },
           {
-            "label": "ग",
+            "label": "গ",
             "marks": 3,
             "prompt": "Make sentences with these adjectives: tasty, fresh, crispy.",
             "answer": "1. Ripe mangoes are **tasty**.\n2. I bought some **fresh** vegetables from the market.\n3. The French fries were very **crispy**.\nAdjective বিশেষ্যের গুণ, স্বাদ বা অবস্থা বর্ণনা করে।"
           },
           {
-            "label": "घ",
+            "label": "ঘ",
             "marks": 4,
             "prompt": "Write four sentences about a healthy breakfast you would like to eat.",
             "answer": "1. I would like to eat bread, an egg and a banana for my healthy breakfast.\n2. I would drink a glass of fresh milk instead of sugary juice.\n3. I would add some leafy green vegetables to my plate.\n4. I would wash my hands properly and eat slowly without haste.\nআমি সকালে রুটি, ডিম, কলা, দুধ ও শাকসবজি খাব এবং ধীরে ধীরে পরিষ্কারভাবে খাব।"
@@ -197,25 +197,25 @@ export const ENGLISH_5_UPGRADE_U12: Record<string, EnglishUpgrade> = {
         "stem": "Read the extract: 'We should try to stay strong and healthy. We shouldn't eat junk food because it can make us sick. We should take plenty of fruits and vegetables because they give us energy. We must drink pure water.'",
         "subs": [
           {
-            "label": "क",
+            "label": "ক",
             "marks": 1,
             "prompt": "Which modal verb is used for something compulsory?",
             "answer": "**Must** is used when something is compulsory to follow. — অবশ্যই করতে হবে এমন কাজে must ব্যবহৃত হয়।"
           },
           {
-            "label": "ख",
+            "label": "খ",
             "marks": 2,
             "prompt": "Write two sentences of advice from the extract using should and shouldn't.",
             "answer": "1. We **should** take plenty of fruits and vegetables.\n2. We **shouldn't** eat junk food because it can make us sick.\nshould উপদেশ দেয়, shouldn't নিষেধ বোঝায়।"
           },
           {
-            "label": "ग",
+            "label": "গ",
             "marks": 3,
             "prompt": "Identify whether the underlined words are adjectives or adverbs: (i) fresh banana (ii) wash properly (iii) crispy fries.",
             "answer": "1. fresh banana → **adjective** (describes the noun 'banana')\n2. wash properly → **adverb** (describes how we wash)\n3. crispy fries → **adjective** (describes the noun 'fries')\nবিশেষ্যের গুণ বোঝায় adjective, আর ক্রিয়ার ধরন বোঝায় adverb।"
           },
           {
-            "label": "घ",
+            "label": "ঘ",
             "marks": 4,
             "prompt": "Write a letter to your cousin advising him to eat healthy food and avoid junk food.",
             "answer": "12 May 2027\nDear Mamun,\nI am sorry to hear that you often fall sick after eating junk food. You shouldn't eat burgers, chips and sweet cakes regularly. You should eat fresh fruits, leafy vegetables, eggs and rice every day. Remember to wash vegetables properly and never eat hastily. You must drink pure water and take regular exercise. I hope you will follow my advice and stay healthy.\nYours lovingly,\nRina\nস্বাস্থ্যকর খাবার ও সঠিক অভ্যাস গড়তে চাচাতো ভাইকে সুন্দর পরামর্শ দেওয়া হয়েছে।"
