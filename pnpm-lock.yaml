@@ -40,6 +40,9 @@ importers:
       '@fontsource/noto-sans-bengali':
         specifier: ^6.0.0
         version: 6.0.0
+      '@fontsource/plus-jakarta-sans':
+        specifier: ^6.0.1
+        version: 6.0.1
       '@fontsource/tiro-bangla':
         specifier: ^6.0.1
         version: 6.0.1
@@ -165,6 +168,9 @@ packages:
 
   '@fontsource/noto-sans-bengali@6.0.0':
     resolution: {integrity: sha512-Q/liNqH6dT9MJTYPT6OZauK2Buh6YIMUuaMJhGC5L89keCGsaLzjTXHjybsXcrArq4qyL36I53CH/Or567Pt9Q==}
+
+  '@fontsource/plus-jakarta-sans@6.0.1':
+    resolution: {integrity: sha512-5WpvXffgxOGpCABCNPmfnyklT2OKEL2B96RSKI1KolorXLmHeWwh8xHvciPBLwvNY8LEjdHf1jq8sbGam3zCpQ==}
 
   '@fontsource/tiro-bangla@6.0.1':
     resolution: {integrity: sha512-DdT3ifyT7iQ3PsOmlv49jabSNgWY31hhrSv7fCOqAEDkMffeeM4rTmZClNUajVi2qqtWyTPWJfIVafM7i47Opg==}
@@ -1500,6 +1506,8 @@ snapshots:
   '@fontsource/hind-siliguri@6.0.0': {}
 
   '@fontsource/noto-sans-bengali@6.0.0': {}
+
+  '@fontsource/plus-jakarta-sans@6.0.1': {}
 
   '@fontsource/tiro-bangla@6.0.1': {}
 

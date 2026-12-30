@@ -180,24 +180,38 @@ function toBnDigits(n: number | string): string {
   return String(n).replace(/\d/g, (d) => digits[Number(d)] ?? d);
 }
 
-function renderBilingualText(text: string, isCompact = false, isMath = false) {
+function renderBilingualText(
+  text: string,
+  isCompact = false,
+  isMath = false,
+  hideBangla = false
+) {
   const match = text.match(/^(.*?)\s+—\s+(.+)$/s);
   const hasLatin = match ? /[A-Za-z]/.test(match[1]!) : false;
   const hasBangla = match ? /[\u0980-\u09FF]/.test(match[2]!) : false;
   if (match && hasLatin && hasBangla) {
     return (
       <span className="block space-y-1.5">
-        <span className={`block leading-[1.68] text-[var(--ink-primary)] ${isCompact ? "text-[14px]" : "text-[14.5px] font-medium"}`}>
+        <span className={`block leading-[1.64] text-[var(--ink-primary)] ${isCompact ? "text-[14px]" : "text-[15px] font-semibold"}`}>
           {renderRichInline(match[1]!.trim(), { isMath, keyPrefix: "bl-en" })}
         </span>
-        <span className="block border-t border-dashed border-[var(--border-hairline)] pt-1.5 text-[13.5px] leading-[1.68] text-[var(--ink-secondary)]">
-          {renderRichInline(match[2]!.trim(), { isMath, keyPrefix: "bl-bn" })}
-        </span>
+        {!hideBangla && (
+          <span className="block border-t border-black/8 pt-1.5 text-[13.5px] leading-[1.68] text-[var(--ink-secondary)]">
+            {renderRichInline(match[2]!.trim(), { isMath, keyPrefix: "bl-bn" })}
+          </span>
+        )}
       </span>
     );
   }
   return <>{renderRichInline(text, { isMath })}</>;
 }
+
+const DIALOGUE_AVATAR_STYLES = [
+  { bg: "#0f7a6c", ink: "#ffffff", bubble: "#e5f4ec" },
+  { bg: "#1f4f9c", ink: "#ffffff", bubble: "#e8f1fc" },
+  { bg: "#b45309", ink: "#ffffff", bubble: "#fef3dc" },
+  { bg: "#9c2a21", ink: "#ffffff", bubble: "#fcebe7" },
+];
 
 function FlipCard({
   frontTitle,
@@ -438,6 +452,10 @@ export function GuidePanel({
   });
   const [noteDraft, setNoteDraft] = useState(chapterNote);
   const [noteSavedTick, setNoteSavedTick] = useState(false);
+  const [showEnBn, setShowEnBn] = useState(true);
+  const [revealedLineKeys, setRevealedLineKeys] = useState<Record<string, boolean>>({});
+  const [hideVocabMeaning, setHideVocabMeaning] = useState(false);
+  const [revealedVocabIds, setRevealedVocabIds] = useState<Record<string, boolean>>({});
 
   const themeKey = getSubjectThemeKey(book.subject_bn, book.id);
   const speechLang: "bn" | "en" = book.subject_bn === "English" ? "en" : "bn";
@@ -1214,11 +1232,28 @@ export function GuidePanel({
                     {curatedChapter.summary_sections.map((sec, si) => {
                       const flowVariant = getChapterFlowVariant(themeKey, curatedChapter.chapter_number);
                       const cleanHeading = sec.heading_bn
-                        .replace(/^[০-৯0-9]+\.[০-৯0-9]+\s*/, "")
+                        .replace(/^[০-৯0-9]+\.[০-৯0-9]+(?:\s*[–-]\s*[০-৯0-9]+\.[০-৯0-9]+)?\s*/, "")
                         .replace(/[\u26A0\uFE0F\u{1F4A1}]/gu, "")
                         .replace(/`/g, "")
                         .replace(/\s{2,}/g, " ")
                         .trim();
+                      const isEnglishBook = themeKey === "english";
+                      const dialogueSpeakers: string[] = [];
+                      if (isEnglishBook) {
+                        for (const rawPt of sec.points_bn) {
+                          const { head: spHead, body: spBody } = splitConceptPoint(rawPt);
+                          if (
+                            spHead &&
+                            /^[A-Za-z][A-Za-z\s.'-]{0,16}$/.test(spHead) &&
+                            spHead.toLowerCase() !== "scene" &&
+                            spBody.includes(" — ") &&
+                            !dialogueSpeakers.includes(spHead)
+                          ) {
+                            dialogueSpeakers.push(spHead);
+                          }
+                        }
+                      }
+                      const isDialogueSection = isEnglishBook && dialogueSpeakers.length >= 2;
                       return (
                       <div key={sec.heading_bn} className="space-y-3">
                         <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -1226,17 +1261,33 @@ export function GuidePanel({
                             <span className="hidden sm:inline-block pb-no">{curatedChapter.chapter_number}.{si + 1}</span>
                             <span>{cleanHeading}</span>
                           </h4>
-                          <button
-                            type="button"
-                            onClick={() => onJumpToPage(sec.pdf_page)}
-                            className="text-xs font-semibold text-[var(--pb-blue)] underline tabular-nums hover:text-[var(--pb-red)]"
-                          >
-                            বই: পৃ. {toBnDigits(sec.pdf_page)}
-                          </button>
+                          <div className="flex items-center gap-2">
+                            {isEnglishBook && si === 0 && (
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setShowEnBn((v) => !v);
+                                  setRevealedLineKeys({});
+                                }}
+                                className="inline-flex min-h-0 items-center rounded-full bg-[var(--accent-soft)] px-2.5 py-1 text-[11px] font-bold text-[var(--accent-ink)]"
+                              >
+                                {showEnBn ? "অর্থ লুকাও" : "অর্থ দেখাও"}
+                              </button>
+                            )}
+                            <button
+                              type="button"
+                              onClick={() => onJumpToPage(sec.pdf_page)}
+                              className="text-xs font-semibold text-[var(--pb-blue)] underline tabular-nums hover:text-[var(--pb-red)]"
+                            >
+                              বই: পৃ. {toBnDigits(sec.pdf_page)}
+                            </button>
+                          </div>
                         </div>
                         <div
                           className={
-                            flowVariant === "story-open"
+                            isDialogueSection
+                              ? "flex flex-col gap-2.5"
+                              : flowVariant === "story-open"
                               ? "flex flex-col divide-y divide-[var(--border-quiet)] sm:grid sm:gap-3 sm:divide-y-0 md:grid-cols-2 xl:grid-cols-3"
                               : flowVariant === "accent-notes"
                               ? "flex flex-col gap-4 sm:grid sm:gap-3 md:grid-cols-2 xl:grid-cols-3"
@@ -1251,6 +1302,114 @@ export function GuidePanel({
                             const { head, body, kind } = splitConceptPoint(pt);
                             const isWide = body.length > 220 || (isMathBook && kind === "formula");
                             const cleanSpeakText = pt.replace(/\*\*/g, "").replace(/`/g, "");
+                            const enOnlyMatch = isEnglishBook ? body.match(/^(.*?)\s+—\s+(.+)$/s) : null;
+                            const speakPayload = enOnlyMatch ? enOnlyMatch[1]!.replace(/\*\*/g, "").trim() : cleanSpeakText;
+
+                            // English Scene stage-direction banner
+                            if (isEnglishBook && head && head.toLowerCase() === "scene") {
+                              const bnShown = showEnBn || Boolean(revealedLineKeys[lineKey]);
+                              return (
+                                <div
+                                  key={`${si}-${pi}`}
+                                  onClick={() => {
+                                    if (!showEnBn) setRevealedLineKeys((r) => ({ ...r, [lineKey]: !r[lineKey] }));
+                                  }}
+                                  className="rounded-2xl bg-[var(--surface-subtle)] px-4 py-3 text-[13.5px] leading-relaxed md:col-span-2 xl:col-span-3"
+                                >
+                                  <div className="mb-1 flex items-center justify-between gap-2">
+                                    <span className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-ink)]">
+                                      Scene
+                                    </span>
+                                    <button
+                                      type="button"
+                                      onClick={(e) => {
+                                        e.stopPropagation();
+                                        handleSpeak(lineKey, speakPayload);
+                                      }}
+                                      aria-label="Listen to scene"
+                                      className="inline-flex min-h-0 h-6 w-6 items-center justify-center rounded-full bg-white/80 text-[var(--accent)]"
+                                    >
+                                      {isSpk ? <VolumeX className="h-3.5 w-3.5" aria-hidden="true" /> : <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />}
+                                    </button>
+                                  </div>
+                                  <div className="italic text-[var(--ink-primary)]">
+                                    {renderBilingualText(body, true, false, !bnShown)}
+                                  </div>
+                                </div>
+                              );
+                            }
+
+                            // English real alternating chat bubble for dialogue turns!
+                            if (isDialogueSection && head && dialogueSpeakers.includes(head) && body.includes(" — ")) {
+                              const spIdx = dialogueSpeakers.indexOf(head);
+                              const av = DIALOGUE_AVATAR_STYLES[spIdx % DIALOGUE_AVATAR_STYLES.length]!;
+                              const isRight = spIdx % 2 === 1;
+                              const bnShown = showEnBn || Boolean(revealedLineKeys[lineKey]);
+                              return (
+                                <div
+                                  key={`${si}-${pi}`}
+                                  className={`flex items-end gap-2 ${isRight ? "flex-row-reverse" : "flex-row"}`}
+                                >
+                                  <span
+                                    className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11.5px] font-extrabold shadow-xs"
+                                    style={{ backgroundColor: av.bg, color: av.ink }}
+                                    aria-hidden="true"
+                                  >
+                                    {head.slice(0, 2)}
+                                  </span>
+                                  <div
+                                    onClick={() => {
+                                      if (!showEnBn) setRevealedLineKeys((r) => ({ ...r, [lineKey]: !r[lineKey] }));
+                                    }}
+                                    className={`max-w-[84%] space-y-1 rounded-2xl px-3.5 py-2.5 ${
+                                      isRight ? "rounded-br-sm" : "rounded-bl-sm"
+                                    } ${!showEnBn ? "cursor-pointer" : ""}`}
+                                    style={{ backgroundColor: av.bubble }}
+                                  >
+                                    <div className="flex items-center justify-between gap-3">
+                                      <span className="text-[11px] font-extrabold" style={{ color: av.bg }}>
+                                        {head}
+                                      </span>
+                                      <div className="flex items-center gap-1">
+                                        <button
+                                          type="button"
+                                          onClick={(e) => {
+                                            e.stopPropagation();
+                                            handleSpeak(lineKey, speakPayload);
+                                          }}
+                                          aria-label={`Listen to ${head}`}
+                                          className="inline-flex min-h-0 h-6 w-6 items-center justify-center rounded-full bg-white/85 text-[#1d2a44]"
+                                        >
+                                          {isSpk ? <VolumeX className="h-3.5 w-3.5" aria-hidden="true" /> : <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />}
+                                        </button>
+                                        <button
+                                          type="button"
+                                          onClick={(e) => {
+                                            e.stopPropagation();
+                                            toggleMasteredLine(lineKey);
+                                          }}
+                                          aria-label="বুঝেছি"
+                                          aria-pressed={done}
+                                          className={`inline-flex min-h-0 h-6 w-6 items-center justify-center rounded-full ${
+                                            done ? "bg-[var(--pb-ok)] text-white" : "bg-white/60 text-[#47546e]"
+                                          }`}
+                                        >
+                                          <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
+                                        </button>
+                                      </div>
+                                    </div>
+                                    <div className="text-[14.5px] leading-snug text-[#1d2a44]">
+                                      {renderBilingualText(body, true, false, !bnShown)}
+                                    </div>
+                                    {!bnShown && (
+                                      <p className="text-[11px] font-semibold text-[#0f7a6c]">
+                                        ট্যাপ করে বাংলা অর্থ দেখো
+                                      </p>
+                                    )}
+                                  </div>
+                                </div>
+                              );
+                            }
                             if (kind === "def" && head) {
                               return (
                                 <article
@@ -1539,51 +1698,89 @@ export function GuidePanel({
             </section>
           )}
 
-          {/* Band E: Vocabulary Glossary Cards */}
+          {/* Band E: Compact 2-Column Interactive Vocabulary Glossary Deck */}
           {curatedChapter.vocab && curatedChapter.vocab.length > 0 && (
             <section id="sec-vocab" className="px-4 py-4 sm:px-6 sm:py-6">
-              <div className="rethink-inner space-y-4">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h3 className="font-display text-2xl sm:text-3xl font-extrabold text-[var(--ink-primary)]">
-                    গুরুত্বপূর্ণ শব্দার্থ ও পরিভাষা ({curatedChapter.vocab.length}টি)
+              <div className="rethink-inner space-y-3.5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h3 className="font-display text-xl sm:text-2xl font-extrabold text-[var(--ink-primary)]">
+                    শব্দার্থ ({toBnDigits(curatedChapter.vocab.length)}টি)
                   </h3>
-                  <button
-                    type="button"
-                    onClick={() => setMode("flashcards")}
-                    className="rounded-lg bg-[var(--subj-pale,var(--accent-soft))] px-3 py-1.5 text-xs font-bold text-[var(--subj-hot,var(--accent-ink))]"
-                  >
-                    ফ্ল্যাশকার্ডে অনুশীলন করো →
-                  </button>
+                  <div className="flex items-center gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setHideVocabMeaning((v) => !v);
+                        setRevealedVocabIds({});
+                      }}
+                      className="rounded-full bg-[var(--surface-subtle)] px-3 py-1 text-[11px] font-bold text-[var(--ink-primary)]"
+                    >
+                      {hideVocabMeaning ? "অর্থ দেখাও" : "অর্থ লুকাও"}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setMode("flashcards")}
+                      className="btn-3d-soft rounded-full bg-[var(--accent-soft)] px-3 py-1 text-[11px] font-bold text-[var(--accent-ink)]"
+                    >
+                      ফ্ল্যাশকার্ড →
+                    </button>
+                  </div>
                 </div>
-                <dl className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                <dl className="grid grid-cols-2 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
                   {curatedChapter.vocab.map((v) => {
                     const isSpk = speakingKey === `voc-${v.id}`;
+                    const meaningVisible = !hideVocabMeaning || Boolean(revealedVocabIds[v.id]);
                     return (
-                      <div key={v.id} className="q-card flex flex-col justify-between gap-2 p-4">
-                        <div>
-                          <div className="flex items-start justify-between gap-2">
-                            <dt className="inline-block rounded-lg bg-[var(--subj-pale,var(--accent-soft))] px-2.5 py-1 font-display text-[15px] font-bold text-[var(--subj-hot,var(--accent-ink))]">
+                      <div
+                        key={v.id}
+                        onClick={() => {
+                          if (hideVocabMeaning) {
+                            setRevealedVocabIds((r) => ({ ...r, [v.id]: !r[v.id] }));
+                          }
+                        }}
+                        className={`stage-3d-card flex flex-col justify-between gap-1.5 rounded-2xl border border-[var(--border-quiet)] bg-[var(--surface-card)] p-3 ${
+                          hideVocabMeaning ? "cursor-pointer" : ""
+                        }`}
+                      >
+                        <div className="space-y-1.5">
+                          <div className="flex items-start justify-between gap-1.5">
+                            <dt className="font-display text-[14px] sm:text-[15px] font-extrabold leading-snug text-[var(--accent-ink)] break-words">
                               {v.word_bn}
                             </dt>
                             <button
                               type="button"
-                              onClick={() => handleSpeak(`voc-${v.id}`, `${v.word_bn}। অর্থ: ${v.meaning_bn}`)}
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                handleSpeak(
+                                  `voc-${v.id}`,
+                                  themeKey === "english" ? v.word_bn : `${v.word_bn}। অর্থ: ${v.meaning_bn}`
+                                );
+                              }}
                               aria-label={`${v.word_bn} শুনো`}
-                              className="shrink-0 rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-subtle)] p-1.5 text-[var(--subj-hot,var(--accent))]"
+                              className="inline-flex min-h-0 h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[var(--accent-soft)] text-[var(--accent)]"
                             >
                               {isSpk ? <VolumeX className="h-3.5 w-3.5" aria-hidden="true" /> : <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />}
                             </button>
                           </div>
-                          <dd className="mt-2 text-[14.5px] leading-[1.68] text-[var(--ink-primary)]">
-                            {renderRichInline(v.meaning_bn, { isMath: themeKey === "math" })}
-                          </dd>
+                          {meaningVisible ? (
+                            <dd className="text-[13px] leading-[1.55] text-[var(--ink-primary)]">
+                              {renderRichInline(v.meaning_bn, { isMath: themeKey === "math" })}
+                            </dd>
+                          ) : (
+                            <dd className="text-[11px] font-semibold text-[var(--accent)]">
+                              ট্যাপ করে অর্থ দেখো
+                            </dd>
+                          )}
                         </div>
                         <button
                           type="button"
-                          onClick={() => onJumpToPage(v.pdf_page)}
-                          className="self-start text-[11px] font-semibold text-[var(--ink-secondary)] underline tabular-nums hover:text-[var(--subj-hot,var(--accent))]"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            onJumpToPage(v.pdf_page);
+                          }}
+                          className="self-start text-[11px] font-semibold text-[var(--ink-secondary)] underline tabular-nums hover:text-[var(--accent)]"
                         >
-                          বই: পৃ. {v.pdf_page}
+                          পৃ. {toBnDigits(v.pdf_page)}
                         </button>
                       </div>
                     );

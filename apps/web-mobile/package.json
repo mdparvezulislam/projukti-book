@@ -21,6 +21,7 @@
     "@fontsource/baloo-da-2": "^6.0.1",
     "@fontsource/hind-siliguri": "^6.0.0",
     "@fontsource/noto-sans-bengali": "^6.0.0",
+    "@fontsource/plus-jakarta-sans": "^6.0.1",
     "@fontsource/tiro-bangla": "^6.0.1",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",

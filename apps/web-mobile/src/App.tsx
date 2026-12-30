@@ -327,7 +327,8 @@ export function App() {
     setActiveBook(book);
     setPdfPage(book.chapters[0]?.page_start ?? 1);
     setTab(targetTab);
-    showToast(`${book.title_bn} খোলা হয়েছে`);
+    const shortTitle = book.title_bn.split(/[—(]/)[0]?.trim() || book.title_bn;
+    showToast(`${shortTitle} খোলা হয়েছে`);
   }
 
   function handleSelectChapter(pageStart: number, titleBn: string) {
@@ -1033,7 +1034,7 @@ export function App() {
       {toast && (
         <div
           role="status"
-          className="fixed bottom-[4.35rem] left-1/2 z-50 -translate-x-1/2 rounded-full bg-[var(--ink-primary)] px-4 py-1.5 text-xs font-semibold text-[var(--surface-card)] shadow-lg lg:bottom-5"
+          className="fixed bottom-[calc(4.4rem+env(safe-area-inset-bottom,0px))] left-1/2 z-50 max-w-[88vw] -translate-x-1/2 truncate whitespace-nowrap rounded-full bg-[var(--ink-primary)] px-4 py-1.5 text-[12px] font-semibold text-[var(--surface-card)] shadow-lg lg:bottom-5"
         >
           {toast}
         </div>

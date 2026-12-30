@@ -1,6 +1,10 @@
 @import "tailwindcss";
 @import "katex/dist/katex.min.css";
 @import "mafs/core.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/plus-jakarta-sans/800.css";
 @import "@fontsource/hind-siliguri/400.css";
 @import "@fontsource/hind-siliguri/500.css";
 @import "@fontsource/hind-siliguri/600.css";
@@ -105,7 +109,7 @@
 }
 
 html {
-  font-family: "Noto Sans Bengali", "Hind Siliguri", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: "Plus Jakarta Sans", "Noto Sans Bengali", "Hind Siliguri", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 15.5px;
   line-height: 1.78;
   letter-spacing: 0.004em;
@@ -359,9 +363,9 @@ dialog::backdrop {
   line-height: 1.9;
 }
 .font-kid-display {
-  font-family: "Baloo Da 2", "Anek Bangla", "Hind Siliguri", sans-serif;
-  letter-spacing: -0.01em;
-  line-height: 1.25;
+  font-family: "Plus Jakarta Sans", "Baloo Da 2", "Anek Bangla", "Hind Siliguri", sans-serif;
+  letter-spacing: -0.015em;
+  line-height: 1.24;
 }
 
 /* Real ruled notebook paper accent for Math worked examples & handwritten equations */
@@ -653,8 +657,8 @@ dialog::backdrop {
    reThink-Inspired Subject Color Worlds & Interactive Elements
    ============================================================ */
 .font-display {
-  font-family: "Baloo Da 2", "Hind Siliguri", "Noto Sans Bengali", "Anek Bangla", system-ui, sans-serif;
-  letter-spacing: -0.005em;
+  font-family: "Plus Jakarta Sans", "Baloo Da 2", "Hind Siliguri", "Noto Sans Bengali", "Anek Bangla", system-ui, sans-serif;
+  letter-spacing: -0.01em;
   line-height: 1.28;
   font-weight: 700;
 }
