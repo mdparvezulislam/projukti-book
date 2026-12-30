@@ -45,7 +45,7 @@ export function splitConceptPoint(raw: string): SplitConceptResult {
 
   // Strip stray leading unbalanced `**` at start of body
   body = body.replace(/^\*\*\s+/, "");
-  const cleanHead = head ? stripLeadingEmoji(head) : null;
+  const cleanHead = head ? stripLeadingEmoji(head).replace(/`/g, "") : null;
 
   let kind: ConceptCardKind = "default";
   if (cleanHead) {

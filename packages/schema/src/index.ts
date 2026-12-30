@@ -156,6 +156,7 @@ export const SimpleScienceSvgSpecSchema = z.object({
     "svg-islam-pillars-lab",
     "svg-islam-tajweed-lab",
     "svg-islam-harmony-lab",
+    "svg-islam-bio-lab",
   ]),
   title_bn: z.string().min(1),
   description_bn: z.string().min(1),
@@ -212,6 +213,7 @@ export const VisualSpecSchema = z.discriminatedUnion("kind", [
   SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-islam-pillars-lab") }),
   SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-islam-tajweed-lab") }),
   SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-islam-harmony-lab") }),
+  SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-islam-bio-lab") }),
   R3fMatterStatesSpecSchema,
 ]);
 

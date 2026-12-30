@@ -51,6 +51,7 @@ import {
   EngVocabMatchLabSvg,
 } from "../visual3d/English2027InteractiveLabs";
 import {
+  IslamBioLabSvg,
   IslamHarmonyLabSvg,
   IslamPillarsLabSvg,
   IslamTajweedLabSvg,
@@ -343,6 +344,8 @@ function renderVisualWidget(kind: string) {
       return <IslamTajweedLabSvg />;
     case "svg-islam-harmony-lab":
       return <IslamHarmonyLabSvg />;
+    case "svg-islam-bio-lab":
+      return <IslamBioLabSvg />;
     default:
       return null;
   }
@@ -1108,7 +1111,7 @@ export function GuidePanel({
                         <div className="flex flex-wrap items-baseline justify-between gap-2">
                           <h4 className="flex flex-wrap items-center gap-2 font-display text-lg font-bold text-[var(--pb-ink,var(--ink-primary))]">
                             <span className="pb-no">{curatedChapter.chapter_number}.{si + 1}</span>
-                            <span>{sec.heading_bn.replace(/^[০-৯0-9]+\.[০-৯0-9]+\s*/, "").replace(/[⚠️💡]/gu, "").replace(/\s{2,}/g, " ").trim()}</span>
+                            <span>{sec.heading_bn.replace(/^[০-৯0-9]+\.[০-৯0-9]+\s*/, "").replace(/[⚠️💡]/gu, "").replace(/`/g, "").replace(/\s{2,}/g, " ").trim()}</span>
                           </h4>
                           <button
                             type="button"

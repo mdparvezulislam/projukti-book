@@ -27,6 +27,14 @@ export const VIS_ISLAM_HARMONY: VisualSpec = {
   pdf_page: 72,
 };
 
+export const VIS_ISLAM_BIO: VisualSpec = {
+  id: "islam5-vis-bio",
+  kind: "svg-islam-bio-lab",
+  title_bn: "নবি-রাসুল ও সাহাবিগণের জীবনী টাইমলাইন এক্সপ্লোরার",
+  description_bn: "দাউদ (আ.), ঈসা (আ.), মহানবি (স.), উসমান (রা.), আলী (রা.) ও ফাতেমা (রা.)-এর প্রতিটি ঘটনা ও সাল ট্যাপ করে জানো।",
+  pdf_page: 41,
+};
+
 export interface IslamChapterInput {
   num: number;
   title_bn: string;

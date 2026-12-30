@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "generated_by": "pb-core/pbs (Rust)",
-  "generated_at": "2026-12-30T15:55:38.498232+00:00",
+  "generated_at": "2026-12-30T16:24:43.559104+00:00",
   "book": {
     "chapters": [
       {
@@ -58,12 +58,12 @@
   "stats": {
     "book_id": "nctb-islam-5-2026",
     "chapter_count": 5,
-    "total_concepts": 58,
+    "total_concepts": 61,
     "total_mcqs": 39,
     "total_short_q": 27,
     "total_broad_q": 26,
     "total_cqs": 6,
-    "pack_sha256": "sha256:0a587c0672e9ff9e9330e4f350247e507b0f340a8c7d475e7abe1b68703caaec"
+    "pack_sha256": "sha256:bdc2ca1082dce60074f5210b96726feb5adb4d3bf5048474b719c63a14cbd2a7"
   },
   "chapters": [
     {
@@ -72,7 +72,7 @@
       "title_bn": "আকাইদ ও ইবাদত",
       "file": "chapters/is5-ch01.json",
       "content_hash": "sha256:2027a51c01f00000000000000000000000000000000000000000000000000000",
-      "concept_count": 23,
+      "concept_count": 27,
       "mcq_count": 12
     },
     {
@@ -81,7 +81,7 @@
       "title_bn": "নবি, রাসুল ও মহানবি (স.)-এর সাহাবিগণের জীবনচরিত",
       "file": "chapters/is5-ch02.json",
       "content_hash": "sha256:2027a51c02f00000000000000000000000000000000000000000000000000000",
-      "concept_count": 11,
+      "concept_count": 12,
       "mcq_count": 8
     },
     {
@@ -90,7 +90,7 @@
       "title_bn": "নৈতিক ও মানবিক গুণাবলি অর্জন",
       "file": "chapters/is5-ch03.json",
       "content_hash": "sha256:2027a51c03f00000000000000000000000000000000000000000000000000000",
-      "concept_count": 8,
+      "concept_count": 9,
       "mcq_count": 6
     },
     {
@@ -99,7 +99,7 @@
       "title_bn": "ধর্মীয় সম্প্রীতি",
       "file": "chapters/is5-ch04.json",
       "content_hash": "sha256:2027a51c04f00000000000000000000000000000000000000000000000000000",
-      "concept_count": 7,
+      "concept_count": 6,
       "mcq_count": 6
     },
     {
@@ -108,7 +108,7 @@
       "title_bn": "জীবজগৎ ও প্রকৃতির প্রতি ভালোবাসা",
       "file": "chapters/is5-ch05.json",
       "content_hash": "sha256:2027a51c05f00000000000000000000000000000000000000000000000000000",
-      "concept_count": 9,
+      "concept_count": 7,
       "mcq_count": 7
     }
   ]

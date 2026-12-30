@@ -151,7 +151,7 @@ export function IslamPillarsLabSvg() {
               </div>
             </div>
           </div>
-          <svg viewBox="0 0 420 52" className="w-full" role="img" aria-label="জাকাতের নিসাব ও হার">
+          <svg viewBox="0 0 420 52" className="mx-auto w-full max-w-xl" role="img" aria-label="জাকাতের নিসাব ও হার">
             <rect x="4" y="6" width="128" height="40" rx="10" fill="#0f766e" />
             <text x="68" y="23" textAnchor="middle" fontSize="10" fill="#ccfbf1" fontWeight="700">স্বর্ণের নিসাব</text>
             <text x="68" y="38" textAnchor="middle" fontSize="12" fill="#fff" fontWeight="800">৭.৫ তোলা</text>
@@ -301,7 +301,7 @@ export function IslamTajweedLabSvg() {
         </div>
       </div>
 
-      <svg viewBox="0 0 360 150" className="w-full rounded-xl border border-[#0f766e]/20 bg-white dark:bg-[#0d332f]" role="img" aria-label="মাখরাজের ৫টি স্থান">
+      <svg viewBox="0 0 360 150" className="mx-auto w-full max-w-xl rounded-xl border border-[#0f766e]/20 bg-white dark:bg-[#0d332f]" role="img" aria-label="মাখরাজের ৫টি স্থান">
         <path d="M56 138 Q66 76 112 52 Q160 22 232 30 Q268 38 278 68 Q282 98 258 106 L190 108 L152 138 Z" fill="#e6fffa" stroke="#0f766e" strokeWidth="2" />
         <path d="M262 72 Q278 72 284 60" stroke="#0f766e" strokeWidth="2" fill="none" />
         <text x="16" y="22" fontSize="10" fontWeight="700" fill="#064e3b">মাখরাজ চিত্র (ট্যাপ করো)</text>
@@ -463,6 +463,151 @@ export function IslamHarmonyLabSvg() {
       <div className="rethink-tsk">
         <span>চ্যালেঞ্জ: ৩টি স্তম্ভই পড়ে দেখো — মদিনা সনদ, নৈতিক গুণ ও জীববৈচিত্র্য!</span>
         <span className="font-bold tabular-nums">{toBn(seen.length)}/৩ সম্পন্ন</span>
+      </div>
+    </div>
+  );
+}
+
+/**
+ * Islam 5 (2027) Ch 2 — নবি, রাসুল ও সাহাবিগণের জীবনী টাইমলাইন এক্সপ্লোরার
+ */
+const BIO_PROFILES = [
+  {
+    id: "prophet",
+    tab: "মহানবি (স.)",
+    title: "হজরত মুহাম্মদ (স.) — ৫৭০ থেকে ৬৩২ খ্রিষ্টাব্দ",
+    badge: "আল-আমিন · সর্বশ্রেষ্ঠ ও সর্বশেষ নবি",
+    timeline: [
+      ["৫৭০ খ্রি.", "মক্কার কুরাইশ বংশে জন্ম (পিতা আব্দুল্লাহ, মাতা আমিনা)।"],
+      ["যৌবনকাল", "সততা ও বিশ্বস্ততার জন্য ‘আল-আমিন’; হাজরে আসওয়াদ স্থাপনে বিবাদ মীমাংসা; ২৫ বছর বয়সে ৪০ বছর বয়সি খাদিজা (রা.)-এর সাথে বিবাহ।"],
+      ["৬১০ খ্রি.", "৪০ বছর বয়সে হেরা গুহায় প্রথম ওহি লাভ (কুরআন অবতীর্ণ শুরু)।"],
+      ["৬১৯–৬২১ খ্রি.", "৬১৯ ‘শোকের বছর’ (খাদিজা রা. ও আবু তালিবের ইন্তিকাল); ৬২১ ২৭ রজব রাতে ইসরা ও মিরাজ — ৫ ওয়াক্ত সালাতের নির্দেশ।"],
+      ["৬২২ খ্রি.", "আবিসিনিয়ায় প্রথম হিজরত (নাজ্জাশী আশ্রয় দেন), এরপর মদিনায় হিজরত (হিজরি সাল শুরু) ও ‘মদিনা সনদ’ প্রণয়ন।"],
+      ["৬২৮–৬৩০ খ্রি.", "৬২৮ হুদায়বিয়ার সন্ধি (১০ বছরের শান্তিচুক্তি); ৬৩০ বিনা রক্তপাতে মক্কা বিজয় ও সাধারণ ক্ষমা ঘোষণা।"],
+      ["৬৩২ খ্রি.", "লক্ষাধিক সাহাবিসহ বিদায় হজ ও ঐতিহাসিক ভাষণ; ১২ রবিউল আউয়াল ইন্তিকাল।"],
+    ],
+  },
+  {
+    id: "daud",
+    tab: "দাউদ (আ.)",
+    title: "হজরত দাউদ (আ.) — যাবুরপ্রাপ্ত নবি ও ন্যায়পরায়ণ বাদশাহ",
+    badge: "বেথেলহেম · নিজ হাতে উপার্জন",
+    timeline: [
+      ["জন্ম", "ফিলিস্তিনের বেথেলহেমে বনি ইসরাইল বংশে জন্ম; শৈশবে মেষ চরাতেন।"],
+      ["বীরত্ব", "বাদশাহ তালুতের সেনাপতি হয়ে অত্যাচারী জালুতকে পরাজিত করেন ও বাদশাহর কন্যাকে বিবাহ করেন।"],
+      ["আসমানি কিতাব", "তাঁর ওপর ‘যাবুর’ নাযিল হয় (সূরা বনি ইসরাইল: ৫৫)। একদিন পরপর রোজা রাখতেন।"],
+      ["জীবনাদর্শ", "রাজকোষ থেকে সম্মানি নিতেন না; নিজ হাতে ইস্পাতের বর্ম তৈরি করে সংসার চালাতেন ও ছদ্মবেশে প্রজাদের খোঁজ নিতেন।"],
+    ],
+  },
+  {
+    id: "isa",
+    tab: "ঈসা (আ.)",
+    title: "হজরত ঈসা (আ.) — ইনজিলপ্রাপ্ত নবি ও মানবসেবার প্রতীক",
+    badge: "বেথেলহেম · মাতা মারিয়াম (আ.)",
+    timeline: [
+      ["জন্ম", "প্রায় দুই হাজার বছর আগে বেথেলহেমে মাতা হজরত মারিয়াম (আ.)-এর গর্ভে জন্ম।"],
+      ["মুজিযা", "দোলনায় কথা বলা, মৃতকে জীবিত করা, জন্মান্ধকে দৃষ্টি দেওয়া, কুষ্ঠরোগী সুস্থ করা ও অল্প খাবারে অনেককে খাওয়ানো।"],
+      ["উপদেশ ও আদর্শ", "বিনয়, ক্ষমা ও অসহায়-অসুস্থদের নিঃস্বার্থ সেবা — কুষ্ঠরোগীকে স্পর্শ করে সুস্থ করেন।"],
+      ["পুনরাগমন", "আল্লাহ জীবিত অবস্থায় আসমানে তুলে নেন; কিয়ামতের আগে ফিরে এসে ৪০ বছর থাকবেন।"],
+    ],
+  },
+  {
+    id: "uthman",
+    tab: "উসমান (রা.)",
+    title: "হজরত উসমান (রা.) — তৃতীয় খলিফা ও জামিউল কুরআন",
+    badge: "যুন-নুরাইন · গণি",
+    timeline: [
+      ["পরিচয়", "৫৭৩ (মতান্তরে ৫৭৬) খ্রি. মক্কায় জন্ম। মহানবি (স.)-এর দুই কন্যা রুকাইয়া ও উম্মে কুলসুমকে বিবাহ করায় ‘যুন-নুরাইন’।"],
+      ["বির-ই-রুমাহ", "মদিনার পানির কষ্ট দূর করতে ২০,০০০ দিরহামে কূপ কিনে জনগণের জন্য উন্মুক্ত করে দেন।"],
+      ["খিলাফত (৬৪৪)", "তৃতীয় খলিফা নিযুক্ত হয়ে ন্যায় ও দক্ষতার সাথে শাসন করেন।"],
+      ["কুরআন সংকলন", "পাঠরীতির অভিন্নতা রক্ষায় চূড়ান্ত প্রমিত কুরআন সংকলন করায় ‘জামিউল কুরআন’। ৬৫৬ খ্রি. তিলাওয়াতরত অবস্থায় শাহাদাত।"],
+    ],
+  },
+  {
+    id: "ali",
+    tab: "আলী (রা.)",
+    title: "হজরত আলী (রা.) — চতুর্থ খলিফা ও জ্ঞানের ভান্ডার",
+    badge: "আসাদুল্লাহ · জুলফিকার · দিওয়ানে আলী",
+    timeline: [
+      ["পরিচয়", "৬০০ খ্রি. মক্কায় জন্ম (পিতা আবু তালিব)। মাত্র ১০ বছর বয়সে কিশোরদের মধ্যে প্রথম ইসলাম গ্রহণ।"],
+      ["বীরত্ব", "বদর যুদ্ধে ‘জুলফিকার’ তরবারি লাভ; খাইবারের কামুস দুর্গ জয়ে ‘আসাদুল্লাহ’ (আল্লাহর সিংহ) উপাধি।"],
+      ["সন্ধিপত্র", "৬২৮ খ্রি. হুদায়বিয়ার সন্ধিপত্রের লেখক। ৬২৪ খ্রি. হজরত ফাতেমা (রা.)-এর সাথে বিবাহ।"],
+      ["ন্যায়বিচার", "সিফফিন যুদ্ধে হারানো বর্ম কুফার বাজারে দেখেও জোর না করে আদালতে যান; প্রমাণ না থাকায় বিচারক অমুসলিমের পক্ষে রায় দেন — লোকটি মুগ্ধ হয়ে ইসলাম গ্রহণ করেন!"],
+    ],
+  },
+  {
+    id: "fatima",
+    tab: "ফাতেমা (রা.)",
+    title: "হজরত ফাতেমা (রা.) — সায়্যিদাতুন নিসা",
+    badge: "৬০৫ খ্রি. · জান্নাতে নারীদের সর্দার",
+    timeline: [
+      ["পরিচয়", "মহানবি (স.) ও খাদিজা (রা.)-এর কনিষ্ঠ কন্যা (৬০৫ খ্রি. জন্ম)। ৬২২ খ্রি. মদিনায় হিজরত।"],
+      ["পরিবার", "৬২৪ খ্রি. হজরত আলী (রা.)-এর সাথে বিবাহ; ৪ সন্তান: হাসান, হুসাইন, জয়নব ও কুলসুম। নিজ হাতে সংসারের সব কাজ করতেন।"],
+      ["উদারতা", "ঘরে কিছু না থাকায় এক দরিদ্র আরব বৃদ্ধকে নিজের গলার হারটি খুলে দান করেন।"],
+      ["উহুদ যুদ্ধ", "আহত মহানবি (স.)-এর রক্ত বন্ধ করতে খেজুরের চাটাই পুড়িয়ে তার ছাই ক্ষতস্থানে লাগিয়ে দেন।"],
+    ],
+  },
+];
+
+export function IslamBioLabSvg() {
+  const [activeId, setActiveId] = useState("prophet");
+  const [visited, setVisited] = useState<string[]>(["prophet"]);
+  const prof = BIO_PROFILES.find((p) => p.id === activeId) ?? BIO_PROFILES[0]!;
+
+  return (
+    <div className="space-y-3 rounded-2xl border-2 border-[#0f766e]/30 bg-[#f0fdf9] p-4 shadow-sm dark:border-[#14b8a6]/30 dark:bg-[#082421]">
+      <div className="space-y-2">
+        <div>
+          <p className="text-[11px] font-bold text-[#b45309] dark:text-[#fbbf24]">
+            অধ্যায় ২ · জীবনী টাইমলাইন এক্সপ্লোরার
+          </p>
+          <p className="text-sm font-extrabold text-[#064e3b] dark:text-[#ccfbf1]">
+            ৬ জন মহান ব্যক্তিত্বের প্রতিটি ঘটনা ও সাল ট্যাপ করে জানো
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-1.5">
+          {BIO_PROFILES.map((p) => (
+            <button
+              key={p.id}
+              type="button"
+              onClick={() => {
+                setActiveId(p.id);
+                setVisited((prev) => (prev.includes(p.id) ? prev : [...prev, p.id]));
+              }}
+              className={`rounded-xl px-2.5 py-1.5 text-xs font-bold transition ${
+                activeId === p.id
+                  ? "bg-[#0f766e] text-white shadow-xs"
+                  : "border border-[#0f766e]/25 bg-white text-[#064e3b] hover:bg-[#ccfbf1]/50 dark:bg-[#0d332f] dark:text-[#ccfbf1]"
+              }`}
+            >
+              {p.tab}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="rounded-xl border border-[#0f766e]/25 bg-white p-3.5 dark:bg-[#0d332f]">
+        <div className="flex flex-wrap items-center justify-between gap-1.5">
+          <h4 className="text-sm font-extrabold text-[#064e3b] dark:text-[#ccfbf1]">{prof.title}</h4>
+          <span className="rounded-full bg-[#fef3c7] px-2.5 py-0.5 text-[10.5px] font-bold text-[#92400e]">
+            {prof.badge}
+          </span>
+        </div>
+        <ol className="mt-2.5 space-y-2 border-l-2 border-[#0f766e]/35 pl-3.5">
+          {prof.timeline.map(([date, desc]) => (
+            <li key={date} className="relative text-xs leading-relaxed text-[#064e3b] dark:text-[#ccfbf1]">
+              <span className="inline-block rounded-md bg-[#ccfbf1] px-1.5 py-0.5 text-[10.5px] font-extrabold text-[#064e3b] mr-1.5 dark:bg-[#115e59] dark:text-white">
+                {date}
+              </span>
+              <span>{desc}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+
+      <div className="rethink-tsk">
+        <span>চ্যালেঞ্জ: ৬ জন নবি-রাসুল ও সাহাবির সবার টাইমলাইন দেখে সম্পন্ন করো!</span>
+        <span className="font-bold tabular-nums">{toBn(visited.length)}/৬ দেখা হয়েছে</span>
       </div>
     </div>
   );
