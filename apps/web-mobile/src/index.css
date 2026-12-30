@@ -131,47 +131,68 @@ body {
   .no-mobile-scrollbar::-webkit-scrollbar {
     display: none;
   }
-  .dark .pb-topbar-strip {
-  background: #0c1421;
-  color: #f1f5f9;
-}
-.pb-topbar-strip::after {
+  .pb-topbar-strip::after {
     display: none !important;
   }
   .pb-panel {
-    padding: 0.75rem 0.75rem 0.85rem !important;
+    padding: 0 !important;
     border: 0 !important;
-    border-radius: 0.75rem !important;
+    border-radius: 0 !important;
     box-shadow: none !important;
-    background: var(--surface-card) !important;
+    background: transparent !important;
   }
   .pb-panel::before {
     display: none !important;
   }
   .pb-sec-head {
-    padding-bottom: 0.65rem !important;
-    border-bottom: 1px solid var(--border-quiet) !important;
+    padding-bottom: 0 !important;
+    border-bottom: 0 !important;
   }
-  .dark .pb-no {
-  color: #0b1116;
-}
-.pb-concept-card {
-    padding: 0.8rem 0.85rem !important;
-    border-radius: 0.75rem !important;
-    border-color: var(--border-quiet) !important;
-    border-top-width: 2px !important;
+  .pb-concept-card {
+    border: 0 !important;
+    border-top: 0 !important;
     box-shadow: none !important;
+  }
+  .pb-concept-card.is-done {
+    background: color-mix(in srgb, var(--pb-okbg) 55%, transparent);
+    border-radius: 0.75rem;
+  }
+  .pb-concept-card.pb-note-err {
+    background: var(--danger-bg) !important;
+    border-left: 4px solid var(--pb-red) !important;
+    border-radius: 0 1rem 1rem 0 !important;
+    padding: 0.65rem 0.9rem !important;
+  }
+  .pb-concept-card.pb-note-tip {
+    background: var(--accent-soft) !important;
+    border-left: 4px solid var(--accent) !important;
+    border-radius: 0 1rem 1rem 0 !important;
+    padding: 0.65rem 0.9rem !important;
+  }
+  .pb-concept-card.pb-worked,
+  .pb-concept-card.pb-formula-card {
+    background: #edf4fc !important;
+    border-left: 4px solid #1f4f9c !important;
+    border-radius: 0 1rem 1rem 0 !important;
+    padding: 0.75rem 0.9rem !important;
+  }
+  .dark .pb-concept-card.pb-worked,
+  .dark .pb-concept-card.pb-formula-card {
+    background: rgba(30, 58, 138, 0.22) !important;
   }
   .pb-stamp {
     display: none !important;
   }
   .pb-def {
-    padding: 1.15rem 0.85rem 0.75rem !important;
-    border-radius: 0.75rem !important;
-    border: 1px solid var(--border-quiet) !important;
+    padding: 0.75rem 0.95rem !important;
+    border: 0 !important;
+    border-left: 4px solid var(--accent) !important;
+    border-radius: 0 1rem 1rem 0 !important;
+    margin-top: 0 !important;
+    background: color-mix(in srgb, var(--accent-soft) 85%, transparent) !important;
   }
   .pb-def::before {
-    border-radius: 0.375rem;
+    display: none !important;
   }
   .q-card {
     border-radius: 0.75rem !important;
@@ -712,35 +733,38 @@ dialog::backdrop {
   padding: 0.12rem 0.5rem;
   border-radius: 0.375rem;
 }
+.dark .pb-topbar-strip {
+  background: #0c1421;
+  color: #f1f5f9;
+}
 .dark .pb-no {
   color: #0b1116;
 }
-.pb-concept-card {
-  background: var(--surface-card);
-  border: 1px solid var(--pb-line);
-  border-top: 4px solid var(--pb-blue);
-  padding: 0.85rem 0.95rem;
-  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
-}
-.pb-concept-card:nth-child(odd) {
-  border-top-color: var(--pb-red);
-}
-.pb-concept-card:hover {
-  box-shadow: 3px 3px 0 var(--pb-line2);
-}
-.pb-concept-card.is-done {
-  background: var(--pb-okbg);
-  border-color: var(--pb-ok);
-  border-top-color: var(--pb-ok);
-}
-.dark .dark .pb-no {
-  color: #0b1116;
-}
-.pb-concept-card {
-  border-color: var(--subj-line);
-}
-.dark .pb-concept-card.is-done {
-  background: rgba(23, 105, 74, 0.2);
+@media (min-width: 640px) {
+  .pb-concept-card {
+    background: var(--surface-card);
+    border: 1px solid var(--pb-line);
+    border-top: 4px solid var(--pb-blue);
+    padding: 0.85rem 0.95rem;
+    transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+  }
+  .pb-concept-card:nth-child(odd) {
+    border-top-color: var(--pb-red);
+  }
+  .pb-concept-card:hover {
+    box-shadow: 3px 3px 0 var(--pb-line2);
+  }
+  .pb-concept-card.is-done {
+    background: var(--pb-okbg);
+    border-color: var(--pb-ok);
+    border-top-color: var(--pb-ok);
+  }
+  .dark .pb-concept-card {
+    border-color: var(--subj-line);
+  }
+  .dark .pb-concept-card.is-done {
+    background: rgba(23, 105, 74, 0.2);
+  }
 }
 .pb-def {
   position: relative;

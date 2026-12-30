@@ -875,7 +875,7 @@ export function GuidePanel({
           })()}
         </div>
 
-        <div className="sm:pb-sec-head sm:flex-wrap sm:!pb-3.5">
+        <div className="pb-sec-head flex-wrap !pb-0 sm:!pb-3.5 !border-b-0 sm:!border-b-2">
           <p className="pb-stamp hidden sm:grid" aria-hidden="true">
             {(() => {
               const meta = getChapterMeta(
@@ -1084,7 +1084,7 @@ export function GuidePanel({
           {heroVisual && (
             <section className="px-4 py-3 sm:px-6 sm:py-5">
               <div className="rethink-inner">
-                <div className="w-full sm:pb-panel">
+                <div className="pb-panel w-full">
                   <h2 className="hidden sm:block mb-2.5 font-display text-sm font-bold text-[var(--pb-blue)]">
                     নিজে করো: {heroVisual.title_bn}
                   </h2>
@@ -1211,7 +1211,7 @@ export function GuidePanel({
                                 <article
                                   key={`${si}-${pi}`}
                                   data-t={head.replace(/\s*(কাকে বলে|কী)\s*$/, "")}
-                                  className={`flex flex-col gap-1.5 rounded-r-2xl border-l-4 border-[var(--accent)] bg-[var(--accent-soft)]/80 px-3.5 py-3 sm:rounded-none sm:border-l sm:bg-[var(--surface-card)] sm:pb-def ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "!border-[var(--pb-ok)]" : ""}`}
+                                  className={`pb-def flex flex-col gap-1.5 rounded-r-2xl border-l-4 border-[var(--accent)] bg-[var(--accent-soft)]/80 px-3.5 py-3 sm:rounded-none sm:border-l sm:bg-[var(--surface-card)] ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "!border-[var(--pb-ok)]" : ""}`}
                                 >
                                   <div className="flex items-start justify-between gap-2">
                                     <div className="min-w-0 flex-1 space-y-1">
@@ -1280,57 +1280,96 @@ export function GuidePanel({
                             return (
                               <article
                                 key={`${si}-${pi}`}
-                                className={`${mobileVariantClass} sm:pb-concept-card ${kind ? `sm:${kindClass}` : ""} flex flex-col gap-1.5 sm:gap-2 ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "sm:is-done opacity-90" : ""}`}
+                                className={`${mobileVariantClass} pb-concept-card ${kindClass} flex flex-col gap-1.5 sm:gap-2 ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "is-done" : ""}`}
                               >
-                                <div className="flex items-start justify-between gap-2">
-                                  <div className="flex items-center gap-2 min-w-0">
-                                    {KindIcon ? (
-                                      <KindIcon className={`h-4 w-4 shrink-0 ${kindTitleColor}`} aria-hidden="true" />
-                                    ) : (
-                                      <span
-                                        className="inline-block h-2 w-2 shrink-0 rounded-full bg-[var(--accent)] sm:h-2 sm:w-2"
-                                        aria-hidden="true"
-                                      />
-                                    )}
-                                    {head && (
-                                      <h5 className={`font-display text-[15.5px] sm:text-[14.5px] font-extrabold leading-snug ${kindTitleColor}`}>
-                                        {head}
-                                      </h5>
-                                    )}
+                                {head || KindIcon ? (
+                                  <>
+                                    <div className="flex items-start justify-between gap-2">
+                                      <div className="flex items-center gap-2 min-w-0">
+                                        {KindIcon ? (
+                                          <KindIcon className={`h-4 w-4 shrink-0 ${kindTitleColor}`} aria-hidden="true" />
+                                        ) : (
+                                          <span
+                                            className="inline-block h-2 w-2 shrink-0 rounded-full bg-[var(--accent)]"
+                                            aria-hidden="true"
+                                          />
+                                        )}
+                                        {head && (
+                                          <h5 className={`font-display text-[15.5px] sm:text-[14.5px] font-extrabold leading-snug ${kindTitleColor}`}>
+                                            {head}
+                                          </h5>
+                                        )}
+                                      </div>
+                                      <div className="flex shrink-0 items-center gap-0.5">
+                                        <button
+                                          type="button"
+                                          onClick={() => handleSpeak(lineKey, cleanSpeakText)}
+                                          aria-label="শুনো"
+                                          title="শুনো"
+                                          className="inline-flex h-7 w-7 items-center justify-center rounded-full text-[var(--accent)] hover:bg-black/5"
+                                        >
+                                          {isSpk ? (
+                                            <VolumeX className="h-3.5 w-3.5" aria-hidden="true" />
+                                          ) : (
+                                            <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                                          )}
+                                        </button>
+                                        <button
+                                          type="button"
+                                          onClick={() => toggleMasteredLine(lineKey)}
+                                          aria-label={done ? "বুঝেছি বাতিল" : "বুঝেছি মার্ক করো"}
+                                          title={done ? "বুঝেছি" : "বুঝেছি মার্ক করো"}
+                                          aria-pressed={done}
+                                          className={`inline-flex h-7 w-7 items-center justify-center rounded-full transition ${
+                                            done
+                                              ? "bg-[var(--pb-ok)] text-white"
+                                              : "text-[var(--ink-secondary)] opacity-50 hover:opacity-100 hover:bg-black/5"
+                                          }`}
+                                        >
+                                          <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
+                                        </button>
+                                      </div>
+                                    </div>
+                                    <div className="max-w-[78ch] text-[15px] sm:text-[14.5px] leading-[1.76] sm:leading-[1.72] text-[var(--ink-primary)] pl-4 sm:pl-0">
+                                      {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, false, false)}
+                                    </div>
+                                  </>
+                                ) : (
+                                  <div className="flex items-start justify-between gap-2.5">
+                                    <div className="min-w-0 flex-1 max-w-[78ch] text-[15.5px] sm:text-[14.5px] leading-[1.82] sm:leading-[1.72] text-[var(--ink-primary)]">
+                                      {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, false, false)}
+                                    </div>
+                                    <div className="flex shrink-0 items-center gap-0.5 pt-0.5">
+                                      <button
+                                        type="button"
+                                        onClick={() => handleSpeak(lineKey, cleanSpeakText)}
+                                        aria-label="শুনো"
+                                        title="শুনো"
+                                        className="inline-flex h-7 w-7 items-center justify-center rounded-full text-[var(--accent)] hover:bg-black/5"
+                                      >
+                                        {isSpk ? (
+                                          <VolumeX className="h-3.5 w-3.5" aria-hidden="true" />
+                                        ) : (
+                                          <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                                        )}
+                                      </button>
+                                      <button
+                                        type="button"
+                                        onClick={() => toggleMasteredLine(lineKey)}
+                                        aria-label={done ? "বুঝেছি বাতিল" : "বুঝেছি মার্ক করো"}
+                                        title={done ? "বুঝেছি" : "বুঝেছি মার্ক করো"}
+                                        aria-pressed={done}
+                                        className={`inline-flex h-7 w-7 items-center justify-center rounded-full transition ${
+                                          done
+                                            ? "bg-[var(--pb-ok)] text-white"
+                                            : "text-[var(--ink-secondary)] opacity-50 hover:opacity-100 hover:bg-black/5"
+                                        }`}
+                                      >
+                                        <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
+                                      </button>
+                                    </div>
                                   </div>
-                                  <div className="flex shrink-0 items-center gap-0.5">
-                                    <button
-                                      type="button"
-                                      onClick={() => handleSpeak(lineKey, cleanSpeakText)}
-                                      aria-label="শুনো"
-                                      title="শুনো"
-                                      className="inline-flex h-7 w-7 items-center justify-center rounded-full text-[var(--accent)] hover:bg-black/5"
-                                    >
-                                      {isSpk ? (
-                                        <VolumeX className="h-3.5 w-3.5" aria-hidden="true" />
-                                      ) : (
-                                        <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
-                                      )}
-                                    </button>
-                                    <button
-                                      type="button"
-                                      onClick={() => toggleMasteredLine(lineKey)}
-                                      aria-label={done ? "বুঝেছি বাতিল" : "বুঝেছি মার্ক করো"}
-                                      title={done ? "বুঝেছি" : "বুঝেছি মার্ক করো"}
-                                      aria-pressed={done}
-                                      className={`inline-flex h-7 w-7 items-center justify-center rounded-full transition ${
-                                        done
-                                          ? "bg-[var(--pb-ok)] text-white"
-                                          : "text-[var(--ink-secondary)] opacity-50 hover:opacity-100 hover:bg-black/5"
-                                      }`}
-                                    >
-                                      <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
-                                    </button>
-                                  </div>
-                                </div>
-                                <div className="max-w-[78ch] text-[15px] sm:text-[14.5px] leading-[1.76] sm:leading-[1.72] text-[var(--ink-primary)] pl-4 sm:pl-0">
-                                  {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, false, false)}
-                                </div>
+                                )}
                               </article>
                             );
                           })}
