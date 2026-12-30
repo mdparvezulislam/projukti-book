@@ -122,7 +122,7 @@ export function LandformsSvg() {
             )}
             {selected === "mountain" && (
               <text x="98" y="27" textAnchor="middle" fontSize="11" fontWeight="700" fill="#ffffff">
-                ⛰️ পাহাড় ও পর্বত
+                পাহাড় ও পর্বত
               </text>
             )}
           </g>
@@ -148,7 +148,7 @@ export function LandformsSvg() {
             )}
             {selected === "plain" && (
               <text x="255" y="121" textAnchor="middle" fontSize="11" fontWeight="700" fill="#ffffff">
-                🌾 সমতল ভূমি
+                সমতল ভূমি
               </text>
             )}
           </g>
@@ -175,7 +175,7 @@ export function LandformsSvg() {
             )}
             {selected === "river" && (
               <text x="396" y="137" textAnchor="middle" fontSize="11" fontWeight="700" fill="#ffffff">
-                🌊 নদী ও মোহনা
+                নদী ও মোহনা
               </text>
             )}
           </g>
@@ -206,7 +206,7 @@ export function LandformsSvg() {
             )}
             {selected === "mangrove" && (
               <text x="543" y="95" textAnchor="middle" fontSize="11" fontWeight="700" fill="#ffffff">
-                🌿 ম্যানগ্রোভ বন
+                ম্যানগ্রোভ বন
               </text>
             )}
           </g>
@@ -251,19 +251,19 @@ export function LandformsSvg() {
             key={l.id}
             type="button"
             onClick={() => pick(l.id)}
-            className={`rounded-xl border px-3 py-1.5 text-xs font-bold transition ${
+            className={`rounded-lg border px-3 py-1.5 text-xs font-bold transition-colors ${
               selected === l.id
-                ? "border-[var(--subj-hot,var(--accent))] bg-[var(--subj-hot,var(--accent))] text-white"
-                : "border-[var(--subj-line,var(--border-hairline))] bg-white/85 text-[#14182e]"
+                ? "border-white/70 bg-[#0f7a6c] text-white"
+                : "border-white/30 bg-white text-[#14223d] hover:bg-[#f3ecd9]"
             }`}
           >
-            {l.emoji} {l.name}
+            {l.name}
           </button>
         ))}
       </div>
 
-      <div className="rounded-xl bg-white/90 p-3.5 text-sm text-[#0f172a] space-y-1 ring-1 ring-black/5">
-        <p className="font-bold text-[#0f766e]">{zone.emoji} {zone.name}</p>
+      <div className="rounded-xl bg-white p-3.5 text-sm text-[#14223d] space-y-1">
+        <p className="font-bold text-[#0f766e]">{zone.name}</p>
         <p>{zone.desc}</p>
         <p className="text-xs font-semibold text-[#334155]">{zone.bd}</p>
         <p className="text-xs text-[#92400e]">{zone.risk}</p>

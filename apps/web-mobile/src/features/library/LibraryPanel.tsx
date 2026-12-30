@@ -10,6 +10,7 @@ import {
   Lock,
   Plus,
   ShieldAlert,
+  Star,
   Trash2,
   Upload,
 } from "lucide-react";
@@ -25,6 +26,7 @@ import {
   type StudyBackupState,
 } from "../../lib/studyStore";
 import { getSubjectThemeKey, SUBJECT_TILE_META } from "../../lib/subjectTheme";
+import { getChapterMeta } from "../../lib/chapterIcons";
 
 interface BenchProfile {
   profile: string;
@@ -139,88 +141,98 @@ export function LibraryPanel({
   }
 
   return (
-    <section aria-label="বইয়ের লাইব্রেরি ও স্টোরেজ" className="space-y-3 sm:space-y-5">
-      {/* Top Action Bar — minimal Eco Family card */}
-      <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-2xl border border-[var(--border-hairline)]/80 bg-[var(--surface-card)] p-3 sm:p-5">
-        <div>
-          <h2 className="text-lg font-extrabold text-[var(--ink-primary)] sm:text-xl">
-            তোমার অফলাইন লাইব্রেরি
-          </h2>
+    <section aria-label="বইয়ের লাইব্রেরি ও স্টোরেজ" className="space-y-4 sm:space-y-5">
+      {/* Top Action Header — single clean heading + compact action */}
+      <div className="flex flex-wrap items-center justify-between gap-2.5 sm:rounded-xl sm:border sm:border-[var(--border-quiet)] sm:bg-[var(--surface-card)] sm:p-5">
+        <div className="min-w-0">
+          <h1 className="font-display text-xl font-extrabold text-[var(--ink-primary)] sm:text-2xl">
+            তোমার লাইব্রেরি
+          </h1>
           <p className="mt-0.5 text-xs text-[var(--ink-secondary)] sm:text-sm">
-            ইন্টারনেট ছাড়াই ৬টি বইয়ের গাইড, সূত্র, MCQ ও 3D ল্যাব পড়ো।
+            অফলাইনে {books.length}টি বইয়ের গাইড, সমাধান ও কুইজ।
           </p>
         </div>
         <button
           type="button"
           onClick={onOpenDriveImport}
-          className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[var(--accent)] px-4 py-2 text-xs font-bold text-white transition active:scale-[0.98] hover:bg-[var(--accent-hover)] sm:w-auto sm:text-sm"
+          className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-[var(--ink-primary)] px-3.5 py-2 text-xs font-bold text-[var(--surface-card)] transition-opacity hover:opacity-90 sm:text-sm"
         >
           <Plus className="h-4 w-4" aria-hidden="true" />
-          Google Drive PDF যোগ করুন
+          PDF যোগ
         </button>
       </div>
 
-      {/* Bold Color-Coded Subject Shelf (Edge-to-edge full-width mobile cards!) */}
-      <div className="grid gap-2.5 sm:grid-cols-2 sm:gap-3.5 lg:grid-cols-3">
-        {books.map((book) => {
+      {/* Varied Editorial Shelf: Soft featured top book + 2-column visual book covers on mobile! */}
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 sm:gap-3.5 lg:grid-cols-3">
+        {books.map((book, idx) => {
           const tKey = getSubjectThemeKey(book.subject_bn, book.id);
           const meta = SUBJECT_TILE_META[tKey];
+          const firstCh = book.chapters[0];
+          const chMeta = getChapterMeta(firstCh?.chapter_id ?? book.id, book.subject_bn, 1);
+          const BookIcon = chMeta.icon;
+          const isFeaturedMobile = idx === 0 && !book.is_private;
           return (
             <article
               key={book.id}
-              style={{ backgroundColor: book.is_private ? undefined : meta.bg }}
-              className={`rethink-tile flex flex-col justify-between rounded-2xl p-5 space-y-4 ${
+              data-subject={tKey}
+              style={{
+                backgroundColor: book.is_private ? undefined : meta.bg,
+              }}
+              className={`flex flex-col justify-between gap-3 rounded-2xl p-3.5 sm:p-5 transition-transform active:scale-[0.99] ${
+                isFeaturedMobile ? "col-span-2 sm:col-span-1" : "col-span-1"
+              } ${
                 book.is_private
-                  ? "border border-[var(--border-hairline)] bg-[var(--surface-card)] text-[var(--ink-primary)]"
-                  : "text-[#14182e]"
+                  ? "border border-[var(--border-quiet)] bg-[var(--surface-card)] text-[var(--ink-primary)]"
+                  : "text-[#14223d]"
               }`}
             >
               <div className="space-y-1.5">
-                <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
-                  <span className="opacity-80">
-                    {meta.emoji} {book.is_private ? "প্রাইভেট Drive" : meta.tag}
+                <div className="flex items-center justify-between gap-1.5">
+                  <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-white/75 text-[#0f7a6c]">
+                    <BookIcon className="h-4 w-4" aria-hidden="true" />
                   </span>
-                  <span className="rounded-full bg-black/10 px-2 py-0.5 text-[11px] tabular-nums">
-                    {book.chapters.length} পাঠ • {book.pdf_page_count} পৃ.
+                  <span className="text-[11px] font-bold opacity-75 tabular-nums">
+                    {book.chapters.length} পাঠ
                   </span>
                 </div>
-                <h3 className="font-display text-2xl font-extrabold leading-tight">
+                <h2 className={`font-display font-extrabold leading-snug ${isFeaturedMobile ? "text-xl sm:text-xl" : "text-[15.5px] sm:text-xl"}`}>
                   {book.title_bn}
-                </h3>
-                <p className="text-xs font-semibold opacity-80">
-                  {book.class_label_bn} • {book.edition_year} • নেড়েচেড়ে দেখার ল্যাব, সমাধান আর কুইজ
+                </h2>
+                <p className="text-[11px] font-semibold opacity-75 truncate">
+                  {book.is_private ? "প্রাইভেট Drive" : book.subject_bn} · {book.pdf_page_count} পৃ.
                 </p>
                 {book.is_private && (
                   <span className="inline-flex items-center gap-1 rounded-full bg-[var(--warn-bg)] px-2 py-0.5 text-[11px] font-medium text-[var(--warn-ink)]">
                     <Lock className="h-3 w-3" aria-hidden="true" />
-                    শুধু তোমার ডিভাইসে সেভড
+                    শুধু তোমার ডিভাইসে
                   </span>
                 )}
               </div>
 
-              <div className="flex flex-wrap items-center gap-2 pt-1">
+              <div className="flex items-center gap-1.5 pt-0.5">
                 <button
                   type="button"
                   onClick={() => onOpenGuide(book)}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#14182e] px-4 py-2 text-xs font-bold text-white hover:opacity-90"
+                  className="inline-flex flex-1 items-center justify-center gap-1 rounded-xl bg-[#0f7a6c] px-2.5 py-2 text-[11.5px] font-bold text-white hover:bg-[#0b5d52] sm:flex-none sm:px-3.5 sm:text-xs"
                 >
-                  <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-                  অধ্যায়গুলো দেখো →
+                  <BookOpen className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                  <span>পড়ো</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => onOpenReader(book)}
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-current/25 bg-white/75 px-3 py-2 text-xs font-bold text-[#14182e] hover:bg-white"
+                  aria-label="PDF পড়ো"
+                  className="inline-flex items-center justify-center gap-1 rounded-xl bg-white/80 px-2.5 py-2 text-[11.5px] font-bold text-[#14223d] hover:bg-white sm:px-3 sm:text-xs"
                 >
-                  <FileText className="h-3.5 w-3.5" aria-hidden="true" />
-                  PDF পড়ো
+                  <FileText className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                  <span className="hidden sm:inline">PDF</span>
                 </button>
                 {book.is_private && (
                   <button
                     type="button"
                     onClick={() => onDeleteBook(book)}
                     aria-label="প্রাইভেট বইটি মুছে ফেলুন"
-                    className="inline-flex items-center gap-1 rounded-xl border border-rose-300 bg-[var(--danger-bg)] px-2.5 py-2 text-xs font-semibold text-[var(--danger-ink)]"
+                    className="inline-flex items-center justify-center rounded-xl bg-[var(--danger-bg)] p-2 text-xs font-semibold text-[var(--danger-ink)]"
                   >
                     <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
                   </button>
@@ -236,7 +248,7 @@ export function LibraryPanel({
         <details className="rounded-2xl border border-[var(--border-hairline)]/80 bg-[var(--surface-card)] p-3.5 sm:p-4">
           <summary className="cursor-pointer text-sm font-bold text-[var(--ink-primary)] flex items-center justify-between gap-2">
             <span>Phase 0 PDF কমপ্রেশন বেঞ্চমার্ক (টেকনিক্যাল তথ্য)</span>
-            <span className="rounded-full bg-[var(--accent-soft)] px-2 py-0.5 text-[10.5px] font-semibold text-[var(--accent-ink)]">
+            <span className="rounded-full bg-[var(--accent-soft)] px-2 py-0.5 text-[11px] font-semibold text-[var(--accent-ink)]">
               Apache/MPL
             </span>
           </summary>
@@ -334,7 +346,10 @@ export function LibraryPanel({
               <p className="text-base font-bold tabular-nums text-[var(--danger-ink)]">{studyStats.wrongCount}</p>
             </div>
             <div className="rounded-xl bg-[var(--surface-subtle)] p-2.5 text-center">
-              <p className="text-[var(--ink-secondary)]">★ সেভড প্রশ্ন</p>
+              <p className="inline-flex items-center justify-center gap-1 text-[var(--ink-secondary)]">
+                <Star className="h-3 w-3 text-amber-600 dark:text-amber-300" aria-hidden="true" />
+                সেভড প্রশ্ন
+              </p>
               <p className="text-base font-bold tabular-nums text-amber-600 dark:text-amber-300">{studyStats.starredCount}</p>
             </div>
             <div className="rounded-xl bg-[var(--surface-subtle)] p-2.5 text-center">

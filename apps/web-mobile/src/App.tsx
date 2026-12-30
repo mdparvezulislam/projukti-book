@@ -556,7 +556,7 @@ export function App() {
                   })()}
                   <span className="truncate">{ch.title_bn}</span>
                 </span>
-                <span className="text-[10px] opacity-65 tabular-nums shrink-0">
+                <span className="text-[11px] opacity-65 tabular-nums shrink-0">
                   {ch.page_start}
                 </span>
               </button>
@@ -569,9 +569,9 @@ export function App() {
 
   return (
     <div ref={appShellRef} className="flex h-[100dvh] w-full flex-col overflow-hidden bg-[var(--surface-page)]">
-      {/* Compact Full-Width Top Bar (Eco Family minimal native style) */}
-      <header className="safe-top flex min-h-[48px] w-full shrink-0 items-center justify-between gap-1.5 border-b border-[var(--border-hairline)]/80 bg-[var(--surface-card)]/95 px-2 backdrop-blur-md sm:h-[52px] sm:gap-2 sm:px-4">
-        <div className="flex items-center gap-2 min-w-0">
+      {/* Seamless Warm-Paper Mobile Top Bar (matches Image 1 storybook flow & Image 2 web palette!) */}
+      <header className="safe-top flex min-h-[48px] w-full shrink-0 items-center justify-between gap-1.5 bg-[var(--surface-page)] px-3 sm:h-[52px] sm:gap-2 sm:border-b sm:border-[var(--border-hairline)] sm:bg-[var(--surface-card)] sm:px-4">
+        <div className="flex items-center gap-2 min-w-0 flex-1 lg:flex-none">
           <img src="/icon.svg" alt="" className="h-7 w-7 rounded-lg shrink-0" />
           <span className="hidden sm:inline text-sm font-bold text-[var(--ink-primary)] shrink-0">
             প্রযুক্তি বুক
@@ -585,7 +585,7 @@ export function App() {
               const target = books.find((b) => b.id === e.target.value);
               if (target) switchBook(target, tab === "library" ? "reader" : tab);
             }}
-            className="min-w-0 flex-1 max-w-[11rem] sm:max-w-[17rem] rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-subtle)] px-2 py-1 text-xs font-medium text-[var(--ink-primary)] truncate"
+            className="min-w-0 flex-1 max-w-[13rem] sm:max-w-[17rem] rounded-lg border border-transparent bg-[var(--surface-subtle)] px-2.5 py-1 text-[13px] sm:text-xs font-semibold text-[var(--ink-primary)] truncate sm:border-[var(--border-hairline)]"
           >
             {books.map((b) => (
               <option key={b.id} value={b.id}>
@@ -612,10 +612,10 @@ export function App() {
               <button
                 type="button"
                 onClick={() => tocDialogRef.current?.showModal()}
-                className="lg:hidden inline-flex shrink-0 h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-subtle)] text-xs font-medium"
+                className="lg:hidden inline-flex shrink-0 h-9 w-9 items-center justify-center rounded-lg text-[var(--ink-primary)] hover:bg-[var(--surface-subtle)]"
                 aria-label="সূচিপত্র খুলুন"
               >
-                <List className="h-3.5 w-3.5" aria-hidden="true" />
+                <List className="h-[18px] w-[18px]" aria-hidden="true" />
               </button>
             </>
           )}
@@ -699,10 +699,21 @@ export function App() {
             onClick={() => searchDialogRef.current?.showModal()}
             title="গ্লোবাল সার্চ (Cmd+K / /)"
             aria-label="গ্লোবাল সার্চ"
-            className="inline-flex h-8 items-center gap-1 rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-subtle)] px-2 text-xs text-[var(--ink-secondary)] hover:border-[var(--accent)]"
+            className="inline-flex h-9 w-9 sm:h-8 sm:w-auto items-center justify-center gap-1 rounded-lg text-xs text-[var(--ink-primary)] sm:text-[var(--ink-secondary)] hover:bg-[var(--surface-subtle)] sm:border sm:border-[var(--border-hairline)] sm:bg-[var(--surface-subtle)] sm:px-2 sm:hover:border-[var(--accent)]"
           >
-            <Search className="h-3.5 w-3.5" aria-hidden="true" />
+            <Search className="h-[18px] w-[18px] sm:h-3.5 sm:w-3.5" aria-hidden="true" />
             <span className="hidden xl:inline">খুঁজুন</span>
+          </button>
+
+          {/* AI Tutor in top bar on mobile/tablet — zero floating overlap over text! */}
+          <button
+            type="button"
+            onClick={() => aiDialogRef.current?.showModal()}
+            aria-label="AI টিউটর খুলুন"
+            title="AI টিউটর"
+            className="lg:hidden inline-flex h-9 w-9 items-center justify-center rounded-lg text-[var(--accent-ink)] hover:bg-[var(--accent-soft)]"
+          >
+            <MessageCircle className="h-[18px] w-[18px]" aria-hidden="true" />
           </button>
 
           <button
@@ -719,7 +730,7 @@ export function App() {
             type="button"
             onClick={() => setDark((d) => !d)}
             aria-label={dark ? "লাইট মোড" : "ডার্ক মোড"}
-            className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-subtle)]"
+            className="hidden sm:inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-subtle)]"
           >
             {dark ? <Sun className="h-3.5 w-3.5" aria-hidden="true" /> : <Moon className="h-3.5 w-3.5" aria-hidden="true" />}
           </button>
@@ -728,9 +739,9 @@ export function App() {
             type="button"
             onClick={() => settingsDialogRef.current?.showModal()}
             aria-label="সেটিংস ও BYOK"
-            className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-subtle)]"
+            className="inline-flex h-9 w-9 sm:h-8 sm:w-8 items-center justify-center rounded-lg text-[var(--ink-primary)] hover:bg-[var(--surface-subtle)] sm:border sm:border-[var(--border-hairline)] sm:bg-[var(--surface-subtle)]"
           >
-            <Settings2 className="h-3.5 w-3.5" aria-hidden="true" />
+            <Settings2 className="h-[18px] w-[18px] sm:h-3.5 sm:w-3.5" aria-hidden="true" />
           </button>
         </div>
       </header>
@@ -738,7 +749,7 @@ export function App() {
       {/* FULL-WIDTH, EDGE-TO-EDGE MAIN WORKSPACE (Zero wasted mobile margins!) */}
       <main className="flex min-h-0 flex-1 w-full overflow-hidden pb-[calc(3.65rem+env(safe-area-inset-bottom,0px))] lg:pb-0">
         {tab === "library" && (
-          <div className="h-full w-full overflow-y-auto px-2 py-2.5 sm:px-6 sm:py-5 lg:px-8">
+          <div className="no-mobile-scrollbar h-full w-full overflow-y-auto px-4 py-3 sm:px-6 sm:py-5 lg:px-8">
             <div className="mx-auto max-w-6xl">
               <LibraryPanel
                 books={books}
@@ -982,10 +993,10 @@ export function App() {
         )}
       </main>
 
-      {/* Eco Family-inspired Minimal Native Bottom Navigation Bar */}
+      {/* Clean Warm-Paper Mobile Bottom Navigation Bar (Image 1 calm warmth + Image 2 palette!) */}
       <nav
         aria-label="মোবাইল নেভিগেশন"
-        className="safe-bottom fixed bottom-0 left-0 right-0 z-30 border-t border-[var(--border-hairline)]/80 bg-[var(--surface-card)]/96 backdrop-blur-md lg:hidden"
+        className="safe-bottom fixed bottom-0 left-0 right-0 z-30 border-t border-[var(--border-quiet)] bg-[var(--surface-card)] lg:hidden"
       >
         <ul className="grid grid-cols-5">
           {navItems.map(({ id, label, icon: Icon }) => {
@@ -996,7 +1007,7 @@ export function App() {
                   type="button"
                   onClick={() => setTab(id)}
                   aria-current={active ? "page" : undefined}
-                  className={`flex w-full flex-col items-center justify-center gap-0.5 py-1.5 text-[10.5px] transition active:scale-95 ${
+                  className={`flex w-full flex-col items-center justify-center gap-0.5 py-1.5 text-[11px] transition-transform active:scale-95 ${
                     active
                       ? "font-bold text-[var(--accent-ink)]"
                       : "font-medium text-[var(--ink-secondary)]"
@@ -1027,12 +1038,12 @@ export function App() {
         </div>
       )}
 
-      {/* Floating AI Help Button (#14) — crisp compact mobile pill */}
+      {/* Floating AI Help Button — Desktop only (on mobile/tablet it lives in the top bar with zero overlap!) */}
       <button
         type="button"
         onClick={() => aiDialogRef.current?.showModal()}
         aria-label="AI টিউটর খুলুন"
-        className="fixed bottom-[calc(4.25rem+env(safe-area-inset-bottom,0px))] right-2.5 z-30 inline-flex h-10 items-center gap-1 rounded-full bg-[var(--accent)] px-3 text-xs font-bold text-white shadow-md transition active:scale-95 hover:bg-[var(--accent-hover)] lg:bottom-5 lg:right-5 lg:px-3.5"
+        className="hidden lg:inline-flex fixed bottom-5 right-5 z-30 h-10 items-center gap-1.5 rounded-full bg-[var(--accent)] px-3.5 text-xs font-bold text-white transition-colors hover:bg-[var(--accent-hover)]"
       >
         <MessageCircle className="h-4 w-4" aria-hidden="true" />
         AI

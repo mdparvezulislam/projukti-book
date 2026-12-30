@@ -30,6 +30,6 @@ export const SUBJECT_TILE_META: Record<
   math: { bg: "#ffbfa6", tag: "Math • গণিত", emoji: "📐" },
   bangla: { bg: "#fde68a", tag: "Bangla • বাংলা", emoji: "📖" },
   english: { bg: "#bae6fd", tag: "English • ইংরেজি", emoji: "💬" },
-  bgs: { bg: "#cdc3f7", tag: "BGS • বাংলাদেশ ও বিশ্বপরিচয়", emoji: "🌍" },
+  bgs: { bg: "#c7d9f8", tag: "BGS • বাংলাদেশ ও বিশ্বপরিচয়", emoji: "🌍" },
   islam: { bg: "#99f6e4", tag: "Islam • ইসলাম শিক্ষা", emoji: "🕌" },
 };

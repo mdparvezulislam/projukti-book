@@ -373,12 +373,12 @@ export function HabitatsSvg() {
       plants: "অল্প মস ও শৈবাল",
       animals: "পেঙ্গুইন, মেরু ভাল্লুক",
       tip: "ঘন লোম ও চামড়ার নিচে মোটা চর্বির স্তর",
-      accent: "#4338ca",
-      soft: "#e0e7ff",
-      border: "#a5b4fc",
+      accent: "#1f4f9c",
+      soft: "#e6f0fa",
+      border: "#93b9e8",
       scene: (
-        <svg viewBox="0 0 120 68" preserveAspectRatio="xMidYMid slice" className="h-20 w-full rounded-xl" aria-hidden="true">
-          <rect width="120" height="68" fill="#e0e7ff" />
+        <svg viewBox="0 0 120 68" preserveAspectRatio="xMidYMid slice" className="h-20 w-full rounded-lg" aria-hidden="true">
+          <rect width="120" height="68" fill="#e6f0fa" />
           <polygon points="8,54 38,16 68,54" fill="#cbd5e1" />
           <polygon points="38,16 26,31 50,31" fill="#ffffff" />
           <polygon points="56,56 84,22 114,56" fill="#94a3b8" />
@@ -406,21 +406,21 @@ export function HabitatsSvg() {
               onClick={() => setActive(h)}
               style={
                 isOn
-                  ? { borderColor: h.accent, backgroundColor: "#ffffff" }
+                  ? { outlineColor: h.accent, backgroundColor: h.soft }
                   : undefined
               }
-              className={`group rounded-2xl border-2 p-2 text-left transition ${
+              className={`group rounded-2xl p-1.5 text-left transition-all duration-200 active:scale-[0.98] ${
                 isOn
-                  ? "shadow-md -translate-y-0.5"
-                  : "border-white/70 bg-white/70 hover:bg-white"
+                  ? "outline-2 -outline-offset-1"
+                  : "bg-[var(--surface-card)] hover:opacity-95"
               }`}
             >
               {h.scene}
-              <div className="mt-2 px-1">
-                <p className="text-xs font-extrabold text-[#0f172a] leading-tight">
+              <div className="mt-1.5 px-1 pb-0.5">
+                <p className={`text-[12.5px] font-bold leading-tight ${isOn ? "text-[#14223d]" : "text-[var(--ink-primary)]"}`}>
                   {h.name}
                 </p>
-                <p className="mt-0.5 text-[10.5px] font-medium text-slate-600 truncate">
+                <p className={`mt-0.5 text-[11px] font-medium truncate ${isOn ? "text-[#47546e]" : "text-[var(--ink-secondary)]"}`}>
                   {h.sub}
                 </p>
               </div>
@@ -429,31 +429,28 @@ export function HabitatsSvg() {
         })}
       </div>
 
+      {/* Single soft tinted discovery note — open, warm, zero nested boxes */}
       <div
-        className="grid gap-2.5 sm:grid-cols-3 rounded-2xl border-2 bg-white/95 p-3.5 shadow-sm text-xs"
-        style={{ borderColor: active.border }}
+        className="grid gap-2.5 sm:grid-cols-3 rounded-2xl px-4 py-3 text-xs"
+        style={{ backgroundColor: active.soft }}
       >
-        <div className="rounded-xl p-2.5" style={{ backgroundColor: active.soft }}>
-          <p className="font-bold uppercase tracking-wide opacity-75 text-[#0f172a]">
-            প্রধান উদ্ভিদ
-          </p>
-          <p className="mt-1 text-[13px] font-semibold text-[#0f172a]">
+        <div className="min-w-0">
+          <p className="text-[11px] font-bold text-[#47546e]">প্রধান উদ্ভিদ</p>
+          <p className="mt-0.5 text-[13.5px] font-semibold text-[#14223d] leading-snug">
             {active.plants}
           </p>
         </div>
-        <div className="rounded-xl p-2.5" style={{ backgroundColor: active.soft }}>
-          <p className="font-bold uppercase tracking-wide opacity-75 text-[#0f172a]">
-            প্রধান প্রাণী
-          </p>
-          <p className="mt-1 text-[13px] font-semibold text-[#0f172a]">
+        <div className="min-w-0 sm:border-l sm:border-black/10 sm:pl-3.5">
+          <p className="text-[11px] font-bold text-[#47546e]">প্রধান প্রাণী</p>
+          <p className="mt-0.5 text-[13.5px] font-semibold text-[#14223d] leading-snug">
             {active.animals}
           </p>
         </div>
-        <div className="rounded-xl p-2.5" style={{ backgroundColor: active.soft }}>
-          <p className="font-bold uppercase tracking-wide" style={{ color: active.accent }}>
+        <div className="min-w-0 sm:border-l sm:border-black/10 sm:pl-3.5">
+          <p className="text-[11px] font-bold" style={{ color: active.accent }}>
             অভিযোজন কৌশল
           </p>
-          <p className="mt-1 text-[13px] font-semibold text-[#0f172a]">
+          <p className="mt-0.5 text-[13.5px] font-semibold text-[#14223d] leading-snug">
             {active.tip}
           </p>
         </div>

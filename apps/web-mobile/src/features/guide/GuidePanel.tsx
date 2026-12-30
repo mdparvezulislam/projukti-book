@@ -156,11 +156,27 @@ function cqMarkTone(marks: number): string {
   if (marks === 1) return "bg-slate-200/80 text-slate-800 dark:bg-slate-700 dark:text-slate-100";
   if (marks === 2) return "bg-teal-100 text-teal-900 dark:bg-teal-900/50 dark:text-teal-200";
   if (marks === 3) return "bg-sky-100 text-sky-900 dark:bg-sky-900/50 dark:text-sky-200";
-  return "bg-violet-100 text-violet-900 dark:bg-violet-900/50 dark:text-violet-200";
+  return "bg-blue-100 text-blue-900 dark:bg-blue-900/40 dark:text-blue-200";
 }
 
 function formatTime(sec: number): string {
   return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
+}
+
+type ChapterFlowVariant = "story-open" | "accent-notes" | "soft-journal" | "blueprint-steps";
+
+function getChapterFlowVariant(themeKey: string, chapterNumber: number): ChapterFlowVariant {
+  if (themeKey === "math") return "blueprint-steps";
+  if (themeKey === "bangla" || themeKey === "english" || themeKey === "islam") {
+    return chapterNumber % 2 === 1 ? "story-open" : "soft-journal";
+  }
+  const cycle: ChapterFlowVariant[] = ["accent-notes", "story-open", "soft-journal"];
+  return cycle[(Math.max(1, chapterNumber) - 1) % cycle.length]!;
+}
+
+function toBnDigits(n: number | string): string {
+  const digits = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+  return String(n).replace(/\d/g, (d) => digits[Number(d)] ?? d);
 }
 
 function renderBilingualText(text: string, isCompact = false, isMath = false) {
@@ -788,22 +804,22 @@ export function GuidePanel({
           fontSize: `${textScale}%`,
         } as React.CSSProperties
       }
-      className="flex h-full min-h-0 flex-col overflow-y-auto rounded-none border-0 bg-[var(--surface-page)] lg:rounded-xl lg:border lg:border-[var(--subj-line,var(--border-hairline))]"
+      className="no-mobile-scrollbar flex h-full min-h-0 flex-col overflow-y-auto rounded-none border-0 bg-[var(--surface-page)] lg:rounded-xl lg:border lg:border-[var(--border-quiet)]"
     >
-      {/* Top vermilion reading progress bar (porashona.bd .lk-progress) */}
+      {/* Top vermilion reading progress bar */}
       <div className="pb-progress shrink-0" aria-hidden="true">
         <span style={{ transform: `scaleX(${scrollPct})` }} />
       </div>
 
-      {/* Navy postal-editorial top strip with airmail chevron stripe & postmark seals */}
-      <div className="pb-topbar-strip shrink-0">
-        <div className="rethink-inner flex flex-wrap items-center justify-between gap-2 px-2.5 py-1.5 text-[11px] sm:px-6 sm:py-2 sm:text-xs">
+      {/* Navy postal-editorial top strip — desktop/tablet signature, hidden on mobile for calm reading */}
+      <div className="pb-topbar-strip hidden shrink-0 sm:block">
+        <div className="rethink-inner flex flex-wrap items-center justify-between gap-2 px-4 py-2 text-xs sm:px-6">
           <p className="font-semibold text-[#ffe9b8] truncate">
             {curatedChapter.class_label_bn} › {curatedChapter.subject_bn} › অধ্যায় {curatedChapter.chapter_number}
             {activeTocChapter ? ` (পৃ. ${activeTocChapter.page_start}–${activeTocChapter.page_end})` : ""}
           </p>
           <div className="flex items-center gap-2 shrink-0" title="প্রতিটি ধারণা আয়ত্ত করলে একটি সিলমোহর ভরে">
-            <svg viewBox={`0 0 ${Math.max(1, sealDots) * 8} 14`} width={Math.max(1, sealDots) * 7} height="13" aria-hidden="true" className="hidden sm:block">
+            <svg viewBox={`0 0 ${Math.max(1, sealDots) * 8} 14`} width={Math.max(1, sealDots) * 7} height="13" aria-hidden="true">
               {Array.from({ length: sealDots }).map((_, i) => {
                 const filled = i < Math.round((masteredLineCount / Math.max(1, allChapterLineKeys.length)) * sealDots);
                 return (
@@ -826,11 +842,41 @@ export function GuidePanel({
         </div>
       </div>
 
-      {/* === 1. POSTAGE-STAMP EDITORIAL HERO BAND (porashona.bd style!) === */}
-      <header className="rethink-hero px-2.5 py-3 sm:px-6 sm:py-6">
+      {/* === 1. HERO BAND (Image 1 minimal storybook flow on mobile, Image 2 editorial stamp on desktop!) === */}
+      <header className="bg-[var(--surface-page)] px-4 pt-2.5 pb-2 sm:rethink-hero sm:px-6 sm:py-6">
         <div className="rethink-inner space-y-3 sm:space-y-4">
-        <div className="pb-sec-head flex-wrap">
-          <p className="pb-stamp" aria-hidden="true">
+        {/* Mobile Image-1 Storybook Breadcrumb + Unique Chapter Icon Progress Pill */}
+        <div className="flex items-center justify-between gap-2 sm:hidden">
+          <p className="min-w-0 truncate text-[12px] font-semibold">
+            <span className="text-[var(--pb-blue)]">{curatedChapter.class_label_bn}</span>
+            <span className="mx-1 text-[var(--ink-secondary)]">›</span>
+            <span className="text-[var(--pb-blue)]">{curatedChapter.subject_bn}</span>
+            <span className="mx-1 text-[var(--ink-secondary)]">›</span>
+            <span className="text-[var(--ink-primary)]">অধ্যায় {toBnDigits(curatedChapter.chapter_number)}</span>
+          </p>
+          {(() => {
+            const meta = getChapterMeta(
+              curatedChapter.chapter_id,
+              curatedChapter.subject_bn,
+              curatedChapter.chapter_number
+            );
+            const PillIcon = meta.icon;
+            return (
+              <button
+                type="button"
+                onClick={() => onToggleCompleted(curatedChapter.chapter_id)}
+                title="পড়া শেষ মার্ক"
+                className="inline-flex min-h-0 shrink-0 items-center gap-1.5 rounded-full border-[1.5px] border-[var(--accent)] bg-[var(--accent-soft)] px-3 py-1 text-[12.5px] font-extrabold text-[var(--accent-ink)] tabular-nums transition-transform active:scale-95"
+              >
+                <PillIcon className="h-4 w-4" style={{ color: meta.accent }} aria-hidden="true" />
+                {toBnDigits(completedCount)}/{toBnDigits(book.chapters.length)}
+              </button>
+            );
+          })()}
+        </div>
+
+        <div className="sm:pb-sec-head sm:flex-wrap sm:!pb-3.5">
+          <p className="pb-stamp hidden sm:grid" aria-hidden="true">
             {(() => {
               const meta = getChapterMeta(
                 curatedChapter.chapter_id,
@@ -847,19 +893,22 @@ export function GuidePanel({
               );
             })()}
           </p>
-          <div className="min-w-[13rem] flex-1 space-y-0.5">
-            <h2 className="font-display text-2xl sm:text-[1.85rem] font-bold leading-snug text-[var(--pb-ink,var(--ink-primary))]">
+          <div className="min-w-0 flex-1 space-y-1.5 sm:space-y-0.5">
+            <h1 className="font-display text-[1.78rem] sm:text-[1.85rem] font-extrabold leading-tight text-[var(--accent)] sm:text-[var(--ink-primary)]">
               {curatedChapter.title_bn}
-            </h2>
+            </h1>
             {heroVisual && (
-              <p className="text-[13.5px] leading-relaxed text-[var(--ink-secondary)]">{heroVisual.description_bn}</p>
+              <p className="text-[14.5px] sm:text-[13.5px] leading-[1.72] sm:leading-relaxed text-[var(--ink-primary)] sm:text-[var(--ink-secondary)]">
+                {heroVisual.description_bn}
+              </p>
             )}
           </div>
 
-          <div className="flex w-full flex-wrap items-center gap-1.5 sm:w-auto">
+          {/* Desktop toolbar (hidden on mobile to keep above-the-fold calm & spacious!) */}
+          <div className="hidden sm:flex w-auto flex-wrap items-center gap-1.5">
             {/* Width toggle (Full default!) */}
             <div
-              className="hidden sm:inline-flex border border-[var(--pb-ink)] bg-[var(--surface-card)] p-0.5 text-[11px] font-bold text-[var(--pb-ink)]"
+              className="inline-flex rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-card)] p-0.5 text-[11px] font-bold text-[var(--pb-ink)]"
               role="group"
               aria-label="পৃষ্ঠার প্রস্থ"
             >
@@ -881,8 +930,8 @@ export function GuidePanel({
                       // Ignore storage errors.
                     }
                   }}
-                  className={`px-2 py-1 transition ${
-                    guideWidth === id ? "bg-[var(--pb-ink)] text-[#fffdf7]" : "opacity-75 hover:opacity-100"
+                  className={`rounded-md px-2 py-1 transition-colors ${
+                    guideWidth === id ? "bg-[var(--ink-primary)] text-[var(--surface-card)]" : "opacity-75 hover:opacity-100"
                   }`}
                 >
                   {lbl}
@@ -891,7 +940,7 @@ export function GuidePanel({
             </div>
 
             {/* Text Zoom (PDF-like A- / A+!) */}
-            <div className="inline-flex items-center border border-[var(--pb-ink)] bg-[var(--surface-card)] px-1 text-[11px] font-bold text-[var(--pb-ink)]">
+            <div className="inline-flex items-center rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-card)] px-1 text-[11px] font-bold text-[var(--pb-ink)]">
               <button
                 type="button"
                 aria-label="লেখা ছোট করো"
@@ -935,7 +984,7 @@ export function GuidePanel({
               type="button"
               onClick={() => onToggleCompleted(curatedChapter.chapter_id)}
               title="পড়া শেষ মার্ক"
-              className="inline-flex items-center gap-1 border border-[var(--pb-ink)] bg-[var(--surface-card)] px-2.5 py-1.5 text-xs font-bold text-[var(--pb-ink)]"
+              className="inline-flex items-center gap-1 rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-card)] px-2.5 py-1.5 text-xs font-bold text-[var(--pb-ink)]"
             >
               <CheckCircle2 className={`h-3.5 w-3.5 ${isCompleted ? "text-[var(--pb-ok)]" : ""}`} aria-hidden="true" />
               {completedCount}/{book.chapters.length}
@@ -944,26 +993,16 @@ export function GuidePanel({
               type="button"
               onClick={() => exportJson(curatedChapter)}
               aria-label="JSON ডাউনলোড"
-              className="inline-flex h-8 w-8 items-center justify-center border border-[var(--pb-ink)] bg-[var(--surface-card)] text-[var(--pb-ink)]"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-hairline)] bg-[var(--surface-card)] text-[var(--pb-ink)]"
             >
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
           </div>
         </div>
 
-        {/* Hero Interactive Lab wrapped in airmail .pb-panel! */}
-        {mode === "guide" && heroVisual && (
-          <div className="pb-panel pt-3.5 w-full">
-            <h4 className="mb-2.5 font-display text-sm font-bold text-[var(--pb-blue)]">
-              নিজে করো: {heroVisual.title_bn}
-            </h4>
-            {renderVisualWidget(heroVisual.kind)}
-          </div>
-        )}
-
-        {/* Clean Mode Switcher: Interactive Book / Timed Exam / Flashcards */}
+        {/* Mode Switcher: Soft pill tabs matching warm editorial palette */}
         <div
-          className="inline-grid grid-cols-3 gap-1 rounded-xl bg-black/10 p-1 text-xs font-semibold"
+          className="grid grid-cols-3 border-b border-[var(--border-quiet)] text-xs font-bold sm:inline-grid sm:gap-1 sm:rounded-lg sm:border-b-0 sm:bg-black/8 sm:p-1"
           role="tablist"
           aria-label="পড়ার ধরন"
         >
@@ -972,32 +1011,39 @@ export function GuidePanel({
             role="tab"
             aria-selected={mode === "guide"}
             onClick={() => setMode("guide")}
-            className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 transition ${
-              mode === "guide" ? "bg-[var(--surface-card)] text-[var(--ink-primary)] shadow-sm" : "opacity-80 hover:opacity-100"
+            className={`inline-flex items-center justify-center gap-1.5 border-b-2 px-2 py-2.5 transition-colors sm:border-b-0 sm:rounded-md sm:px-3 sm:py-1.5 ${
+              mode === "guide"
+                ? "border-[var(--accent)] text-[var(--accent-ink)] sm:bg-[var(--surface-card)] sm:text-[var(--ink-primary)]"
+                : "border-transparent text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
             }`}
           >
             <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-            ইন্টার‍্যাক্টিভ বই
+            <span>বই</span>
+            <span className="hidden sm:inline">গাইড</span>
           </button>
           <button
             type="button"
             role="tab"
             aria-selected={mode === "exam"}
             onClick={() => setMode("exam")}
-            className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 transition ${
-              mode === "exam" ? "bg-[var(--surface-card)] text-[var(--ink-primary)] shadow-sm" : "opacity-80 hover:opacity-100"
+            className={`inline-flex items-center justify-center gap-1.5 border-b-2 px-2 py-2.5 transition-colors sm:border-b-0 sm:rounded-md sm:px-3 sm:py-1.5 ${
+              mode === "exam"
+                ? "border-[var(--accent)] text-[var(--accent-ink)] sm:bg-[var(--surface-card)] sm:text-[var(--ink-primary)]"
+                : "border-transparent text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
             }`}
           >
             <ClipboardCheck className="h-3.5 w-3.5" aria-hidden="true" />
-            টাইমড পরীক্ষা
+            পরীক্ষা
           </button>
           <button
             type="button"
             role="tab"
             aria-selected={mode === "flashcards"}
             onClick={() => setMode("flashcards")}
-            className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 transition ${
-              mode === "flashcards" ? "bg-[var(--surface-card)] text-[var(--ink-primary)] shadow-sm" : "opacity-80 hover:opacity-100"
+            className={`inline-flex items-center justify-center gap-1.5 border-b-2 px-2 py-2.5 transition-colors sm:border-b-0 sm:rounded-md sm:px-3 sm:py-1.5 ${
+              mode === "flashcards"
+                ? "border-[var(--accent)] text-[var(--accent-ink)] sm:bg-[var(--surface-card)] sm:text-[var(--ink-primary)]"
+                : "border-transparent text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
             }`}
           >
             <Layers className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1007,11 +1053,11 @@ export function GuidePanel({
         </div>
       </header>
 
-      {/* === 2. STICKY HORIZONTAL SECTION JUMP BAR (just like lab.rethink.ac) === */}
+      {/* === 2. STICKY HORIZONTAL SECTION JUMP BAR (warm paper on mobile, opaque card on desktop) === */}
       {mode === "guide" && (
         <nav
           aria-label="অধ্যায়ের অংশ"
-          className="sticky top-0 z-10 flex gap-1 overflow-x-auto border-b border-[var(--subj-line,var(--border-hairline))] bg-[var(--surface-card)]/95 px-3 py-2 text-xs font-semibold backdrop-blur"
+          className="no-mobile-scrollbar sticky top-0 z-10 flex shrink-0 gap-1 overflow-x-auto border-b border-[var(--border-quiet)] bg-[var(--surface-page)] px-4 py-2 text-xs font-semibold sm:bg-[var(--surface-card)] sm:px-6"
         >
           {sectionJumpItems.map(([id, label]) => (
             <button
@@ -1019,10 +1065,10 @@ export function GuidePanel({
               type="button"
               onClick={() => scrollToSection(id)}
               aria-current={activeSection === id ? "location" : undefined}
-              className={`shrink-0 rounded-lg px-2.5 py-1.5 transition ${
+              className={`shrink-0 rounded-full px-3 py-1 transition-colors ${
                 activeSection === id
-                  ? "bg-[var(--subj-pale,var(--surface-subtle))] text-[var(--subj-hot,var(--accent-ink))] shadow-sm ring-1 ring-[var(--subj-line,var(--border-hairline))]"
-                  : "text-[var(--ink-primary)] hover:bg-[var(--subj-pale,var(--surface-subtle))]"
+                  ? "bg-[var(--accent-soft)] text-[var(--accent-ink)]"
+                  : "text-[var(--ink-secondary)] hover:bg-[var(--surface-subtle)] hover:text-[var(--ink-primary)]"
               }`}
             >
               {label}
@@ -1031,11 +1077,25 @@ export function GuidePanel({
         </nav>
       )}
 
-      {/* === MODE 1: ALTERNATING reThinkScience INTERACTIVE BANDS === */}
+      {/* === MODE 1: INTERACTIVE GUIDE === */}
       {mode === "guide" && (
-        <div className="divide-y divide-[var(--subj-line,var(--border-hairline))]">
+        <div className="divide-y divide-[var(--border-quiet)]">
+          {/* Hero Interactive Lab — borderless directly on warm paper on mobile, airmail panel on desktop! */}
+          {heroVisual && (
+            <section className="px-4 py-3 sm:px-6 sm:py-5">
+              <div className="rethink-inner">
+                <div className="w-full sm:pb-panel">
+                  <h2 className="hidden sm:block mb-2.5 font-display text-sm font-bold text-[var(--pb-blue)]">
+                    নিজে করো: {heroVisual.title_bn}
+                  </h2>
+                  {renderVisualWidget(heroVisual.kind)}
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* Band A: Concepts / Summary — Interactive Sentence-by-Sentence Mastery! */}
-          <section id="sec-concept" className="px-2 py-3.5 sm:px-6 sm:py-6">
+          <section id="sec-concept" className="px-4 py-4 sm:px-6 sm:py-6">
             <div className="rethink-inner space-y-4">
             {(() => {
               const allLines = curatedChapter.summary_sections.flatMap((sec, si) =>
@@ -1051,7 +1111,7 @@ export function GuidePanel({
                         মূল ধারণা ও পাঠ বিশ্লেষণ
                       </h3>
                       <p className="text-xs font-medium text-[var(--ink-secondary)] mt-0.5 tabular-nums">
-                        প্রতিটি লাইনে ট্যাপ করে “বুঝেছি ✓” চিহ্নিত করো • আয়ত্ত: {doneLines}/{allLines.length} ({masteryPct}%)
+                        প্রতিটি লাইনে ট্যাপ করে “বুঝেছি” চিহ্নিত করো · আয়ত্ত: {doneLines}/{allLines.length} ({masteryPct}%)
                       </p>
                     </div>
                     <div className="flex flex-wrap items-center gap-1.5">
@@ -1100,28 +1160,44 @@ export function GuidePanel({
                   {/* Live Chapter Mastery Progress Bar */}
                   <div className="h-2 w-full overflow-hidden rounded-full bg-[var(--surface-subtle)]">
                     <div
-                      className="h-full rounded-full bg-[var(--subj-hot,var(--accent))] transition-all duration-300"
+                      className="h-full rounded-full bg-[var(--subj-hot,var(--accent))] transition-[width] duration-300"
                       style={{ width: `${masteryPct}%` }}
                     />
                   </div>
 
-                  <div className="space-y-5">
-                    {curatedChapter.summary_sections.map((sec, si) => (
-                      <div key={sec.heading_bn} className="space-y-2.5">
+                  <div className="space-y-6">
+                    {curatedChapter.summary_sections.map((sec, si) => {
+                      const flowVariant = getChapterFlowVariant(themeKey, curatedChapter.chapter_number);
+                      const cleanHeading = sec.heading_bn
+                        .replace(/^[০-৯0-9]+\.[০-৯0-9]+\s*/, "")
+                        .replace(/[\u26A0\uFE0F\u{1F4A1}]/gu, "")
+                        .replace(/`/g, "")
+                        .replace(/\s{2,}/g, " ")
+                        .trim();
+                      return (
+                      <div key={sec.heading_bn} className="space-y-3">
                         <div className="flex flex-wrap items-baseline justify-between gap-2">
-                          <h4 className="flex flex-wrap items-center gap-2 font-display text-lg font-bold text-[var(--pb-ink,var(--ink-primary))]">
-                            <span className="pb-no">{curatedChapter.chapter_number}.{si + 1}</span>
-                            <span>{sec.heading_bn.replace(/^[০-৯0-9]+\.[০-৯0-9]+\s*/, "").replace(/[⚠️💡]/gu, "").replace(/`/g, "").replace(/\s{2,}/g, " ").trim()}</span>
+                          <h4 className="flex flex-wrap items-center gap-2 font-display text-[1.18rem] sm:text-lg font-extrabold text-[var(--accent)] sm:text-[var(--ink-primary)]">
+                            <span className="hidden sm:inline-block pb-no">{curatedChapter.chapter_number}.{si + 1}</span>
+                            <span>{cleanHeading}</span>
                           </h4>
                           <button
                             type="button"
                             onClick={() => onJumpToPage(sec.pdf_page)}
                             className="text-xs font-semibold text-[var(--pb-blue)] underline tabular-nums hover:text-[var(--pb-red)]"
                           >
-                            বই: পৃ. {sec.pdf_page}
+                            বই: পৃ. {toBnDigits(sec.pdf_page)}
                           </button>
                         </div>
-                        <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+                        <div
+                          className={
+                            flowVariant === "story-open"
+                              ? "flex flex-col divide-y divide-[var(--border-quiet)] sm:grid sm:gap-3 sm:divide-y-0 md:grid-cols-2 xl:grid-cols-3"
+                              : flowVariant === "accent-notes"
+                              ? "flex flex-col gap-4 sm:grid sm:gap-3 md:grid-cols-2 xl:grid-cols-3"
+                              : "flex flex-col gap-3 sm:grid sm:gap-3 md:grid-cols-2 xl:grid-cols-3"
+                          }
+                        >
                           {sec.points_bn.map((pt, pi) => {
                             const lineKey = `${curatedChapter.chapter_id}:${si}:${pi}`;
                             const done = masteredLines.includes(lineKey);
@@ -1132,16 +1208,25 @@ export function GuidePanel({
                             const cleanSpeakText = pt.replace(/\*\*/g, "").replace(/`/g, "");
                             if (kind === "def" && head) {
                               return (
-                                <article key={`${si}-${pi}`} data-t={head.replace(/\s*(কাকে বলে|কী)\s*$/, "")} className={`pb-def flex flex-col gap-1.5 ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "!border-[var(--pb-ok)]" : ""}`}>
+                                <article
+                                  key={`${si}-${pi}`}
+                                  data-t={head.replace(/\s*(কাকে বলে|কী)\s*$/, "")}
+                                  className={`flex flex-col gap-1.5 rounded-r-2xl border-l-4 border-[var(--accent)] bg-[var(--accent-soft)]/80 px-3.5 py-3 sm:rounded-none sm:border-l sm:bg-[var(--surface-card)] sm:pb-def ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "!border-[var(--pb-ok)]" : ""}`}
+                                >
                                   <div className="flex items-start justify-between gap-2">
-                                    <div className="min-w-0 flex-1 text-[14px] leading-[1.7] text-[var(--ink-primary)]">
-                                      {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, true, false)}
+                                    <div className="min-w-0 flex-1 space-y-1">
+                                      <p className="text-[13px] font-extrabold text-[var(--accent-ink)] sm:hidden">
+                                        {head.replace(/\s*(কাকে বলে|কী)\s*$/, "")}
+                                      </p>
+                                      <div className="text-[14.5px] sm:text-[14px] leading-[1.72] text-[var(--ink-primary)]">
+                                        {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, true, false)}
+                                      </div>
                                     </div>
                                     <div className="flex shrink-0 items-center gap-0.5">
-                                      <button type="button" onClick={() => handleSpeak(lineKey, cleanSpeakText)} aria-label="শুনো" className="inline-flex h-6 w-6 items-center justify-center rounded-md text-[var(--pb-teal)] hover:bg-[var(--pb-wash)]">
+                                      <button type="button" onClick={() => handleSpeak(lineKey, cleanSpeakText)} aria-label="শুনো" className="inline-flex h-7 w-7 items-center justify-center rounded-full text-[var(--accent)] hover:bg-black/5">
                                         {isSpk ? <VolumeX className="h-3.5 w-3.5" aria-hidden="true" /> : <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />}
                                       </button>
-                                      <button type="button" onClick={() => toggleMasteredLine(lineKey)} aria-label="বুঝেছি" aria-pressed={done} className={`inline-flex h-6 w-6 items-center justify-center rounded-md transition ${done ? "bg-[var(--pb-ok)] text-white" : "text-[var(--ink-secondary)] opacity-45 hover:opacity-100"}`}>
+                                      <button type="button" onClick={() => toggleMasteredLine(lineKey)} aria-label="বুঝেছি" aria-pressed={done} className={`inline-flex h-7 w-7 items-center justify-center rounded-full transition ${done ? "bg-[var(--pb-ok)] text-white" : "text-[var(--ink-secondary)] opacity-55 hover:opacity-100"}`}>
                                         <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
                                       </button>
                                     </div>
@@ -1168,7 +1253,7 @@ export function GuidePanel({
                                 ? "text-[#1f4e8c] dark:text-sky-300"
                                 : kind === "formula"
                                 ? "text-[#a86b00] dark:text-amber-300"
-                                : "text-[var(--subj-hot,var(--accent-ink))]";
+                                : "text-[var(--accent-ink)] sm:text-[var(--subj-hot,var(--accent-ink))]";
                             const KindIcon =
                               kind === "err"
                                 ? AlertTriangle
@@ -1179,35 +1264,47 @@ export function GuidePanel({
                                 : kind === "formula"
                                 ? Sigma
                                 : null;
+                            const stripePalette = ["border-l-[var(--accent)]", "border-l-[var(--pb-blue)]", "border-l-[var(--pb-amber)]"];
+                            const mobileVariantClass =
+                              kind === "err"
+                                ? "rounded-r-2xl border-l-4 border-[var(--pb-red)] bg-[var(--danger-bg)] px-3.5 py-2.5"
+                                : kind === "tip"
+                                ? "rounded-r-2xl border-l-4 border-[var(--accent)] bg-[var(--accent-soft)] px-3.5 py-2.5"
+                                : kind === "worked" || kind === "formula"
+                                ? "rounded-2xl bg-[#edf4fc] px-3.5 py-3 dark:bg-[#142336]"
+                                : flowVariant === "story-open"
+                                ? "py-3.5 first:pt-1 bg-transparent"
+                                : flowVariant === "accent-notes"
+                                ? `border-l-[3px] ${stripePalette[pi % stripePalette.length]} pl-3.5 py-0.5 bg-transparent`
+                                : "rounded-2xl bg-[var(--surface-card)] px-4 py-3.5";
                             return (
                               <article
                                 key={`${si}-${pi}`}
-                                className={`pb-concept-card ${kindClass} flex flex-col gap-2 ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "is-done" : ""}`}
+                                className={`${mobileVariantClass} sm:pb-concept-card ${kind ? `sm:${kindClass}` : ""} flex flex-col gap-1.5 sm:gap-2 ${isWide ? "md:col-span-2 xl:col-span-3" : ""} ${done ? "sm:is-done opacity-90" : ""}`}
                               >
                                 <div className="flex items-start justify-between gap-2">
                                   <div className="flex items-center gap-2 min-w-0">
                                     {KindIcon ? (
-                                      <span className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white/80 shadow-xs ring-1 ring-black/5 dark:bg-black/25 ${kindTitleColor}`}>
-                                        <KindIcon className="h-3.5 w-3.5" aria-hidden="true" />
-                                      </span>
+                                      <KindIcon className={`h-4 w-4 shrink-0 ${kindTitleColor}`} aria-hidden="true" />
                                     ) : (
-                                      <span className="inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-md bg-[var(--subj-pale,var(--surface-subtle))] px-1 text-[10.5px] font-bold text-[var(--subj-hot,var(--accent-ink))] tabular-nums">
-                                        {String(pi + 1).padStart(2, "0")}
-                                      </span>
+                                      <span
+                                        className="inline-block h-2 w-2 shrink-0 rounded-full bg-[var(--accent)] sm:h-2 sm:w-2"
+                                        aria-hidden="true"
+                                      />
                                     )}
                                     {head && (
-                                      <h5 className={`font-display text-[14.5px] font-extrabold leading-snug ${kindTitleColor}`}>
+                                      <h5 className={`font-display text-[15.5px] sm:text-[14.5px] font-extrabold leading-snug ${kindTitleColor}`}>
                                         {head}
                                       </h5>
                                     )}
                                   </div>
-                                  <div className="flex shrink-0 items-center gap-1">
+                                  <div className="flex shrink-0 items-center gap-0.5">
                                     <button
                                       type="button"
                                       onClick={() => handleSpeak(lineKey, cleanSpeakText)}
                                       aria-label="শুনো"
                                       title="শুনো"
-                                      className="inline-flex h-6 w-6 items-center justify-center rounded-md text-[var(--subj-hot,var(--accent))] hover:bg-[var(--subj-pale,var(--surface-subtle))]"
+                                      className="inline-flex h-7 w-7 items-center justify-center rounded-full text-[var(--accent)] hover:bg-black/5"
                                     >
                                       {isSpk ? (
                                         <VolumeX className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1221,17 +1318,17 @@ export function GuidePanel({
                                       aria-label={done ? "বুঝেছি বাতিল" : "বুঝেছি মার্ক করো"}
                                       title={done ? "বুঝেছি" : "বুঝেছি মার্ক করো"}
                                       aria-pressed={done}
-                                      className={`inline-flex h-6 w-6 items-center justify-center rounded-md transition ${
+                                      className={`inline-flex h-7 w-7 items-center justify-center rounded-full transition ${
                                         done
-                                          ? "bg-emerald-600 text-white"
-                                          : "text-[var(--ink-secondary)] opacity-45 hover:opacity-100 hover:bg-[var(--surface-subtle)]"
+                                          ? "bg-[var(--pb-ok)] text-white"
+                                          : "text-[var(--ink-secondary)] opacity-50 hover:opacity-100 hover:bg-black/5"
                                       }`}
                                     >
                                       <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
                                     </button>
                                   </div>
                                 </div>
-                                <div className="max-w-[78ch] text-[14.5px] leading-[1.72] text-[var(--ink-primary)]">
+                                <div className="max-w-[78ch] text-[15px] sm:text-[14.5px] leading-[1.76] sm:leading-[1.72] text-[var(--ink-primary)] pl-4 sm:pl-0">
                                   {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, false, false)}
                                 </div>
                               </article>
@@ -1239,7 +1336,8 @@ export function GuidePanel({
                           })}
                         </div>
                       </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 </>
               );
@@ -1249,7 +1347,7 @@ export function GuidePanel({
 
           {/* Band B: High-Contrast Dark Interactive Lab Band (.rethink-band-sun) */}
           {darkBandVisual && (
-            <section id="sec-lab2" className="rethink-band-sun px-2 py-3.5 sm:px-6 sm:py-6">
+            <section id="sec-lab2" className="rethink-band-sun px-4 py-4 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-3.5">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <div>
@@ -1275,7 +1373,7 @@ export function GuidePanel({
 
           {/* Band C: Side-by-Side Comparison Tables */}
           {curatedChapter.comparisons && curatedChapter.comparisons.length > 0 && (
-            <section id="sec-cmp" className="rethink-band-pale px-2 py-3.5 sm:px-6 sm:py-6">
+            <section id="sec-cmp" className="rethink-band-pale px-4 py-4 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-5">
               {curatedChapter.comparisons.map((tbl) => (
                 <div key={tbl.id} className="space-y-3">
@@ -1324,7 +1422,7 @@ export function GuidePanel({
 
           {/* Band D: Formulas (KaTeX) */}
           {curatedChapter.formulas.length > 0 && (
-            <section id="sec-formulas" className="px-2 py-3.5 sm:px-6 sm:py-6 space-y-3">
+            <section id="sec-formulas" className="px-4 py-4 sm:px-6 sm:py-6 space-y-3">
               <h3 className="font-display text-2xl font-extrabold text-[var(--ink-primary)]">
                 প্রয়োজনীয় সূত্র ও হিসাব
               </h3>
@@ -1347,7 +1445,7 @@ export function GuidePanel({
                     <button
                       type="button"
                       onClick={() => onJumpToPage(f.pdf_page)}
-                      className="text-[10.5px] font-semibold text-[#c2372a] hover:underline tabular-nums dark:text-rose-300"
+                      className="text-[11px] font-semibold text-[#c2372a] hover:underline tabular-nums dark:text-rose-300"
                     >
                       বই: পৃ. {f.pdf_page}
                     </button>
@@ -1359,7 +1457,7 @@ export function GuidePanel({
 
           {/* Band E: Vocabulary Glossary Cards */}
           {curatedChapter.vocab && curatedChapter.vocab.length > 0 && (
-            <section id="sec-vocab" className="px-2 py-3.5 sm:px-6 sm:py-6">
+            <section id="sec-vocab" className="px-4 py-4 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-4">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="font-display text-2xl sm:text-3xl font-extrabold text-[var(--ink-primary)]">
@@ -1412,7 +1510,7 @@ export function GuidePanel({
           )}
 
           {/* Band F: INSTANT-FEEDBACK QUIZ (Exact reThinkScience `#quiz` Pattern!) */}
-          <section id="sec-quiz" className="rethink-band-pale px-2 py-3.5 sm:px-6 sm:py-6">
+          <section id="sec-quiz" className="rethink-band-pale px-4 py-4 sm:px-6 sm:py-6">
             <div className="rethink-inner space-y-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <div>
@@ -1551,7 +1649,7 @@ export function GuidePanel({
                         }`}
                       >
                         <strong className={picked === mcq.answer_index ? "text-emerald-700 dark:text-emerald-300" : "text-rose-700 dark:text-rose-300"}>
-                          {picked === mcq.answer_index ? "✓ সঠিক উত্তর! " : "✗ ভুল হয়েছে — সঠিক উত্তর " + BN_LABELS[mcq.answer_index] + ". "}
+                          {picked === mcq.answer_index ? "সঠিক উত্তর: " : "ভুল হয়েছে — সঠিক উত্তর " + BN_LABELS[mcq.answer_index] + ": "}
                         </strong>
                         {renderRichInline(mcq.explanation_bn, { isMath: themeKey === "math" })}{" "}
                         <button
@@ -1572,7 +1670,7 @@ export function GuidePanel({
 
           {/* Band F2: Interactive Click-to-Fill Fill-in-the-Blanks (শূন্যস্থান পূরণ) */}
           {curatedChapter.fill_blanks && curatedChapter.fill_blanks.length > 0 && (
-            <section id="sec-blanks" className="px-2 py-3.5 sm:px-6 sm:py-6">
+            <section id="sec-blanks" className="px-4 py-4 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-4">
               {curatedChapter.fill_blanks.map((grp) => {
                 const answered = grp.items.filter((it) => blankPicks[it.id]).length;
@@ -1676,8 +1774,8 @@ export function GuidePanel({
                               {parts[1]}
                             </p>
                             {chosen && (
-                              <span className="text-xs font-bold shrink-0">
-                                {isOk ? "✅ সঠিক!" : `❌ সঠিক উত্তর: ${it.answer_bn}`}
+                              <span className={`text-xs font-bold shrink-0 ${isOk ? "text-emerald-700 dark:text-emerald-300" : "text-rose-700 dark:text-rose-300"}`}>
+                                {isOk ? "সঠিক" : `সঠিক উত্তর: ${it.answer_bn}`}
                               </span>
                             )}
                           </div>
@@ -1695,7 +1793,7 @@ export function GuidePanel({
           {(curatedChapter.cqs.length > 0 ||
             (curatedChapter.short_questions?.length ?? 0) > 0 ||
             (curatedChapter.broad_questions?.length ?? 0) > 0) && (
-            <section id="sec-cq" className="px-2 py-3.5 sm:px-6 sm:py-6">
+            <section id="sec-cq" className="px-4 py-4 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-6">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
@@ -1912,7 +2010,7 @@ export function GuidePanel({
                                     <span className={`rounded-full px-2.5 py-0.5 ${cqMarkTone(sq.marks)}`}>
                                       ({sq.label}) • {sq.marks} নম্বর
                                     </span>
-                                    <span className="rounded-full bg-[var(--surface-card)] px-2 py-0.5 text-[10.5px] font-semibold text-[var(--ink-secondary)] border border-[var(--border-hairline)]">
+                                    <span className="rounded-full bg-[var(--surface-card)] px-2 py-0.5 text-[11px] font-semibold text-[var(--ink-secondary)] border border-[var(--border-hairline)]">
                                       {cqLabelName(sq.label)}
                                     </span>
                                   </span>
@@ -2105,7 +2203,7 @@ export function GuidePanel({
             <span className="tabular-nums">
               দেখা হয়েছে: {flippedCardIds.filter((id) => flashcards.some((f) => f.id === id)).length} / {flashcards.length} টি কার্ড
             </span>
-            <span className="opacity-75">🔊 আইকনে চাপলে পরিষ্কার বাংলায় উচ্চারণ শুনবে!</span>
+            <span className="opacity-75">শুনো বাটনে চাপলে পরিষ্কার বাংলায় উচ্চারণ শুনবে।</span>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {flashcards.map((fc) => (

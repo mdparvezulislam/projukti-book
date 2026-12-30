@@ -1,0 +1,2926 @@
+{
+ "url": "http://127.0.0.1:4173/",
+ "at": "2026-12-30T17:21:02.898Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    0.74
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 900,
+     "screens": 1,
+     "words": 2100,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 226,
+     "sections": 12,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "words": 4,
+     "chars": 24,
+     "lines": 1,
+     "size": 29,
+     "vw": 2,
+     "font": "Hind Siliguri",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.35,
+     "top": 131,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "words": 4,
+     "lines": 1,
+     "size": 28.7,
+     "font": "Hind Siliguri"
+    },
+    "headings": [
+     {
+      "text": "জীবের আবাসস্থল ও অভিযোজন",
+      "words": 4,
+      "chars": 24,
+      "lines": 1,
+      "size": 28.7,
+      "vw": 2,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.49,
+      "top": 131,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "মূল ধারণা ও পাঠ বিশ্লেষণ",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 2,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 672,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "বাংলাদেশের বন, সমতল, নদী ও সুন্দরবন (ট্যাপ করে দেখো!)",
+      "words": 9,
+      "chars": 53,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 2,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 2644,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "গুরুত্বপূর্ণ শব্দার্থ ও পরিভাষা (14টি)",
+      "words": 5,
+      "chars": 38,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 2,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 4120,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "নিজেকে যাচাই করো",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 2,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.23,
+      "top": 5077,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "অনুশীলনী ২: শূন্যস্থান পূরণ (হুবহু পাঠ্যবই + অতিরিক্ত অনুশীলন)",
+      "words": 9,
+      "chars": 62,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 2,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.5,
+      "top": 6733,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "সংক্ষিপ্ত, ৫-নম্বর বড় ও সৃজনশীল প্রশ্নোত্তর",
+      "words": 6,
+      "chars": 44,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 2,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 7373,
+      "tag": "h3",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 6,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Noto Sans Bengali",
+       "share": 0.92,
+       "mono": false
+      },
+      {
+       "family": "Hind Siliguri",
+       "share": 0.08,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      23,
+      29
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Noto Sans Bengali",
+      "size": 14.5,
+      "leading": 1.72,
+      "weight": 400,
+      "tracking": 0.004,
+      "contrast": 14.1
+     },
+     "measureChars": 73,
+     "max": {
+      "size": 29.1,
+      "vw": 2,
+      "font": "Hind Siliguri",
+      "text": "মূল ধারণা ও পাঠ বিশ্লেষণ"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.05,
+     "smallText": 55
+    },
+    "eyebrows": [
+     {
+      "text": "ব্যবহার",
+      "above": "গুরুত্বপূর্ণ শব্দার্থ ও পরিভাষা (14টি)",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14.5,
+      "top": 4038
+     }
+    ],
+    "numbered": [
+     {
+      "text": "02",
+      "size": 11,
+      "top": 827
+     },
+     {
+      "text": "03",
+      "size": 11,
+      "top": 827
+     },
+     {
+      "text": "04",
+      "size": 11,
+      "top": 984
+     },
+     {
+      "text": "05",
+      "size": 11,
+      "top": 984
+     },
+     {
+      "text": "06",
+      "size": 11,
+      "top": 984
+     },
+     {
+      "text": "07",
+      "size": 11,
+      "top": 1167
+     },
+     {
+      "text": "08",
+      "size": 11,
+      "top": 1167
+     },
+     {
+      "text": "09",
+      "size": 11,
+      "top": 1167
+     },
+     {
+      "text": "01",
+      "size": 11,
+      "top": 1374
+     },
+     {
+      "text": "02",
+      "size": 11,
+      "top": 1374
+     },
+     {
+      "text": "03",
+      "size": 11,
+      "top": 1374
+     },
+     {
+      "text": "04",
+      "size": 11,
+      "top": 1531
+     }
+    ],
+    "color": {
+     "bodyBg": "#fbf6ea",
+     "bodyBgHsl": {
+      "h": 42,
+      "s": 0.68,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#fbf6ea",
+       "top": 0,
+       "hsl": {
+        "h": 42,
+        "s": 0.68,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#1d2a44",
+       "top": 2621,
+       "hsl": {
+        "h": 220,
+        "s": 0.4,
+        "l": 0.19
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2718,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f3ecd9",
+       "top": 3425,
+       "hsl": {
+        "h": 44,
+        "s": 0.52,
+        "l": 0.9
+       }
+      },
+      {
+       "color": "#fffdf7",
+       "top": 3496,
+       "hsl": {
+        "h": 45,
+        "s": 1,
+        "l": 0.98
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1d2a44",
+       "share": 0.81
+      },
+      {
+       "color": "#0f7a6c",
+       "share": 0.06
+      },
+      {
+       "color": "#47546e",
+       "share": 0.05
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.02
+      },
+      {
+       "color": "#14223d",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f3ecd9",
+      "hsl": {
+       "h": 44,
+       "s": 0.52,
+       "l": 0.9
+      },
+      "fg": "#1d2a44"
+     },
+     "lowContrast": [
+      {
+       "text": "ফ্ল্যাশকার্ডে অনুশীলন করো →",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 11.6,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "আবাসস্থল",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "অভিযোজন",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "বায়ুকুঠুরি",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "বায়ুথলি (পটকা)",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "শ্বাসমূল (Pneumatophore)",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 76,
+     "inHero": 5,
+     "radius": 13,
+     "height": 51,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "সূচিপত্র",
+      "জীবের আবাসস্থল 7",
+      "0/13",
+      "বই গাইড",
+      "পুরো পাঠ শুনো"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 2,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "p.pb-stamp.hidden → rgb(255, 253, 247) 0px 0px 0px 4px, rgb(205, 191, 159) 0px 0px 0px 5px",
+      "div.rounded-2xl.bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 48,
+     "hairlineSamples": [
+      "header.safe-top.flex 1440px",
+      "nav.no-mobile-scrollbar.sticky 1179px",
+      "section.px-4.py-3.5 1179px",
+      "section#sec-concept.px-4.py-4 1179px",
+      "article.pb-concept-card.flex 370px"
+     ],
+     "outlinedBoxes": 50,
+     "dashed": 6,
+     "blurred": 0,
+     "roundedBoxes": 60,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2621
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 406
+      },
+      {
+       "count": 9,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 820
+      },
+      {
+       "count": 5,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 1356
+      },
+      {
+       "count": 7,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 1732
+      },
+      {
+       "count": 5,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 2268
+      },
+      {
+       "count": 14,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 4177
+      },
+      {
+       "count": 12,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 5155
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 52,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "hind siliguri",
+     "noto sans bengali",
+     "anek bangla"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 900,
+    "margins": {
+     "left": 17,
+     "right": 32
+    },
+    "sections": [
+     {
+      "sel": "header.rethink-hero.px-4",
+      "tag": "header",
+      "top": 101,
+      "height": 193,
+      "words": 29,
+      "media": 0,
+      "middle": 246,
+      "heading": {
+       "text": "জীবের আবাসস্থল ও অভিযোজন",
+       "size": 29,
+       "tag": "h1"
+      },
+      "left": 280,
+      "right": 32,
+      "textLeft": 297,
+      "textRight": 80,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.px-4.py-3.5",
+      "tag": "section",
+      "top": 343,
+      "height": 306,
+      "words": 56,
+      "media": 4,
+      "middle": 8,
+      "heading": {
+       "text": "নিজে করো:",
+       "size": 14,
+       "tag": "h2"
+      },
+      "left": 293,
+      "right": 49,
+      "textLeft": 293,
+      "textRight": 137,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-concept.px-4.py-4",
+      "tag": "section",
+      "top": 649,
+      "height": 1971,
+      "words": 96,
+      "media": 0,
+      "middle": 70,
+      "heading": {
+       "text": "মূল ধারণা ও পাঠ বিশ্লেষণ",
+       "size": 29,
+       "tag": "h3"
+      },
+      "left": 276,
+      "right": 32,
+      "textLeft": 276,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-lab2.rethink-band-sun.px-4",
+      "tag": "section",
+      "top": 2621,
+      "height": 805,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 276,
+      "right": 32,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-cmp.rethink-band-pale.px-4",
+      "tag": "section",
+      "top": 3425,
+      "height": 671,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 1360,
+      "right": 32,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-vocab.px-4.py-4",
+      "tag": "section",
+      "top": 4097,
+      "height": 957,
+      "words": 0,
+      "media": 0,
+      "middle": 264,
+      "heading": null,
+      "left": 292,
+      "right": 32,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-quiz.rethink-band-pale.px-4",
+      "tag": "section",
+      "top": 5054,
+      "height": 1656,
+      "words": 0,
+      "media": 0,
+      "middle": 56,
+      "heading": null,
+      "left": 296,
+      "right": 52,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-blanks.px-4.py-4",
+      "tag": "section",
+      "top": 6710,
+      "height": 640,
+      "words": 0,
+      "media": 0,
+      "middle": 8,
+      "heading": null,
+      "left": 290,
+      "right": 500,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-cq.px-4.py-4",
+      "tag": "section",
+      "top": 7350,
+      "height": 1480,
+      "words": 0,
+      "media": 0,
+      "middle": 340,
+      "heading": null,
+      "left": 296,
+      "right": 32,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-notes.rethink-band-pale.p-5",
+      "tag": "section",
+      "top": 8829,
+      "height": 223,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 280,
+      "right": 36,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "জীবের আবাসস্থল ও অভিযোজন",
+      "size": 29,
+      "top": 131,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 276,
+      "n": 1
+     },
+     {
+      "x": 361,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 2,
+    "bodySize": 15,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.08,
+    "voidBox": {
+     "x": 900,
+     "y": 180,
+     "w": 540,
+     "h": 180
+    }
+   },
+   "app": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "dark": false,
+    "ground": "#fbf6ea",
+    "sidebar": null,
+    "topbar": {
+     "h": 52
+    },
+    "canvas": {
+     "left": 31,
+     "right": 32
+    },
+    "hero": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "words": 4,
+     "chars": 24,
+     "lines": 1,
+     "size": 29,
+     "vw": 2,
+     "font": "Hind Siliguri",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.35,
+     "top": 131,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 1,
+    "layout": {
+     "panels": 2,
+     "firstScreen": 2,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 84,
+     "radii": [
+      [
+       12,
+       52
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       16,
+       2
+      ]
+     ],
+     "heavyBorders": 77,
+     "borderSamples": [
+      "#cdbf9f on #fffdf7 (1.79:1)",
+      "#1b2e40 on #fbf6ea (12.88:1)",
+      "#1b2e40 on #fffdf7 (13.66:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 2,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 4,
+     "hues": 2,
+     "samples": [
+      {
+       "hue": 44,
+       "size": 31,
+       "radius": "7.75px"
+      },
+      {
+       "hue": 44,
+       "size": 31,
+       "radius": "7.75px"
+      },
+      {
+       "hue": 44,
+       "size": 31,
+       "radius": "7.75px"
+      },
+      {
+       "hue": 45,
+       "size": 31,
+       "radius": "7.75px"
+      }
+     ]
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 41,
+     "tabularShare": 1,
+     "kpiMax": 13.175
+    },
+    "rows": {
+     "count": 9,
+     "median": 48
+    },
+    "chartHues": 7,
+    "placeholders": [],
+    "type": {
+     "under13": 0.32,
+     "tiny": 175,
+     "tinySamples": [
+      "অধ্যায় 10px",
+      "Esc 10px",
+      "জীববিজ্ঞান (নবম–দশম শ্রে 10px",
+      "কোষ বিভাজন 10px"
+     ],
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      23,
+      29
+     ]
+    },
+    "title": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "size": 29,
+     "top": 131
+    },
+    "colourShare": 0.045
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    0.66
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 1024,
+     "screens": 1,
+     "words": 2041,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 226,
+     "sections": 12,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "words": 4,
+     "chars": 24,
+     "lines": 2,
+     "size": 29,
+     "vw": 3.7,
+     "font": "Hind Siliguri",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.35,
+     "top": 116,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "words": 4,
+     "lines": 2,
+     "size": 28.7,
+     "font": "Hind Siliguri"
+    },
+    "headings": [
+     {
+      "text": "জীবের আবাসস্থল ও অভিযোজন",
+      "words": 4,
+      "chars": 24,
+      "lines": 2,
+      "size": 28.7,
+      "vw": 3.7,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 116,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "মূল ধারণা ও পাঠ বিশ্লেষণ",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 3.8,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 729,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "বাংলাদেশের বন, সমতল, নদী ও সুন্দরবন (ট্যাপ করে দেখো!)",
+      "words": 9,
+      "chars": 53,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 3.8,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 3463,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "গুরুত্বপূর্ণ শব্দার্থ ও পরিভাষা (14টি)",
+      "words": 5,
+      "chars": 38,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 3.8,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.5,
+      "top": 4983,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "নিজেকে যাচাই করো",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 3.8,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 6262,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "অনুশীলনী ২: শূন্যস্থান পূরণ (হুবহু পাঠ্যবই + অতিরিক্ত অনুশীলন)",
+      "words": 9,
+      "chars": 62,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 3.8,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 9393,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "সংক্ষিপ্ত, ৫-নম্বর বড় ও সৃজনশীল প্রশ্নোত্তর",
+      "words": 6,
+      "chars": 44,
+      "lines": 1,
+      "size": 29.1,
+      "vw": 3.8,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.6,
+      "top": 10033,
+      "tag": "h3",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 6,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Noto Sans Bengali",
+       "share": 0.92,
+       "mono": false
+      },
+      {
+       "family": "Hind Siliguri",
+       "share": 0.08,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      23,
+      29
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Noto Sans Bengali",
+      "size": 14.5,
+      "leading": 1.72,
+      "weight": 400,
+      "tracking": 0.004,
+      "contrast": 14.1
+     },
+     "measureChars": 83,
+     "max": {
+      "size": 29.1,
+      "vw": 3.8,
+      "font": "Hind Siliguri",
+      "text": "মূল ধারণা ও পাঠ বিশ্লেষণ"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.04,
+     "smallText": 44
+    },
+    "eyebrows": [
+     {
+      "text": "ব্যবহার",
+      "above": "গুরুত্বপূর্ণ শব্দার্থ ও পরিভাষা (14টি)",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14.5,
+      "top": 4902
+     }
+    ],
+    "numbered": [
+     {
+      "text": "02",
+      "size": 11,
+      "top": 883
+     },
+     {
+      "text": "03",
+      "size": 11,
+      "top": 1041
+     },
+     {
+      "text": "04",
+      "size": 11,
+      "top": 1041
+     },
+     {
+      "text": "05",
+      "size": 11,
+      "top": 1198
+     },
+     {
+      "text": "06",
+      "size": 11,
+      "top": 1198
+     },
+     {
+      "text": "07",
+      "size": 11,
+      "top": 1381
+     },
+     {
+      "text": "08",
+      "size": 11,
+      "top": 1381
+     },
+     {
+      "text": "09",
+      "size": 11,
+      "top": 1538
+     },
+     {
+      "text": "01",
+      "size": 11,
+      "top": 1720
+     },
+     {
+      "text": "02",
+      "size": 11,
+      "top": 1720
+     },
+     {
+      "text": "03",
+      "size": 11,
+      "top": 1878
+     },
+     {
+      "text": "04",
+      "size": 11,
+      "top": 1878
+     }
+    ],
+    "color": {
+     "bodyBg": "#fbf6ea",
+     "bodyBgHsl": {
+      "h": 42,
+      "s": 0.68,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#fbf6ea",
+       "top": 0,
+       "hsl": {
+        "h": 42,
+        "s": 0.68,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#1d2a44",
+       "top": 3440,
+       "hsl": {
+        "h": 220,
+        "s": 0.4,
+        "l": 0.19
+       }
+      },
+      {
+       "color": "#f3ecd9",
+       "top": 4124,
+       "hsl": {
+        "h": 44,
+        "s": 0.52,
+        "l": 0.9
+       }
+      },
+      {
+       "color": "#fffdf7",
+       "top": 4194,
+       "hsl": {
+        "h": 45,
+        "s": 1,
+        "l": 0.98
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1d2a44",
+       "share": 0.81
+      },
+      {
+       "color": "#0f7a6c",
+       "share": 0.06
+      },
+      {
+       "color": "#47546e",
+       "share": 0.05
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.02
+      },
+      {
+       "color": "#14223d",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f3ecd9",
+      "hsl": {
+       "h": 44,
+       "s": 0.52,
+       "l": 0.9
+      },
+      "fg": "#1d2a44"
+     },
+     "lowContrast": [
+      {
+       "text": "ফ্ল্যাশকার্ডে অনুশীলন করো →",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 11.6,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "আবাসস্থল",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "অভিযোজন",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "বায়ুকুঠুরি",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "বায়ুথলি (পটকা)",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      },
+      {
+       "text": "শ্বাসমূল (Pneumatophore)",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 15,
+       "fg": "#0f7a6c",
+       "bg": "#f3ecd9"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 74,
+     "inHero": 3,
+     "radius": 13,
+     "height": 51,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "0/13",
+      "বই গাইড",
+      "পুরো পাঠ শুনো"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 2,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "p.pb-stamp.hidden → rgb(255, 253, 247) 0px 0px 0px 4px, rgb(205, 191, 159) 0px 0px 0px 5px",
+      "div.rounded-2xl.bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 49,
+     "hairlineSamples": [
+      "header.safe-top.flex 768px",
+      "nav.no-mobile-scrollbar.sticky 768px",
+      "section.px-4.py-3.5 768px",
+      "section#sec-concept.px-4.py-4 768px",
+      "article.pb-concept-card.flex 355px"
+     ],
+     "outlinedBoxes": 59,
+     "dashed": 6,
+     "blurred": 0,
+     "roundedBoxes": 69,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 445
+      },
+      {
+       "count": 9,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 877
+      },
+      {
+       "count": 5,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 1703
+      },
+      {
+       "count": 7,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 2211
+      },
+      {
+       "count": 5,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 2905
+      },
+      {
+       "count": 14,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 5041
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 52,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "hind siliguri",
+     "noto sans bengali",
+     "anek bangla"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 1024,
+    "margins": {
+     "left": 23,
+     "right": 23
+    },
+    "sections": [
+     {
+      "sel": "header.rethink-hero.px-4",
+      "tag": "header",
+      "top": 93,
+      "height": 241,
+      "words": 29,
+      "media": 0,
+      "middle": 28,
+      "heading": {
+       "text": "জীবের আবাসস্থল ও অভিযোজন",
+       "size": 29,
+       "tag": "h1"
+      },
+      "left": 27,
+      "right": 23,
+      "textLeft": 44,
+      "textRight": 71,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.px-4.py-3.5",
+      "tag": "section",
+      "top": 382,
+      "height": 324,
+      "words": 56,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "নিজে করো:",
+       "size": 14,
+       "tag": "h2"
+      },
+      "left": 41,
+      "right": 41,
+      "textLeft": 41,
+      "textRight": 71,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-concept.px-4.py-4",
+      "tag": "section",
+      "top": 706,
+      "height": 2734,
+      "words": 69,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "মূল ধারণা ও পাঠ বিশ্লেষণ",
+       "size": 29,
+       "tag": "h3"
+      },
+      "left": 23,
+      "right": 23,
+      "textLeft": 23,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-lab2.rethink-band-sun.px-4",
+      "tag": "section",
+      "top": 3440,
+      "height": 684,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 23,
+      "right": 35,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-cmp.rethink-band-pale.px-4",
+      "tag": "section",
+      "top": 4124,
+      "height": 836,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 696,
+      "right": 23,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-vocab.px-4.py-4",
+      "tag": "section",
+      "top": 4960,
+      "height": 1279,
+      "words": 0,
+      "media": 0,
+      "middle": 249,
+      "heading": null,
+      "left": 40,
+      "right": 23,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-quiz.rethink-band-pale.px-4",
+      "tag": "section",
+      "top": 6239,
+      "height": 3131,
+      "words": 0,
+      "media": 0,
+      "middle": 8,
+      "heading": null,
+      "left": 44,
+      "right": 44,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-blanks.px-4.py-4",
+      "tag": "section",
+      "top": 9370,
+      "height": 640,
+      "words": 0,
+      "media": 0,
+      "middle": 8,
+      "heading": null,
+      "left": 38,
+      "right": 81,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-cq.px-4.py-4",
+      "tag": "section",
+      "top": 10010,
+      "height": 1791,
+      "words": 0,
+      "media": 0,
+      "middle": 187,
+      "heading": null,
+      "left": 44,
+      "right": 23,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-notes.rethink-band-pale.p-5",
+      "tag": "section",
+      "top": 11800,
+      "height": 223,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 27,
+      "right": 27,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "জীবের আবাসস্থল ও অভিযোজন",
+      "size": 29,
+      "top": 116,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 23,
+      "n": 1
+     },
+     {
+      "x": 109,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 2,
+    "bodySize": 14,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "dark": false,
+    "ground": "#fbf6ea",
+    "sidebar": null,
+    "topbar": {
+     "h": 52
+    },
+    "canvas": {
+     "left": 23,
+     "right": 24
+    },
+    "hero": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "words": 4,
+     "chars": 24,
+     "lines": 2,
+     "size": 29,
+     "vw": 3.7,
+     "font": "Hind Siliguri",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.35,
+     "top": 116,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 1,
+    "layout": {
+     "panels": 69,
+     "firstScreen": 3,
+     "ragged": [],
+     "voids": [
+      {
+       "gap": 54,
+       "at": 3165,
+       "panel": "04"
+      }
+     ]
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 79,
+     "radii": [
+      [
+       12,
+       51
+      ],
+      [
+       0,
+       26
+      ],
+      [
+       16,
+       2
+      ]
+     ],
+     "heavyBorders": 75,
+     "borderSamples": [
+      "#1b2e40 on #fffdf7 (13.66:1)",
+      "#15803d on #dcfce7 (4.57:1)",
+      "#1b2e40 on #fffdf7 (13.66:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 2,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 5,
+     "hues": 2,
+     "samples": [
+      {
+       "hue": 44,
+       "size": 31,
+       "radius": "7.75px"
+      },
+      {
+       "hue": 44,
+       "size": 31,
+       "radius": "7.75px"
+      },
+      {
+       "hue": 44,
+       "size": 31,
+       "radius": "7.75px"
+      },
+      {
+       "hue": 44,
+       "size": 31,
+       "radius": "7.75px"
+      }
+     ]
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 29,
+     "tabularShare": 1,
+     "kpiMax": 13.175
+    },
+    "rows": {
+     "count": 9,
+     "median": 71
+    },
+    "chartHues": 7,
+    "placeholders": [],
+    "type": {
+     "under13": 0.32,
+     "tiny": 175,
+     "tinySamples": [
+      "অধ্যায় 10px",
+      "Esc 10px",
+      "জীববিজ্ঞান (নবম–দশম শ্রে 10px",
+      "কোষ বিভাজন 10px"
+     ],
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      23,
+      29
+     ]
+    },
+    "title": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "size": 29,
+     "top": 116
+    },
+    "colourShare": 0.048
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    0.86
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 844,
+     "screens": 1,
+     "words": 2014,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 226,
+     "sections": 12,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 3,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "words": 4,
+     "chars": 24,
+     "lines": 1,
+     "size": 20,
+     "vw": 5.2,
+     "font": "Hind Siliguri",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.35,
+     "top": 115,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "words": 4,
+     "lines": 1,
+     "size": 20.5,
+     "font": "Hind Siliguri"
+    },
+    "headings": [
+     {
+      "text": "মূল ধারণা ও পাঠ বিশ্লেষণ",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 23.3,
+      "vw": 6,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.8,
+      "top": 830,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "বাংলাদেশের বন, সমতল, নদী ও সুন্দরবন (ট্যাপ করে দেখো!)",
+      "words": 9,
+      "chars": 53,
+      "lines": 2,
+      "size": 23.3,
+      "vw": 6,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5772,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "সকল আবাসস্থলের উদ্ভিদ, প্রাণী ও অভিযোজন এক নজরে",
+      "words": 8,
+      "chars": 47,
+      "lines": 2,
+      "size": 23.3,
+      "vw": 6,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6434,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "মুরগি বনাম হাঁসের পায়ের অভিযোজন (পরীক্ষা — পৃ. ১২)",
+      "words": 9,
+      "chars": 51,
+      "lines": 2,
+      "size": 23.3,
+      "vw": 6,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 7472,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "গুরুত্বপূর্ণ শব্দার্থ ও পরিভাষা (14টি)",
+      "words": 5,
+      "chars": 38,
+      "lines": 1,
+      "size": 23.3,
+      "vw": 6,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 7813,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "নিজেকে যাচাই করো",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 23.3,
+      "vw": 6,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.85,
+      "top": 10614,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "অনুশীলনী ২: শূন্যস্থান পূরণ (হুবহু পাঠ্যবই + অতিরিক্ত অনুশীলন)",
+      "words": 9,
+      "chars": 62,
+      "lines": 2,
+      "size": 23.3,
+      "vw": 6,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 15111,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "সংক্ষিপ্ত, ৫-নম্বর বড় ও সৃজনশীল প্রশ্নোত্তর",
+      "words": 6,
+      "chars": 44,
+      "lines": 2,
+      "size": 23.3,
+      "vw": 6,
+      "font": "Hind Siliguri",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 16105,
+      "tag": "h3",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 8,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Noto Sans Bengali",
+       "share": 0.92,
+       "mono": false
+      },
+      {
+       "family": "Hind Siliguri",
+       "share": 0.08,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      21,
+      23
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Noto Sans Bengali",
+      "size": 14.5,
+      "leading": 1.72,
+      "weight": 400,
+      "tracking": 0.004,
+      "contrast": 14.1
+     },
+     "measureChars": 45,
+     "max": {
+      "size": 23.3,
+      "vw": 6,
+      "font": "Hind Siliguri",
+      "text": "মূল ধারণা ও পাঠ বিশ্লেষণ"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.04,
+     "smallText": 43
+    },
+    "eyebrows": [],
+    "numbered": [
+     {
+      "text": "02",
+      "size": 11,
+      "top": 1246
+     },
+     {
+      "text": "03",
+      "size": 11,
+      "top": 1412
+     },
+     {
+      "text": "04",
+      "size": 11,
+      "top": 1578
+     },
+     {
+      "text": "05",
+      "size": 11,
+      "top": 1719
+     },
+     {
+      "text": "06",
+      "size": 11,
+      "top": 1910
+     },
+     {
+      "text": "07",
+      "size": 11,
+      "top": 2076
+     },
+     {
+      "text": "08",
+      "size": 11,
+      "top": 2242
+     },
+     {
+      "text": "09",
+      "size": 11,
+      "top": 2408
+     },
+     {
+      "text": "01",
+      "size": 11,
+      "top": 2695
+     },
+     {
+      "text": "02",
+      "size": 11,
+      "top": 2861
+     },
+     {
+      "text": "03",
+      "size": 11,
+      "top": 3027
+     },
+     {
+      "text": "04",
+      "size": 11,
+      "top": 3193
+     }
+    ],
+    "color": {
+     "bodyBg": "#fbf6ea",
+     "bodyBgHsl": {
+      "h": 42,
+      "s": 0.68,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#fbf6ea",
+       "top": 0,
+       "hsl": {
+        "h": 42,
+        "s": 0.68,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#fffdf7",
+       "top": 279,
+       "hsl": {
+        "h": 45,
+        "s": 1,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#1d2a44",
+       "top": 5757,
+       "hsl": {
+        "h": 220,
+        "s": 0.4,
+        "l": 0.19
+       }
+      },
+      {
+       "color": "#f3ecd9",
+       "top": 6418,
+       "hsl": {
+        "h": 44,
+        "s": 0.52,
+        "l": 0.9
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1d2a44",
+       "share": 0.82
+      },
+      {
+       "color": "#0f7a6c",
+       "share": 0.06
+      },
+      {
+       "color": "#47546e",
+       "share": 0.05
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.02
+      },
+      {
+       "color": "#14223d",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f3ecd9",
+      "hsl": {
+       "h": 44,
+       "s": 0.52,
+       "l": 0.9
+      },
+      "fg": "#1d2a44"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 72,
+     "inHero": 0,
+     "radius": 10,
+     "height": 49,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.rounded-2xl.bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 52,
+     "hairlineSamples": [
+      "header.safe-top.flex 390px",
+      "div.pb-sec-head.flex-wrap 359px",
+      "nav.no-mobile-scrollbar.sticky 390px",
+      "section.px-4.py-3.5 390px",
+      "div.min-w-0.border-t 313px"
+     ],
+     "outlinedBoxes": 72,
+     "dashed": 6,
+     "blurred": 0,
+     "roundedBoxes": 113,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 337
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 54,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "hind siliguri",
+     "noto sans bengali",
+     "anek bangla"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 844,
+    "margins": {
+     "left": 16,
+     "right": 19
+    },
+    "sections": [
+     {
+      "sel": "header.rethink-hero.px-4",
+      "tag": "header",
+      "top": 58,
+      "height": 151,
+      "words": 14,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "জীবের আবাসস্থল ও অভিযোজন",
+       "size": 20,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.px-4.py-3.5",
+      "tag": "section",
+      "top": 266,
+      "height": 548,
+      "words": 56,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "নিজে করো:",
+       "size": 14,
+       "tag": "h2"
+      },
+      "left": 27,
+      "right": 27,
+      "textLeft": 27,
+      "textRight": 87,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-concept.px-4.py-4",
+      "tag": "section",
+      "top": 814,
+      "height": 4943,
+      "words": 0,
+      "media": 0,
+      "middle": 6,
+      "heading": null,
+      "left": 16,
+      "right": 130,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-lab2.rethink-band-sun.px-4",
+      "tag": "section",
+      "top": 5757,
+      "height": 661,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 27,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-cmp.rethink-band-pale.px-4",
+      "tag": "section",
+      "top": 6418,
+      "height": 1379,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 326,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-vocab.px-4.py-4",
+      "tag": "section",
+      "top": 7797,
+      "height": 2802,
+      "words": 0,
+      "media": 0,
+      "middle": 151,
+      "heading": null,
+      "left": 16,
+      "right": 32,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-quiz.rethink-band-pale.px-4",
+      "tag": "section",
+      "top": 10599,
+      "height": 4496,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 32,
+      "right": 32,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-blanks.px-4.py-4",
+      "tag": "section",
+      "top": 15095,
+      "height": 994,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 30,
+      "right": 69,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-cq.px-4.py-4",
+      "tag": "section",
+      "top": 16089,
+      "height": 2139,
+      "words": 0,
+      "media": 0,
+      "middle": 108,
+      "heading": null,
+      "left": 16,
+      "right": 36,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sec-notes.rethink-band-pale.p-5",
+      "tag": "section",
+      "top": 18228,
+      "height": 220,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 19,
+      "right": 19,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "জীবের আবাসস্থল ও অভিযোজন",
+      "size": 20,
+      "top": 115,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "বিজ্ঞান",
+      "side": "left",
+      "px": 16
+     },
+     {
+      "text": "জীবের আবাসস্থল ও অভিযোজন",
+      "side": "left",
+      "px": 16
+     },
+     {
+      "text": "শূন্যস্থান",
+      "side": "right",
+      "px": 0
+     }
+    ],
+    "edges": [
+     {
+      "x": 16,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 1,
+    "bodySize": 14,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "dark": false,
+    "ground": "#fbf6ea",
+    "sidebar": null,
+    "topbar": {
+     "h": 54
+    },
+    "canvas": {
+     "left": 16,
+     "right": 0
+    },
+    "hero": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "words": 4,
+     "chars": 24,
+     "lines": 1,
+     "size": 20,
+     "vw": 5.2,
+     "font": "Hind Siliguri",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.35,
+     "top": 115,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 1,
+    "layout": {
+     "panels": 76,
+     "firstScreen": 1,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 86,
+     "radii": [
+      [
+       12,
+       83
+      ],
+      [
+       16,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "heavyBorders": 80,
+     "borderSamples": [
+      "#15803d on #dcfce7 (4.57:1)",
+      "#1b2e40 on #fffdf7 (13.66:1)",
+      "#1b2e40 on #fffdf7 (13.66:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 2,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 28,
+     "tabularShare": 1,
+     "kpiMax": 13.175
+    },
+    "rows": {
+     "count": 9,
+     "median": 119
+    },
+    "chartHues": 7,
+    "placeholders": [],
+    "type": {
+     "under13": 0.3,
+     "tiny": 174,
+     "tinySamples": [
+      "অধ্যায় 10px",
+      "জীববিজ্ঞান (নবম–দশম শ্রে 10px",
+      "কোষ বিভাজন 10px",
+      "• পৃ. 10px"
+     ],
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      23
+     ]
+    },
+    "title": {
+     "text": "জীবের আবাসস্থল ও অভিযোজন",
+     "size": 20,
+     "top": 115
+    },
+    "colourShare": 0.057
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #fbf6ea, section #fbf6ea, section #f3ecd9).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"ফ্ল্যাশকার্ডে অনুশীলন করো →\" 4.4:1 needs 4.5:1; \"আবাসস্থল\" 4.4:1 needs 4.5:1; \"অভিযোজন\" 4.4:1 needs 4.5:1; \"বায়ুকুঠুরি\" 4.4:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "heavy-borders",
+   "width": 1440,
+   "message": "77 panel borders are dark against their ground: #cdbf9f on #fffdf7 (1.79:1) | #1b2e40 on #fbf6ea (12.88:1) | #1b2e40 on #fffdf7 (13.66:1)",
+   "fix": "A panel border is a whisper: about 1.1–1.3:1 against its ground on a light screen (#e5e7eb–#ededed on white), and about 1.2–1.5:1 on a dark one (#1a1a1a on #000, #2e2e2e on #111). Darker lines turn the screen into a grid of boxes; keep the stronger line for controls.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "icon-chips",
+   "width": 1440,
+   "message": "4 icons sit in tinted squares or circles in 2 different colours.",
+   "fix": "This is the commonest tell of a generated dashboard. Drop the tinted square: a KPI is a label and a number; an icon, if it helps, is plain and in the text colour.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "rainbow-chart",
+   "width": 1440,
+   "message": "The charts use 7 different hues.",
+   "fix": "One hue for the series that matters, a neutral for the rest, and at most four series colours in total; status colours only for status.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "tiny-text",
+   "width": 1440,
+   "message": "175 text blocks under 11px: অধ্যায় 10px, Esc 10px, জীববিজ্ঞান (নবম–দশম শ্রে 10px, কোষ বিভাজন 10px.",
+   "fix": "Nothing below 11px; secondary text 12px, data 13–14px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 390,
+   "message": "1 text block(s) sit within 12px of the screen edge: \"শূন্যস্থান\" (0px from the right)",
+   "fix": "Keep text inside the page margin (16–20px). Only display type deliberately bled past the edge may touch it."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/parvez/CODE/projukti_book/.taste-skill/after2/desktop-fold.jpg",
+   "pages": [
+    "/Users/parvez/CODE/projukti_book/.taste-skill/after2/desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/parvez/CODE/projukti_book/.taste-skill/after2/tablet-fold.jpg",
+   "pages": [
+    "/Users/parvez/CODE/projukti_book/.taste-skill/after2/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/parvez/CODE/projukti_book/.taste-skill/after2/mobile-fold.jpg",
+   "pages": [
+    "/Users/parvez/CODE/projukti_book/.taste-skill/after2/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
