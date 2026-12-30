@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "generated_by": "pb-core/pbs (Rust)",
+  "generated_at": "2026-12-30T15:55:38.498232+00:00",
+  "book": {
+    "chapters": [
+      {
+        "chapter_id": "is5-ch01",
+        "chapter_number": 1,
+        "page_end": 40,
+        "page_start": 6,
+        "title_bn": "আকাইদ ও ইবাদত"
+      },
+      {
+        "chapter_id": "is5-ch02",
+        "chapter_number": 2,
+        "page_end": 58,
+        "page_start": 41,
+        "title_bn": "নবি, রাসুল ও মহানবি (স.)-এর সাহাবিগণের জীবনচরিত"
+      },
+      {
+        "chapter_id": "is5-ch03",
+        "chapter_number": 3,
+        "page_end": 70,
+        "page_start": 59,
+        "title_bn": "নৈতিক ও মানবিক গুণাবলি অর্জন"
+      },
+      {
+        "chapter_id": "is5-ch04",
+        "chapter_number": 4,
+        "page_end": 76,
+        "page_start": 71,
+        "title_bn": "ধর্মীয় সম্প্রীতি"
+      },
+      {
+        "chapter_id": "is5-ch05",
+        "chapter_number": 5,
+        "page_end": 85,
+        "page_start": 77,
+        "title_bn": "জীবজগৎ ও প্রকৃতির প্রতি ভালোবাসা"
+      }
+    ],
+    "class_label_bn": "পঞ্চম শ্রেণি",
+    "compression_profile": "balanced",
+    "edition_year": 2027,
+    "id": "nctb-islam-5-2026",
+    "is_private": false,
+    "pdf_page_count": 86,
+    "pdf_size_bytes": 0,
+    "pdf_status": "quota-exceeded-attach-local",
+    "pdf_url": "",
+    "source_drive_url": "",
+    "subject_bn": "ইসলাম শিক্ষা",
+    "title_bn": "ইসলাম শিক্ষা (পঞ্চম শ্রেণি — ২০২৭)",
+    "title_en": "Islam Education (Class 5, 2027 Edition)",
+    "visibility": "public-nctb"
+  },
+  "stats": {
+    "book_id": "nctb-islam-5-2026",
+    "chapter_count": 5,
+    "total_concepts": 58,
+    "total_mcqs": 39,
+    "total_short_q": 27,
+    "total_broad_q": 26,
+    "total_cqs": 6,
+    "pack_sha256": "sha256:0a587c0672e9ff9e9330e4f350247e507b0f340a8c7d475e7abe1b68703caaec"
+  },
+  "chapters": [
+    {
+      "chapter_id": "is5-ch01",
+      "chapter_number": 1,
+      "title_bn": "আকাইদ ও ইবাদত",
+      "file": "chapters/is5-ch01.json",
+      "content_hash": "sha256:2027a51c01f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 23,
+      "mcq_count": 12
+    },
+    {
+      "chapter_id": "is5-ch02",
+      "chapter_number": 2,
+      "title_bn": "নবি, রাসুল ও মহানবি (স.)-এর সাহাবিগণের জীবনচরিত",
+      "file": "chapters/is5-ch02.json",
+      "content_hash": "sha256:2027a51c02f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 11,
+      "mcq_count": 8
+    },
+    {
+      "chapter_id": "is5-ch03",
+      "chapter_number": 3,
+      "title_bn": "নৈতিক ও মানবিক গুণাবলি অর্জন",
+      "file": "chapters/is5-ch03.json",
+      "content_hash": "sha256:2027a51c03f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 6
+    },
+    {
+      "chapter_id": "is5-ch04",
+      "chapter_number": 4,
+      "title_bn": "ধর্মীয় সম্প্রীতি",
+      "file": "chapters/is5-ch04.json",
+      "content_hash": "sha256:2027a51c04f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 7,
+      "mcq_count": 6
+    },
+    {
+      "chapter_id": "is5-ch05",
+      "chapter_number": 5,
+      "title_bn": "জীবজগৎ ও প্রকৃতির প্রতি ভালোবাসা",
+      "file": "chapters/is5-ch05.json",
+      "content_hash": "sha256:2027a51c05f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 9,
+      "mcq_count": 7
+    }
+  ]
+}

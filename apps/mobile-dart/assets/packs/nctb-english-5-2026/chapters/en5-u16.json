@@ -15,6 +15,36 @@
         "5. We must never be selfish like the boy—we should protect trees and plant more every year."
       ],
       "prompt_bn": "Write the moral & summary of 'The Giving Tree' and explain why we must be grateful to trees (5 sentences + Bangla)."
+    },
+    {
+      "conclusion_bn": "Moral: We must be grateful and give love and care back to those who help us. — যারা আমাদের সাহায্য করে তাদের প্রতি কৃতজ্ঞ থাকতে ও ভালোবাসা ফিরিয়ে দিতে হবে।",
+      "id": "en5-u16-xb1",
+      "intro_bn": "Tree: Welcome back, my dear boy! I was waiting for you for a long time. — গাছ: ফিরে এসেছ, আমার প্রিয় ছেলে! অনেকদিন তোমার অপেক্ষা করেছি।",
+      "marks": 5,
+      "pdf_page": 91,
+      "points_bn": [
+        "1. Boy: I am old and tired now. I have no home, no money and no strength to climb. — ছেলে: আমি এখন বৃদ্ধ ও ক্লান্ত; ঘর, টাকা বা ওঠার শক্তি কিছুই নেই।",
+        "2. Tree: I am sorry. I have nothing left to give you—no apples, no branches, no trunk. I am just an old stump. — গাছ: দুঃখিত; আমার আর কিছু নেই—না আপেল, না ডাল, না কাণ্ড; আমি শুধু পুরনো গোড়া।",
+        "3. Boy: I don't need much now. I only want a quiet place to sit and rest. — ছেলে: এখন আমার বেশি কিছু দরকার নেই; শুধু বিশ্রামের জন্য একটু শান্ত জায়গা চাই।",
+        "4. Tree: Then come, sit down and rest on my stump. I am happy to help you. — গাছ: তাহলে এসো, আমার গোড়ায় বসে বিশ্রাম নাও; তোমাকে সাহায্য করতে পেরে আমি খুশি।",
+        "5. Boy: Thank you for your love. I am sorry I never gave you anything in return. — ছেলে: তোমার ভালোবাসার জন্য ধন্যবাদ; আমি দুঃখিত, কিছুই দিতে পারিনি।"
+      ],
+      "prompt_bn": "Write a dialogue between the Giving Tree and the boy when the boy comes back as an old man (5 marks)."
+    },
+    {
+      "conclusion_bn": "Please plant a tree near your home and protect it. Yours lovingly, Nabil. — বাড়ির কাছে একটি গাছ লাগাও ও তাকে রক্ষা করো।",
+      "id": "en5-u16-xb2",
+      "intro_bn": "Dhaka, 12 June 2027 | Dear Rafi, I hope you are well. Today I want to tell you about the importance of trees.",
+      "marks": 5,
+      "pdf_page": 91,
+      "points_bn": [
+        "1. Trees give us oxygen and keep the air clean, so we cannot live without them. — গাছ আমাদের অক্সিজেন দেয় ও বাতাস পরিষ্কার রাখে; গাছ ছাড়া আমরা বাঁচতে পারি না।",
+        "2. They give us fruits, wood, shade and medicines. — গাছ আমাদের ফল, কাঠ, ছায়া ও ওষুধ দেয়।",
+        "3. Trees hold the soil, stop erosion and protect us from storms and floods. — গাছ মাটি আঁকড়ে ধরে, ভূমিক্ষয় রোধ করে এবং ঝড়-বন্যা থেকে রক্ষা করে।",
+        "4. Birds and animals make their homes in trees. — পাখি ও পশুরা গাছে বাসা বাঁধে।",
+        "5. We should plant trees every year and never cut them down carelessly. — প্রতি বছর গাছ লাগানো উচিত এবং অবহেলায় গাছ কাটা উচিত নয়।"
+      ],
+      "prompt_bn": "Write a letter to your friend about the importance of trees and why we should protect them (5 marks)."
     }
   ],
   "chapter_id": "en5-u16",
@@ -79,7 +109,7 @@
       "title_bn": "All 9 WH-Words Complete Guide (3.1 — সম্পূর্ণ ছক, p.87)"
     }
   ],
-  "content_hash": "sha256:2027e5416f000000000000000000000000000000000000000000000000000000",
+  "content_hash": "sha256:2027e5fa3e516cee000000000000000000000000000000000000000000000000",
   "cqs": [
     {
       "ai_generated": true,
@@ -90,34 +120,114 @@
       "reviewed": false,
       "reviewed_by": null,
       "source_citation": {
-        "pdf_page": 91,
-        "quote_bn": "just an old stump"
+        "pdf_page": 89,
+        "quote_bn": "And the tree was happy."
       },
-      "stem_bn": "'My apples are gone, my branches are gone, my trunk is gone. I am just an old stump.' — 'Just a quiet place to sit and rest.'",
+      "stem_bn": "Read the extract: Once there was a tree and she loved a little boy. Every day the boy gathered leaves and made them into crowns. He climbed up her trunk and swung from her branches. When he was tired, he would sleep in her shade. And the tree was happy.",
       "sub_questions": [
         {
-          "answer_outline_bn": "By the end of the story, the tree was left as just an **old stump** (একটি পুরনো গাছের গোড়া).",
+          "answer_outline_bn": "The boy made **crowns** with the leaves and played as the king of the forest. — ছেলেটি পাতা দিয়ে মুকুট বানিয়ে বনের রাজার মতো খেলত।",
           "label": "ক",
           "marks": 1,
-          "prompt_bn": "What was left of the tree at the end?"
+          "prompt_bn": "What did the boy make with the leaves?"
         },
         {
-          "answer_outline_bn": "Correction of the False statement (Activity 2.1 d):\n• False: *The tree gave the boy money.*\n• **Correct:** The tree had **no money**; she gave the boy her **apples** to sell in the city for money.",
+          "answer_outline_bn": "He gathered leaves and made crowns, climbed up her trunk and swung from her branches. When he was tired, he slept in her shade.\nছেলেটি পাতা দিয়ে মুকুট বানাত, গাছে উঠে ডাল ধরে দোল খেত এবং ক্লান্ত হলে ছায়ায় ঘুমাত।",
           "label": "খ",
           "marks": 2,
-          "prompt_bn": "Correct the false statement: 'The tree gave the boy money.'"
+          "prompt_bn": "How did the boy play with the tree when he was a child?"
         },
         {
-          "answer_outline_bn": "Correct WH-questions formed from the three statements (Activity 3.1.1):\n1. *He made **a boat**.* → **What did he make?** (বস্তু জানতে *What*)\n2. *She felt happy **helping him**.* → **How did she feel happy?** (পদ্ধতি জানতে *How*)\n3. *He came back **after a long time**.* → **When did he come back?** (সময় জানতে *When*)",
+          "answer_outline_bn": "1. He took her **apples** and sold them in the city for money.\n2. He cut off her **branches** and carried them away to build a house.\n3. He cut down her **trunk** and made a boat. At the end, he sat on her stump to rest.\nছেলেটি গাছের আপেল, ডাল ও কাণ্ড নিয়েছিল; শেষে গাছের গোড়ায় বসে বিশ্রাম নিয়েছিল।",
           "label": "গ",
           "marks": 3,
-          "prompt_bn": "Form WH-questions for: (i) He made a boat. (ii) She felt happy helping him. (iii) He came back after a long time."
+          "prompt_bn": "What things did the boy take from the tree? Write three points."
         },
         {
-          "answer_outline_bn": "Four ways we should care for and protect real trees around us:\n1. **Stop Careless Cutting:** Never cut down trees needlessly—unlike the boy who took everything until only a stump remained.\n2. **Plant More Trees:** Plant fruit, flower, and shade trees in our yard, school, and roadsides every rainy season.\n3. **Water & Protect:** Water young saplings regularly and put fences around them so animals don't eat them.\n4. **Be Grateful:** Remember trees give us oxygen, fruits, shade, wood, and protect us from cyclones and floods.\nগাছ আমাদের নিঃস্বার্থ বন্ধু—তাদের রক্ষা করা মানেই আমাদের নিজেদের ভবিষ্যৎ বাঁচানো।",
+          "answer_outline_bn": "1. A tree gives everything selflessly without asking for anything in return.\n2. We should be grateful and should not only take from nature.\n3. Trees give us oxygen, fruits, shade and protection, so we must protect them.\n4. We should plant more trees and never cut them down carelessly.\nগাছ নিঃস্বার্থভাবে সব দেয়; তাই আমাদের কৃতজ্ঞ হয়ে গাছ রক্ষা ও রোপণ করতে হবে।",
           "label": "ঘ",
           "marks": 4,
-          "prompt_bn": "How should we treat real trees around us? Write 4 points."
+          "prompt_bn": "What do we learn from the story 'The Giving Tree'? Write four points."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e516c2e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u16-cq2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 89,
+        "quote_bn": "Take my apples"
+      },
+      "stem_bn": "Read the extract: 'I am too big to climb and play,' said the boy. 'I want to buy things. I want some money.' The tree said, 'Take my apples, Boy, and sell them in the city.' Later the boy cut off her branches to build a house and cut down her trunk to make a boat.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The boy wanted money to buy things. — ছেলেটি জিনিস কিনতে টাকা চেয়েছিল।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Why did the boy want money?"
+        },
+        {
+          "answer_outline_bn": "The tree gave him her **apples** to sell in the city for money. She gave him her **branches** to build a house.\nটাকার জন্য গাছ তার আপেল এবং ঘরের জন্য তার ডাল দিয়েছিল।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "What did the tree give the boy for money and for a house?"
+        },
+        {
+          "answer_outline_bn": "1. She gave her apples, branches and trunk whenever the boy needed them.\n2. She never asked for anything in return and always wanted the boy to be happy.\n3. Even as an old stump, she offered him a place to sit and rest.\nগাছ কখনো বিনিময়ে কিছু চায়নি; সবকিছু দিয়ে ছেলেটিকে সুখী করতে চেয়েছিল।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "How do we know that the tree was selfless? Write three points."
+        },
+        {
+          "answer_outline_bn": "1. There is a big mango tree in our school garden, and it gives us cool shade.\n2. Birds build nests in its branches, and we love to sit under it.\n3. I will water it regularly and keep the soil around its roots clean.\n4. I will never cut its branches or tie ropes around its trunk, and I will plant another tree beside it.\nআমাদের স্কুলবাগানের বড় আমগাছটি ছায়া দেয় ও পাখিদের আশ্রয় দেয়; আমি নিয়মিত পানি দেব, মাটি পরিষ্কার রাখব এবং গাছ কাটব না।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write four sentences about a tree in your school or home and how you would care for it."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e516c3e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u16-cq3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 93,
+        "quote_bn": "Where did the boy sell the apples?"
+      },
+      "stem_bn": "Read these sentences: The boy loved the tree very much. He would sleep in her shade. The boy sold the apples in the city. The boy made a boat.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "A WH-question is a question that starts with words like who, what, when, where, why, which, whose, whom or how. — WH-word দিয়ে শুরু হয়ে নির্দিষ্ট তথ্য জানতে চাওয়া প্রশ্নকে WH-question বলে।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What is a WH-question?"
+        },
+        {
+          "answer_outline_bn": "1. **Where would he sleep?**\n2. **What did the boy make?**\nপ্রথমটিতে স্থান জানতে Where এবং দ্বিতীয়টিতে বস্তু জানতে What ব্যবহৃত হয়েছে।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Make WH-questions: (i) He would sleep in her shade. (ii) The boy made a boat."
+        },
+        {
+          "answer_outline_bn": "1. **Where did the boy sell the apples?**\n2. **Why/How did the tree feel happy?**\n3. **When did the boy come back?**\nপ্রতিটি প্রশ্নে সময়, স্থান ও কারণ/উপায় জানতে সঠিক WH-word বসেছে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Make WH-questions for these statements: (i) The boy sold the apples in the city. (ii) The tree felt happy helping the boy. (iii) The boy came back after a long time."
+        },
+        {
+          "answer_outline_bn": "1. Who was the little boy you loved so much?\n2. Why did you give all your branches and your trunk to him?\n3. How did you feel when the boy made a boat from your trunk?\n4. What message would you give to children about trees and nature?\nগাছের প্রতি ভালোবাসা, আত্মত্যাগের কারণ, অনুভূতি ও শিশুদের প্রতি বার্তা জানতে চারটি WH-question লেখা হয়েছে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Suppose you can interview the Giving Tree. Write four WH-questions you would ask."
         }
       ]
     }
@@ -332,6 +442,98 @@
         "pdf_page": 91,
         "quote_bn": "happy, but not really"
       }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5161e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ছেলেটি গাছের ডাল কেটে ঘর বানিয়েছিল—‘cut off my branches and build a house.’",
+      "id": "en5-u16-xm1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "A boat",
+        "A house",
+        "A crown",
+        "A chair"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did the boy use the tree's branches to build?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 90,
+        "quote_bn": "cut off my branches and build a house"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5162e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "গাছ বলেছিল, ‘Take my apples, Boy, and sell them in the city.’ — ছেলেটি আপেল বিক্রি করে টাকা পেয়েছিল।",
+      "id": "en5-u16-xm2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Her leaves",
+        "Her apples",
+        "Her branches",
+        "Her trunk"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did the tree give the boy when he wanted money?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 89,
+        "quote_bn": "Take my apples, Boy, and sell them in the city"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5163e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "অনেকদিন পর ছেলেটি ক্লান্ত ও বৃদ্ধ হয়ে ফিরে আসে এবং শান্তিতে বিশ্রামের জায়গা চায়।",
+      "id": "en5-u16-xm3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "He was hungry",
+        "He was old, tired and wanted a quiet place to rest",
+        "He wanted more apples",
+        "He wanted to play"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Why did the boy come back to the tree after a long time?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 91,
+        "quote_bn": "Just a quiet place to sit and rest. I am very tired"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5164e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "গাছের নিঃস্বার্থ ভালোবাসা, দান ও ছেলেটির কৃতজ্ঞতা—এগুলোই গল্পের মূল বিষয়।",
+      "id": "en5-u16-xm4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Money is everything",
+        "Selfless love and gratitude",
+        "How to build a house",
+        "The beauty of a boat"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is the central theme of 'The Giving Tree'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 91,
+        "quote_bn": "And the tree was happy"
+      }
     }
   ],
   "pdf_page_count": 118,
@@ -372,6 +574,13 @@
       "marks": 2,
       "pdf_page": 92,
       "prompt_bn": "2.2 e. What do we learn from the story?"
+    },
+    {
+      "answer_bn": "The boy gathered the tree's leaves and made them into crowns. He played as the king of the forest wearing the crown. — ছেলেটি গাছের পাতা সংগ্রহ করে মুকুট বানাত এবং বনের রাজার মতো খেলত।",
+      "id": "en5-u16-xs1",
+      "marks": 2,
+      "pdf_page": 89,
+      "prompt_bn": "Extra: What did the boy make with the tree's leaves?"
     }
   ],
   "subject_bn": "English",
@@ -395,6 +604,26 @@
         "3.1.1 Statements → WH-Questions (p.88): b. He would sleep *in her shade* → **Where** would he sleep? | c. *in the city* → **Where** did the boy sell the apples? | d. *helping the boy* → **How** did the tree feel happy? | e. *a boat* → **What** did the boy make? | f. *because he grew up* → **Why** could the boy not climb the tree? | g. *after a long time* → **When** did the boy come back to the tree?",
         "3.1.2 Table Questions: Who loved the tree? | Where did the boy sleep in her shade? | Where did the boy build his house? | Did the tree give the boy anything? | What did the boy make? | Where/How did the boy sell the apples?"
       ]
+    },
+    {
+      "heading_bn": "Book Activities 3.1.1–3.1.3: WH Questions, Matching and Speech Bubbles (বই: p.88–89)",
+      "pdf_page": 93,
+      "points_bn": [
+        "3.1.1 WH-questions: b. He would sleep in her shade. → **Where would he sleep?** c. The boy sold the apples in the city. → **Where did the boy sell the apples?** d. The tree felt happy helping the boy. → **How did the tree feel?** / **Why did the tree feel happy?** e. The boy made a boat. → **What did the boy make?** f. The boy could not climb the tree because he grew up. → **Why could the boy not climb the tree?** g. The boy came back to the tree after a long time. → **When did the boy come back to the tree?**",
+        "3.1.2 Make WH questions: **Who** loved the tree? | **Where** did the boy sleep in her shade? | **Why** did the boy build his house? | **What** did the tree give the boy? | **What** did the boy make? | **Where** did the boy sell the apples?",
+        "3.1.3 Speech-bubble answers (your own answers): What is your favourite book? — My favourite book is 'The Giving Tree'. | When do you go to school? — I go to school at 8:00 a.m. | Where do you live? — I live in Kishoreganj. | Why do you like ice cream? — Because it is sweet and cold. | How do you go to school? — I go to school on foot. | Who is your English teacher? — Mr. Rahman is my English teacher.",
+        "WH-word rules: Who (people), What (things/activities), When (time), Where (place), Why (reason), Which (choice), Whose (ownership), Whom (person as object), How (manner/quantity/quality). — প্রশ্নের তথ্য অনুযায়ী সঠিক WH-word বেছে নিতে হয়।"
+      ]
+    },
+    {
+      "heading_bn": "Book Activity 4.1 & Story Timeline: WH-question Game and the Five Stages (বই: p.83–90)",
+      "pdf_page": 96,
+      "points_bn": [
+        "4.1 Ball game: Sit in a group of six and pass a ball. When the ball comes to you, choose a topic—school, hobby, family, pets, sports, favourite book, holidays, festivals, teacher or friends—and ask a WH question. Example: 'What is your favourite book?' — বল পেয়ে একটি বিষয় নিয়ে WH প্রশ্ন করো।",
+        "Story timeline: Stage 1 — the boy plays with leaves, branches and shade. Stage 2 — the boy takes **apples** and sells them for money. Stage 3 — he takes **branches** to build a house. Stage 4 — he takes the **trunk** to make a boat. Stage 5 — the old stump gives him a quiet place to rest.",
+        "The tree's feelings: She is happy when she can help the boy, but when her trunk is cut for the boat, she is 'happy, but not really'. — সাহায্য করতে পারলে গাছ সুখী হয়; কিন্তু নিজের কাণ্ড কাটার সময় সে সত্যিকার অর্থে সুখী ছিল না।",
+        "Central theme: Selfless love, kindness and gratitude. Trees give us oxygen, fruits, shade and protection, so we should love and protect them. — গাছ নিঃস্বার্থভাবে সব দেয়; তাই আমাদের কৃতজ্ঞ হতে ও গাছ রক্ষা করতে হবে।"
+      ]
     }
   ],
   "title_bn": "Unit 16: The Giving Tree (দানশীল গাছ — Shel Silverstein)",
@@ -408,7 +637,7 @@
       "title_bn": "Story Builder: Sequence & Plot (গল্প সাজানো ল্যাব)"
     },
     {
-      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক অর্থ মিলিয়ে স্কোর করো।",
       "id": "en5-vis-match",
       "kind": "svg-eng-vocab-match",
       "pdf_page": 103,
@@ -499,6 +728,27 @@
       "meaning_bn": "মালিকানা (Whose)",
       "pdf_page": 93,
       "word_bn": "ownership"
+    },
+    {
+      "example_bn": "We should be grateful to trees for their gifts.",
+      "id": "en5-u16-xv-v1",
+      "meaning_bn": "কৃতজ্ঞ",
+      "pdf_page": 89,
+      "word_bn": "grateful"
+    },
+    {
+      "example_bn": "The tree showed selfless love for the boy.",
+      "id": "en5-u16-xv-v2",
+      "meaning_bn": "নিঃস্বার্থ",
+      "pdf_page": 89,
+      "word_bn": "selfless"
+    },
+    {
+      "example_bn": "The tree was just an old stump.",
+      "id": "en5-u16-xv-v3",
+      "meaning_bn": "গাছের গোড়ার অবশিষ্ট অংশ",
+      "pdf_page": 91,
+      "word_bn": "stump"
     }
   ]
 }

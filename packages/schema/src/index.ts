@@ -153,6 +153,9 @@ export const SimpleScienceSvgSpecSchema = z.object({
     "svg-eng-dialogue-lab",
     "svg-eng-vocab-match",
     "svg-eng-story-sequencer",
+    "svg-islam-pillars-lab",
+    "svg-islam-tajweed-lab",
+    "svg-islam-harmony-lab",
   ]),
   title_bn: z.string().min(1),
   description_bn: z.string().min(1),
@@ -206,6 +209,9 @@ export const VisualSpecSchema = z.discriminatedUnion("kind", [
   SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-eng-dialogue-lab") }),
   SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-eng-vocab-match") }),
   SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-eng-story-sequencer") }),
+  SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-islam-pillars-lab") }),
+  SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-islam-tajweed-lab") }),
+  SimpleScienceSvgSpecSchema.extend({ kind: z.literal("svg-islam-harmony-lab") }),
   R3fMatterStatesSpecSchema,
 ]);
 

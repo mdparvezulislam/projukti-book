@@ -30,6 +30,21 @@
         "I promise to cover all missed class lessons afterwards."
       ],
       "prompt_bn": "5.3 Write an application for permission to attend the Junior Mathematical Olympiad (মূল বই — p.29)."
+    },
+    {
+      "conclusion_bn": "If we choose such a leader, our student council will truly serve the school. — এমন নেতা বেছে নিলে আমাদের স্টুডেন্ট কাউন্সিল সত্যিকার অর্থে স্কুলের সেবা করবে।",
+      "id": "en5-u05-xb1",
+      "intro_bn": "A good student council leader is kind, honest and responsible. — ভালো স্টুডেন্ট কাউন্সিল নেতা হন দয়ালু, সৎ ও দায়িত্বশীল।",
+      "marks": 5,
+      "pdf_page": 32,
+      "points_bn": [
+        "1. A good leader will listen to every student's problems patiently. — ভালো নেতা প্রত্যেক শিক্ষার্থীর সমস্যা ধৈর্য ধরে শুনবেন।",
+        "2. He or she will help the teachers keep the school clean and peaceful. — তিনি শিক্ষকদের স্কুল পরিষ্কার ও শান্ত রাখতে সাহায্য করবেন।",
+        "3. A good leader will never misuse power and will always speak the truth. — ভালো নেতা ক্ষমতার অপব্যবহার করবেন না এবং সবসময় সত্য কথা বলবেন।",
+        "4. He or she will include every class in school activities and help weak students. — তিনি সব শ্রেণিকে স্কুলের কাজে অন্তর্ভুক্ত করবেন এবং দুর্বল শিক্ষার্থীদের সাহায্য করবেন।",
+        "5. A good leader will work together with everyone to make the school a better place. — ভালো নেতা সবার সাথে মিলে স্কুলকে আরও ভালো জায়গায় পরিণত করবেন।"
+      ],
+      "prompt_bn": "Write five sentences about the qualities of a good student council leader. Use Simple Future Tense in at least two sentences (5 marks)."
     }
   ],
   "chapter_id": "en5-u05",
@@ -72,7 +87,7 @@
       "title_bn": "Parts of a Formal Application (আবেদনপত্রের ৬টি অংশ — p.28)"
     }
   ],
-  "content_hash": "sha256:2027e5405f000000000000000000000000000000000000000000000000000000",
+  "content_hash": "sha256:2027e5fa3e505cee000000000000000000000000000000000000000000000000",
   "cqs": [
     {
       "ai_generated": true,
@@ -84,33 +99,113 @@
       "reviewed_by": null,
       "source_citation": {
         "pdf_page": 30,
-        "quote_bn": "Seventeen candidates"
+        "quote_bn": "Seventeen candidates are competing for seven positions."
       },
-      "stem_bn": "Today is the student council election at Upala's school. Seventeen candidates from Classes 3 to 5 are competing for seven positions. Sadia says she will keep the school clean and assist teachers.",
+      "stem_bn": "Read the extract: Today is the student council election at Upala's school. Any student from class Three to class Five can be a candidate. Seventeen candidates are competing for seven positions. Sadia says, 'I'll assist the teachers to make our school a better place. I'll also try to keep the school clean.'",
       "sub_questions": [
         {
-          "answer_outline_bn": "There are **seven positions** in the school's student council election (৭টি পদ)।",
+          "answer_outline_bn": "The **student council election** is going on at the school today. — আজ স্কুলে স্টুডেন্ট কাউন্সিল নির্বাচন চলছে।",
           "label": "ক",
           "marks": 1,
-          "prompt_bn": "How many positions are there?"
+          "prompt_bn": "What special event is going on at the school?"
         },
         {
-          "answer_outline_bn": "Structure of Simple Future Tense:\n**Subject + will / won't ('ll) + base form of the verb + object/complement.**\nExample from the text: *We **will vote** for our leaders.* / *I **will assist** the teachers.*",
+          "answer_outline_bn": "Any student from class Three to class Five can be a candidate. Seventeen candidates are competing for seven positions.\nতৃতীয় থেকে পঞ্চম শ্রেণির যেকোনো শিক্ষার্থী প্রার্থী হতে পারে; সাতটি পদের জন্য সতেরো জন প্রতিদ্বন্দ্বিতা করছে।",
           "label": "খ",
           "marks": 2,
-          "prompt_bn": "Write the structure of Simple Future Tense with one example."
+          "prompt_bn": "Who can be candidates, and how many candidates are competing for how many positions?"
         },
         {
-          "answer_outline_bn": "All three sentences changed cleanly into Simple Future Tense:\n1. *They clean the yard.* → **They will clean the yard.** (তারা উঠান পরিষ্কার করবে।)\n2. *She helps students.* → **She will help students.** (সে শিক্ষার্থীদের সাহায্য করবে।)\n3. *We vote today.* → **We will vote today.** (আজ আমরা ভোট দেবো।)\nভবিষ্যতে ঘটবে এমন কাজ বোঝাতে মূল verb-এর আগে **will** বসে।",
+          "answer_outline_bn": "1. She will **assist the teachers** to make the school a better place.\n2. She will **try to keep the school clean**.\n3. She will **help the students with their needs**.\nসাদিয়া জিতলে শিক্ষকদের সাহায্য করবে, স্কুল পরিষ্কার রাখার চেষ্টা করবে এবং শিক্ষার্থীদের প্রয়োজনীয় সাহায্য করবে।",
           "label": "গ",
           "marks": 3,
-          "prompt_bn": "Change to Simple Future: (i) They clean the yard. (ii) She helps students. (iii) We vote today."
+          "prompt_bn": "What will Sadia do if she wins? Write three points."
         },
         {
-          "answer_outline_bn": "Four future plans I will follow as an elected student council member:\n1. **Cleanliness:** I **will keep** the classrooms, corridors, and playground clean every day.\n2. **Discipline:** I **will assist** teachers in keeping lines neat during assembly and tiffin breaks.\n3. **School Garden:** I **will help** water the plants and protect our flower garden regularly.\n4. **Helping Friends:** I **will support** junior and weak classmates with their books and studies.\nএকজন ভালো নেতা সব সময় সবার কল্যাণে কাজ করে এবং বিদ্যালয়কে সুন্দর রাখে।",
+          "answer_outline_bn": "1. I will keep the classrooms and the playground clean.\n2. I will help the teachers maintain discipline during the assembly.\n3. I will water the school garden with my friends every morning.\n4. I will help weak students with their lessons and arrange a library reading hour.\nনির্বাচিত হলে আমি শ্রেণিকক্ষ-খেলার মাঠ পরিষ্কার রাখব, সমাবেশে শৃঙ্খলা রক্ষায় সাহায্য করব, বাগানে পানি দেব এবং দুর্বল শিক্ষার্থীদের পড়াশোনায় সাহায্য করব।",
           "label": "ঘ",
           "marks": 4,
-          "prompt_bn": "Write 4 sentences about your future plans as an elected student council member."
+          "prompt_bn": "Suppose you are elected as a member of the student council. Write four sentences about your future plans for the school."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e505c2e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u05-cq2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 30,
+        "quote_bn": "We feel very excited today."
+      },
+      "stem_bn": "Read the extract: The reporter asks Upala, 'How do you feel about the election?' Upala says, 'We feel very excited today.' The reporter then talks to Sadia, who is a candidate for the student council election.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The students feel very excited about the election. — শিক্ষার্থীরা নির্বাচন নিয়ে খুব উত্তেজিত/আনন্দিত।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "How do the students feel about the election?"
+        },
+        {
+          "answer_outline_bn": "A student council election is an election in which students choose their student leaders. It is held to choose responsible students who will help teachers and work for the school's welfare.\nস্টুডেন্ট কাউন্সিল নির্বাচনে শিক্ষার্থীরা নিজেদের নেতা বেছে নেয়; দায়িত্বশীল শিক্ষার্থীরা শিক্ষকদের সাহায্য করবে ও স্কুলের মঙ্গল করবে বলে এটি অনুষ্ঠিত হয়।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "What is a student council election? Why is it held?"
+        },
+        {
+          "answer_outline_bn": "1. **Student voice:** It gives students a chance to share their needs and ideas with the teachers.\n2. **Clean and safe school:** Council members help keep classrooms, the playground and the garden clean.\n3. **Leadership skills:** Students learn responsibility, teamwork, honesty and how to make fair decisions.\nশিক্ষার্থীদের মতামত জানার সুযোগ, পরিচ্ছন্ন ও নিরাপদ স্কুল এবং নেতৃত্বের দক্ষতা—এগুলোই কাউন্সিলের গুরুত্ব।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Why is a student council important for a school? Write three points."
+        },
+        {
+          "answer_outline_bn": "25 May 2027\nThe Headmistress\nGovernment Primary School\nKishoreganj\nSubject: Application for permission to organise a Clean School Campaign.\nDear Madam,\nWith due respect, I would like to state that we want to organise a Clean School Campaign on 30 May 2027. We will clean the classrooms, the playground and the school garden. We will also make posters about keeping the school clean.\nTherefore, I humbly request you to grant us permission and kind support for this campaign.\nYours obediently,\nSadia Rahman\nClass Five, Roll 07\nSection A\nএই আবেদনে পরিষ্কার পরিচ্ছন্ন স্কুল গড়তে অনুমতি চাওয়া হয়েছে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write an application to your Headmistress asking for permission to organise a 'Clean School Campaign'."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e505c3e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u05-cq3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 32,
+        "quote_bn": "I'll assist the teachers"
+      },
+      "stem_bn": "Read the extract: Sadia says, 'I'll assist the teachers to make our school a better place. I'll also try to keep the school clean.' She means she will do these actions in the future after winning the election.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "Sadia uses the **Simple Future Tense** (will assist, will try) to say what she will do in future. — সাদিয়া ভবিষ্যতের কাজ বোঝাতে Simple Future Tense ব্যবহার করেছে।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Which tense is used in Sadia's sentences?"
+        },
+        {
+          "answer_outline_bn": "1. **I'll assist the teachers** to make our school a better place.\n2. **I'll also try** to keep the school clean.\n‘I'll’ = ‘I will’; will-এর পর মূল verb-এর base form বসে।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Write two sentences in the Simple Future Tense from Sadia's speech."
+        },
+        {
+          "answer_outline_bn": "1. They **will clean** the yard.\n2. She **will help** students.\n3. We **will vote** today.\nSimple Future Tense-এ subject-এর পর will এবং তারপর verb-এর base form বসে—একবচন-বহুবচনের জন্য will অপরিবর্তিত থাকে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Change these sentences into the Simple Future Tense: (i) They clean the yard. (ii) She helps students. (iii) We vote today."
+        },
+        {
+          "answer_outline_bn": "1. I will help my teachers keep the classrooms clean and tidy.\n2. I will help my classmates with their lessons.\n3. I will water the school garden every morning with my friends.\n4. I will arrange a debate competition to improve our speaking skills.\nআমি শিক্ষকদের শ্রেণিকক্ষ পরিষ্কার রাখতে সাহায্য করব, সহপাঠীদের পড়াব, প্রতিদিন বাগানে পানি দেব এবং বিতর্ক প্রতিযোগিতার আয়োজন করব।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write four sentences about your future plans for your school. Use Simple Future Tense."
         }
       ]
     }
@@ -318,6 +413,98 @@
         "pdf_page": 34,
         "quote_bn": "Salutation"
       }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5051e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "সতেরো জন প্রার্থী সাতটি পদের জন্য প্রতিদ্বন্দ্বিতা করছে।",
+      "id": "en5-u05-xm1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Five",
+        "Seven",
+        "Seventeen",
+        "Three"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "How many positions are there in the student council election?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 30,
+        "quote_bn": "seven positions"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5052e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "উপালা বলেছে, ‘Any student from class Three to class Five can be a candidate.’",
+      "id": "en5-u05-xm2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Only class Five students",
+        "Any student from class Three to class Five",
+        "Only class Three students",
+        "Only the head boy and head girl"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who can be a candidate in the election?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 30,
+        "quote_bn": "Any student from class Three to class Five"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5053e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "‘will help’ ভবিষ্যতের কাজ বোঝায়—তাই এটি Simple Future Tense।",
+      "id": "en5-u05-xm3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Sadia is competing in the election.",
+        "I will help the students with their needs.",
+        "We feel very excited today.",
+        "The students are standing in a line."
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which sentence is in the Simple Future Tense?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 32,
+        "quote_bn": "I'll also try to keep the school clean"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5054e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "সাদিয়া বলেছে, সে শিক্ষকদের সাহায্য করবে, স্কুল পরিষ্কার রাখবে এবং শিক্ষার্থীদের প্রয়োজনীয় কাজে সাহায্য করবে।",
+      "id": "en5-u05-xm4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "She will leave the school.",
+        "She will assist the teachers and keep the school clean.",
+        "She will become the head teacher.",
+        "She will stop the election."
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What will Sadia do if she wins the election?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 30,
+        "quote_bn": "I'll assist the teachers"
+      }
     }
   ],
   "pdf_page_count": 118,
@@ -358,6 +545,13 @@
       "marks": 2,
       "pdf_page": 33,
       "prompt_bn": "2.2 e / 4.1. What will you do if you win the student council election?"
+    },
+    {
+      "answer_bn": "The election teaches students to choose their leaders responsibly. The elected council members help teachers keep the school clean, maintain discipline and solve students' problems. — নির্বাচন শিক্ষার্থীদের দায়িত্বশীলভাবে নেতা বেছে নেওয়া শেখায়; নির্বাচিত সদস্যরা স্কুল পরিষ্কার, শৃঙ্খলাপূর্ণ ও শিক্ষার্থীবান্ধব রাখতে সাহায্য করে।",
+      "id": "en5-u05-xs1",
+      "marks": 2,
+      "pdf_page": 30,
+      "prompt_bn": "Extra: Why is the student council election important for a school?"
     }
   ],
   "subject_bn": "English",
@@ -399,13 +593,23 @@
         "Body: With due respect, I would like to state that I am **Rashed Alam**, a student of class Five of your school. My mother is very sick. I am the elder son of my family. I need to help my mother take medicines timely. So, I will not be able to come to school for the next two days. I need leave from **20 to 21 April 2027**.",
         "Prayer & Closing: Therefore, I humbly request you to grant me leave in advance for the said period and oblige thereby. / Yours obediently, Rashed Alam, Roll- 04, Section- A, Class- Five, Raipur Government Primary School."
       ]
+    },
+    {
+      "heading_bn": "Book Activities 2.1 & 4.1: Picture Description and Future Plans (বই: p.25, p.27)",
+      "pdf_page": 31,
+      "points_bn": [
+        "2.1 Picture descriptions (model answers): Picture 1 — Some students are standing in a line. They are ready to vote in the student council election. Picture 2 — A student is putting a ballot paper into the ballot box. Picture 3 — A candidate is speaking to the students about her plans. Picture 4 — The elected members are promising to serve the school.",
+        "4.1 Future plans (five sentences using Simple Future Tense): 1. I will keep our classrooms and playground clean. 2. I will help the teachers maintain discipline during assembly. 3. I will water the school garden every morning with my friends. 4. I will help weak students with their lessons. 5. I will arrange a 'Clean School, Green School' campaign every month.",
+        "Speaking tip: A good picture description says (1) who is in the picture, (2) what they are doing, and (3) where they are. Use the present continuous tense: 'The students are standing in a line.' — ছবির বর্ণনায় কারা, কী করছে ও কোথায় আছে তা বর্তমান চলমান কালে বলো।",
+        "Simple Future Tense: **Subject + will + base verb**. Negative: **will not / won't + base verb**. Question: **Will + subject + base verb ...?** — ভবিষ্যতে ঘটবে এমন কাজ বোঝাতে will/won't ব্যবহৃত হয়।"
+      ]
     }
   ],
   "title_bn": "Unit 5: Student Council (স্টুডেন্ট কাউন্সিল)",
   "title_en": "Unit 5: Student Council",
   "visuals": [
     {
-      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "description_bn": "ইংরেজি সংলাপের অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
       "id": "en5-vis-dialogue",
       "kind": "svg-eng-dialogue-lab",
       "pdf_page": 7,
@@ -496,6 +700,27 @@
       "meaning_bn": "বাধিত করা",
       "pdf_page": 34,
       "word_bn": "oblige"
+    },
+    {
+      "example_bn": "Sadia is one of the candidates.",
+      "id": "en5-u05-xv-v1",
+      "meaning_bn": "প্রার্থী",
+      "pdf_page": 30,
+      "word_bn": "candidate"
+    },
+    {
+      "example_bn": "Seventeen candidates are competing for seven positions.",
+      "id": "en5-u05-xv-v2",
+      "meaning_bn": "প্রতিদ্বন্দ্বিতা করা",
+      "pdf_page": 30,
+      "word_bn": "compete"
+    },
+    {
+      "example_bn": "A student council member has many responsibilities.",
+      "id": "en5-u05-xv-v3",
+      "meaning_bn": "দায়িত্ব",
+      "pdf_page": 30,
+      "word_bn": "responsibility"
     }
   ]
 }

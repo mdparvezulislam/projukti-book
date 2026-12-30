@@ -9,6 +9,8 @@ import {
   BIO_9_CH03,
   ENGLISH_5_BOOK,
   ENGLISH_5_CHAPTERS,
+  ISLAM_5_BOOK,
+  ISLAM_5_CHAPTERS,
   MATH_5_BOOK,
   MATH_5_CHAPTERS,
   SAMPLE_BOOK,
@@ -78,6 +80,7 @@ const SEED_BOOKS: BookRecord[] = [
   MATH_5_BOOK,
   ENGLISH_5_BOOK,
   BGS_5_BOOK,
+  ISLAM_5_BOOK,
   SAMPLE_BOOK,
 ];
 const INITIAL_CHAPTER_MAP: Record<string, ChapterBundle> = {
@@ -87,6 +90,7 @@ const INITIAL_CHAPTER_MAP: Record<string, ChapterBundle> = {
   ...MATH_5_CHAPTERS,
   ...ENGLISH_5_CHAPTERS,
   ...BGS_5_CHAPTERS,
+  ...ISLAM_5_CHAPTERS,
   [SAMPLE_CHAPTER.chapter_id]: SAMPLE_CHAPTER,
 };
 
@@ -270,6 +274,7 @@ export function App() {
           MATH_5_BOOK.id,
           ENGLISH_5_BOOK.id,
           BGS_5_BOOK.id,
+          ISLAM_5_BOOK.id,
           SAMPLE_BOOK.id,
         ];
         savedBooks.sort((a, b) => {

@@ -81,12 +81,14 @@ case "$cmd" in
     "$PBS_BIN" import-pack "$CACHE_DIR/tmp_packs/nctb-bgs-5-2026.json"
     "$PBS_BIN" import-pack "$CACHE_DIR/tmp_packs/nctb-math-5-2026.json"
     "$PBS_BIN" import-pack "$CACHE_DIR/tmp_packs/nctb-english-5-2026.json"
+    "$PBS_BIN" import-pack "$CACHE_DIR/tmp_packs/nctb-islam-5-2026.json"
     echo "=== Step 3/3: Exporting offline Android asset packs ==="
     "$PBS_BIN" export-pack nctb-science-5-2026 "$ROOT_DIR/apps/mobile-dart/assets/packs/nctb-science-5-2026"
     "$PBS_BIN" export-pack nctb-bangla-5-2026 "$ROOT_DIR/apps/mobile-dart/assets/packs/nctb-bangla-5-2026"
     "$PBS_BIN" export-pack nctb-bgs-5-2026 "$ROOT_DIR/apps/mobile-dart/assets/packs/nctb-bgs-5-2026"
     "$PBS_BIN" export-pack nctb-math-5-2026 "$ROOT_DIR/apps/mobile-dart/assets/packs/nctb-math-5-2026"
     "$PBS_BIN" export-pack nctb-english-5-2026 "$ROOT_DIR/apps/mobile-dart/assets/packs/nctb-english-5-2026"
+    "$PBS_BIN" export-pack nctb-islam-5-2026 "$ROOT_DIR/apps/mobile-dart/assets/packs/nctb-islam-5-2026"
     echo "=== Done! Vault summary ==="
     "$PBS_BIN" list-books
     ;;

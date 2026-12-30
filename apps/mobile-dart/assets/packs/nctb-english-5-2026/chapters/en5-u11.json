@@ -15,6 +15,36 @@
         "Rafi: Thank you very much for your help! / Mina: You're welcome. (সাহায্যের জন্য অনেক ধন্যবাদ! / স্বাগতম।)"
       ],
       "prompt_bn": "Write a polite dialogue between two friends asking for directions to the nearest library or bookshop (with Bangla)."
+    },
+    {
+      "conclusion_bn": "Me: Thank you very much for your kind help. / Stranger: You're welcome. — ভদ্র অনুরোধ, স্পষ্ট দিকনির্দেশ ও ধন্যবাদ দিয়ে সংলাপ শেষ হয়েছে।",
+      "id": "en5-u11-xb1",
+      "intro_bn": "Me: Excuse me, sir. Could you please tell me how to get to the nearest hospital?",
+      "marks": 5,
+      "pdf_page": 63,
+      "points_bn": [
+        "1. Stranger: Sure. Go straight along this road and turn left at the first crossing. — আগন্তুক: অবশ্যই। এই রাস্তা ধরে সোজা গিয়ে প্রথম মোড়ে বামে ঘুরুন।",
+        "2. Me: Is it far from here? — আমি: এখান থেকে কি অনেক দূরে?",
+        "3. Stranger: No, it is not far. After turning left, go straight for about five minutes. — আগন্তুক: না, বেশি দূরে নয়। বামে ঘুরে প্রায় পাঁচ মিনিট সোজা যান।",
+        "4. Me: On which side will I find it? — আমি: এটি কোন দিকে পাব?",
+        "5. Stranger: The hospital is on your right, opposite the big park. You will see a red sign. — আগন্তুক: হাসপাতাল ডান দিকে, বড় পার্কের বিপরীতে। লাল সাইন দেখতে পাবেন।"
+      ],
+      "prompt_bn": "Write a dialogue between you and a stranger asking for directions to your nearest hospital. Use polite requests and direction phrases (5 marks)."
+    },
+    {
+      "conclusion_bn": "Customer: Thank you for your help. — অনুরোধ, স্পষ্ট প্রশ্ন ও ভদ্র উত্তরেই একটি ভালো কথোপকথন হয়।",
+      "id": "en5-u11-xb2",
+      "intro_bn": "Customer: Excuse me. Could you please help me? I have a prescription from a doctor.",
+      "marks": 5,
+      "pdf_page": 66,
+      "points_bn": [
+        "1. Pharmacist: Of course. May I see the prescription, please? — ফার্মাসিস্ট: অবশ্যই। দয়া করে প্রেসক্রিপশনটি দেখব?",
+        "2. Customer: Here it is. Could you give me these medicines? — গ্রাহক: এই যে। দয়া করে ওষুধগুলো দেবেন?",
+        "3. Pharmacist: Sure. Do you need anything else? — ফার্মাসিস্ট: নিশ্চয়ই। আর কিছু লাগবে?",
+        "4. Customer: No, thank you. Could you tell me how many times a day I should take them? — গ্রাহক: না, ধন্যবাদ। দিনে কতবার খাব বলবেন?",
+        "5. Pharmacist: Take one tablet twice a day after meals. — ফার্মাসিস্ট: প্রতিদিন খাবারের পর দুইবার একটি করে ট্যাবলেট নেবেন।"
+      ],
+      "prompt_bn": "Write a polite dialogue at a pharmacy asking for medicines (5 marks)."
     }
   ],
   "chapter_id": "en5-u11",
@@ -54,7 +84,7 @@
       "title_bn": "Polite Requests & Responses (ভদ্র অনুরোধ ও উত্তর — p.57)"
     }
   ],
-  "content_hash": "sha256:2027e5411f000000000000000000000000000000000000000000000000000000",
+  "content_hash": "sha256:2027e5fa3e511cee000000000000000000000000000000000000000000000000",
   "cqs": [
     {
       "ai_generated": true,
@@ -65,34 +95,114 @@
       "reviewed": false,
       "reviewed_by": null,
       "source_citation": {
-        "pdf_page": 61,
-        "quote_bn": "City Library"
+        "pdf_page": 60,
+        "quote_bn": "Can I use your sharpener, please?"
       },
-      "stem_bn": "Salma needed a new drawing book because she had only two pages left. Mamun told her to visit the City Library on College Road, next to the government college.",
+      "stem_bn": "Read the extract: Salma: Excuse me. Do you have an extra pencil? Mamun: Sure, Salma. Here you are. Salma: Thanks. Can I use your sharpener, please? I have forgotten to bring mine. Mamun: I'm sorry. I don't have a sharpener.",
       "sub_questions": [
         {
-          "answer_outline_bn": "Salma had forgotten to bring her **sharpener** (পেন্সিল কাটার যন্ত্র) to class.",
+          "answer_outline_bn": "Salma forgot to bring her **sharpener** to class. — সালমা তার শার্পনার (পেন্সিল কাটার) ক্লাসে আনতে ভুলে গিয়েছিল।",
           "label": "ক",
           "marks": 1,
           "prompt_bn": "What did Salma forget to bring?"
         },
         {
-          "answer_outline_bn": "Two polite ways to make a request (Activity 3.1):\n1. **Could you ... please?** (e.g., *Could you lend me your pen, please?*)\n2. **May I ... please?** / **Would you ...?** (Always start with *Excuse me.* to draw attention politely.)",
+          "answer_outline_bn": "1. **Do you have an extra pencil?** — a polite request for a pencil.\n2. **Can I use your sharpener, please?** — a polite request to borrow his sharpener.\nদুটি অনুরোধেই সালমা ভদ্রভাবে প্রশ্ন করেছে এবং দ্বিতীয়টিতে please যোগ করেছে।",
           "label": "খ",
           "marks": 2,
-          "prompt_bn": "Write two ways to make a polite request."
+          "prompt_bn": "Write two polite requests Salma made to Mamun."
         },
         {
-          "answer_outline_bn": "Mamun's directions to the City Library in three clear steps:\n1. **Step 1:** Go straight down this road.\n2. **Step 2:** Turn left onto **College Road**.\n3. **Step 3:** Look to your right — the **City Library** is **next to** the government college.",
+          "answer_outline_bn": "1. Start with **Excuse me** to draw the person's attention: 'Excuse me, could you ...?'\n2. Use **Can I / Could I / Could you / Would you ... please?**: 'Could you please tell me how to get there?'\n3. If you agree, say **Sure / Of course / Here you are**. If you cannot, say **I'm sorry, I don't have it** and give a reason.\nভদ্র অনুরোধে Excuse me ও please ব্যবহার করতে হয়; রাজি হলে Sure, না পারলে দুঃখ প্রকাশ করে কারণ জানাতে হয়।",
           "label": "গ",
           "marks": 3,
-          "prompt_bn": "Give Mamun's directions to the City Library in 3 steps."
+          "prompt_bn": "How can we make a polite request and respond to it? Write three points with examples."
         },
         {
-          "answer_outline_bn": "Four clear, grammatically accurate sentences using the prepositions of place:\n1. **behind:** The shy girl is hiding **behind** the big mango tree.\n2. **next to:** My school library is **next to** the headmaster's office.\n3. **opposite to:** Our primary school stands **opposite to** the green park.\n4. **in front of:** A white jeep is parked **in front of** the new house.\nএই Preposition-গুলো কোনো স্থান বা বস্তুর সঠিক অবস্থান বোঝাতে সাহায্য করে।",
+          "answer_outline_bn": "Me: Excuse me. Could you please show me a notebook?\nShopkeeper: Sure. Here is a nice notebook.\nMe: Thank you. Could you also give me a blue pen, please?\nShopkeeper: Of course. Here you are.\nMe: How much do they cost?\nShopkeeper: The notebook costs 50 taka and the pen 15 taka.\nMe: Here is 65 taka. Thank you for your help.\nShopkeeper: You're welcome.\nভদ্র অনুরোধ, স্পষ্ট প্রশ্ন ও ধন্যবাদ—সবই এই দোকানের কথোপকথনে রয়েছে।",
           "label": "ঘ",
           "marks": 4,
-          "prompt_bn": "Write sentences with: behind, next to, opposite to, in front of."
+          "prompt_bn": "Write a dialogue between you and a shopkeeper asking for a notebook and a pen. Use polite requests."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e511c2e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u11-cq2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 61,
+        "quote_bn": "on the College Road"
+      },
+      "stem_bn": "Read the extract: Mamun: It is on College Road, next to the government college. Go straight and then turn left on the College Road. The library will be on your right. Salma: Thanks for your help, Mamun.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The City Library is on **College Road, next to the government college**. — সিটি লাইব্রেরি কলেজ রোডে সরকারি কলেজের পাশে অবস্থিত।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Where is the City Library located?"
+        },
+        {
+          "answer_outline_bn": "Mamun said: 'Go straight and then turn left on the College Road. The library will be on your right.'\nমামুন বলল, সোজা গিয়ে কলেজ রোডে বামে ঘুরলে লাইব্রেরি ডান পাশে পড়বে।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "What directions did Mamun give Salma to reach the library?"
+        },
+        {
+          "answer_outline_bn": "1. Go straight along the main road from my home.\n2. Turn right at the first crossing and walk for two minutes.\n3. My school is on your left, opposite the green park.\nআমার বাড়ি থেকে মূল রাস্তা ধরে সোজা গিয়ে প্রথম মোড়ে ডানে ঘুরলে দুপুরের মধ্যে স্কুল বাম দিকে পড়বে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Write three sentences giving directions to your school from your home."
+        },
+        {
+          "answer_outline_bn": "1. Go straight along this corridor and turn left at the corner.\n2. Walk past the science room, and you will see a big blue door.\n3. The school library is next to the head teacher's office.\n4. It is opposite the computer lab, and the reading tables are inside the first room.\nনতুন শিক্ষার্থীকে করিডোর, মোড়, দরজা, পাশের অফিস ও বিপরীত ল্যাবের কথা বলে স্পষ্ট দিকনির্দেশ দেওয়া হয়েছে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Suppose a new student asks you how to get to the school library. Write four clear sentences using prepositions of place."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e511c3e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u11-cq3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 65,
+        "quote_bn": "opposite to, next to, near, behind"
+      },
+      "stem_bn": "Read the sentences: a. The jeep is in front of the house. b. The school is opposite to the park. c. The cow is next to the cow-shed. d. The girl is behind the tree. e. The butterflies are outside the window.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "'Behind' means at the back of something. — behind অর্থ কোনো কিছুর পেছনে।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What does the preposition 'behind' mean?"
+        },
+        {
+          "answer_outline_bn": "1. The school is **opposite to** the park.\n2. The butterflies are **outside** the window.\nopposite to অর্থ বিপরীতে, outside অর্থ বাইরে।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Which prepositions complete the sentences? (i) The school is ___ the park. (ii) The butterflies are ___ the window."
+        },
+        {
+          "answer_outline_bn": "How do I get **to** the public library? Go **to** the end **of** this road and turn right. You will find the library **on** your left.\n‘get to’ গন্তব্যে পৌঁছানো, ‘at the end of’ রাস্তার শেষ প্রান্তে এবং ‘on your left’ বাম দিকে বোঝায়।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Fill in the blanks with appropriate prepositions: How do I get ___ the public library? Go ___ the end ___ this road and turn right. You will find the library ___ your left."
+        },
+        {
+          "answer_outline_bn": "1. Our library is **next to** the head teacher's office.\n2. The school garden is **in front of** the main building.\n3. The playground is **behind** our classroom.\n4. The computer lab is **opposite to** the library.\nএই বাক্যগুলোতে প্রতিটি preposition স্থান বা অবস্থান স্পষ্টভাবে বোঝাচ্ছে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write four sentences using the prepositions behind, next to, opposite to and in front of about places in your school."
         }
       ]
     }
@@ -307,6 +417,98 @@
         "pdf_page": 66,
         "quote_bn": "Excuse me. Could you"
       }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5111e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "Excuse me দিয়ে দৃষ্টি আকর্ষণ করে Could you ... please? দিয়ে ভদ্র অনুরোধ করা সবচেয়ে ভদ্র ও সঠিক।",
+      "id": "en5-u11-xm1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Give me a pencil.",
+        "Excuse me. Could you lend me a pencil, please?",
+        "I want your pencil now.",
+        "Bring a pencil."
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which is the MOST polite way to ask for a pencil?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 63,
+        "quote_bn": "Could you please"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5112e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "বইয়ে মামুন বলে, ‘I'm sorry. I don't have a sharpener.’ — ভদ্রভাবে কারণসহ অনুরোধ প্রত্যাখ্যান করা হয়েছে।",
+      "id": "en5-u11-xm2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "No, go away.",
+        "I'm sorry. I don't have a sharpener.",
+        "Don't ask me.",
+        "Never."
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "How did Mamun say 'no' politely to Salma's request for a sharpener?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 60,
+        "quote_bn": "I'm sorry. I don't have a sharpener."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5113e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মামুন জানায়, সিটি লাইব্রেরি কলেজ রোডে সরকারি কলেজের পাশে।",
+      "id": "en5-u11-xm3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Behind the City School",
+        "On College Road, next to the government college",
+        "Opposite the railway station",
+        "Outside the town"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Where is the City Library?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 61,
+        "quote_bn": "on the College Road, next to the government college"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5114e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "দিক বোঝাতে ‘on your right’ বলা হয়—তোমার ডান দিকে।",
+      "id": "en5-u11-xm4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "under"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which preposition completes: 'The library is ___ your right.'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 61,
+        "quote_bn": "The library will be on your right."
+      }
     }
   ],
   "pdf_page_count": 118,
@@ -347,6 +549,13 @@
       "marks": 2,
       "pdf_page": 66,
       "prompt_bn": "4.2 e. Ask your friend to lend you an umbrella in the rain."
+    },
+    {
+      "answer_bn": "Mamun said politely, 'I'm sorry. I don't have a sharpener.' He refused the request politely and gave a reason. — মামুন ভদ্রভাবে বলেছিল, ‘দুঃখিত, আমার কাছে শার্পনার নেই।’",
+      "id": "en5-u11-xs1",
+      "marks": 2,
+      "pdf_page": 60,
+      "prompt_bn": "Extra: What did Mamun say when Salma asked for a sharpener?"
     }
   ],
   "subject_bn": "English",
@@ -379,20 +588,30 @@
         "3.2.1 ছবির সমাধান (p.59): a. The jeep is **in front of** the house. | b. The school is **opposite to** the park. | c. The cow is **next to** the cow-shed. | d. The girl is **behind** the tree. | e. The butterflies are **outside** the window.",
         "4.1 Preposition Conversation (p.59): How do I get **to** the public library? — Go **to** the end **of** this road and turn right. This will bring you **to** the main road and you'll find the library **on** your left."
       ]
+    },
+    {
+      "heading_bn": "Book Activities 1.1, 2.1–2.4 & 4.3: Requests, Directions and Map Work (বই: p.54–60)",
+      "pdf_page": 60,
+      "points_bn": [
+        "1.1 Picture-talk (p.54): a. I see two students, Salma and Mamun, talking in the classroom. b. They are talking about a pencil, a sharpener and a drawing book. c. We can request someone by saying 'Excuse me. Could you ... please?' — ছবিতে সালমা ও মামুন পেন্সিল, শার্পনার ও আঁকার খাতা নিয়ে কথা বলছে; ভদ্র অনুরোধে Excuse me ও Could you ... please? ব্যবহার করা যায়।",
+        "2.1 Request sentences from the conversation: 'Can I use your sharpener, please?' (example), 'Can I see the pictures you have coloured?', 'Can you suggest a place where I can buy this?', 'Could you tell me how to get there?'",
+        "2.3 Direction phrases from the conversation: 'Go straight', 'turn left on the College Road', 'It is on the College Road, next to the government college', 'The library will be on your right.' 2.4 আরও phrases: Turn right. Go to the left. Go to the right. At your right. At your left. Opposite to the park. Behind the school.",
+        "4.3 Map work: Start from the point marked 'Start journey'. Walk straight along the road, then turn right at the first crossing and turn left at the next corner. The English Language Club is on your right. — ম্যাপের 'Start journey' বিন্দু থেকে সোজা হেঁটে প্রথম মোড়ে ডানে এবং পরের মোড়ে বামে ঘুরলে ডান দিকে English Language Club পাওয়া যাবে।"
+      ]
     }
   ],
   "title_bn": "Unit 11: Making Request (ভদ্র অনুরোধ ও দিকনির্দেশনা)",
   "title_en": "Unit 11: Making Request",
   "visuals": [
     {
-      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "description_bn": "ইংরেজি সংলাপের অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
       "id": "en5-vis-dialogue",
       "kind": "svg-eng-dialogue-lab",
       "pdf_page": 7,
       "title_bn": "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)"
     },
     {
-      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক অর্থ মিলিয়ে স্কোর করো।",
       "id": "en5-vis-match",
       "kind": "svg-eng-vocab-match",
       "pdf_page": 103,
@@ -483,6 +702,27 @@
       "meaning_bn": "পেছনে / বাইরে",
       "pdf_page": 65,
       "word_bn": "behind / outside"
+    },
+    {
+      "example_bn": "We make requests politely.",
+      "id": "en5-u11-xv-v1",
+      "meaning_bn": "অনুরোধ",
+      "pdf_page": 63,
+      "word_bn": "request"
+    },
+    {
+      "example_bn": "Mamun gave directions to Salma.",
+      "id": "en5-u11-xv-v2",
+      "meaning_bn": "দিকনির্দেশনা",
+      "pdf_page": 64,
+      "word_bn": "direction"
+    },
+    {
+      "example_bn": "We use prepositions to show location.",
+      "id": "en5-u11-xv-v3",
+      "meaning_bn": "পদান্বয়ী অব্যয় (স্থান বোঝায়)",
+      "pdf_page": 64,
+      "word_bn": "preposition"
     }
   ]
 }

@@ -42,6 +42,11 @@ import {
   EngVocabMatchLabSvg,
 } from "../visual3d/English2027InteractiveLabs";
 import {
+  IslamHarmonyLabSvg,
+  IslamPillarsLabSvg,
+  IslamTajweedLabSvg,
+} from "../visual3d/Islam2027InteractiveSvgs";
+import {
   MathArithStepLabSvg,
   MathDecimalLabSvg,
   MathMeasure3dLabSvg,
@@ -336,6 +341,12 @@ function renderVisualWidget(kind: string) {
       return <EngVocabMatchLabSvg />;
     case "svg-eng-story-sequencer":
       return <EngStorySequencerLabSvg />;
+    case "svg-islam-pillars-lab":
+      return <IslamPillarsLabSvg />;
+    case "svg-islam-tajweed-lab":
+      return <IslamTajweedLabSvg />;
+    case "svg-islam-harmony-lab":
+      return <IslamHarmonyLabSvg />;
     default:
       return null;
   }

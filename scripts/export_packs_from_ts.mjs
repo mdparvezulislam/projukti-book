@@ -26,3 +26,4 @@ await exportBook("bangla-5.js", "BANGLA_5_BOOK", "BANGLA_5_CURATED_CHAPTERS", "n
 await exportBook("bgs-5-2027.js", "BGS_5_BOOK_2027", "BGS_5_CHAPTERS_2027", "nctb-bgs-5-2026.json");
 await exportBook("math-5-2027.js", "MATH_5_BOOK_2027", "MATH_5_CHAPTERS_2027", "nctb-math-5-2026.json");
 await exportBook("english-5-2027.js", "ENGLISH_5_BOOK_2027", "ENGLISH_5_CHAPTERS_2027", "nctb-english-5-2026.json");
+await exportBook("islam-5-2027.js", "ISLAM_5_BOOK_2027", "ISLAM_5_CHAPTERS_2027", "nctb-islam-5-2026.json");

@@ -178,6 +178,13 @@ export const CHAPTER_ICON_MAP: Record<string, ChapterVisualMeta> = {
   "en5-u18": { icon: Sparkle, accent: "#b91c1c", soft: "#fee2e2", badge_bn: "Nakshi Kantha" },
   "en5-u19": { icon: Sun, accent: "#ea580c", soft: "#ffedd5", badge_bn: "Fable" },
   "en5-u20": { icon: PenTool, accent: "#0f766e", soft: "#ccfbf1", badge_bn: "Story Writing" },
+
+  // Class 5 Islam Education (2027 — ইসলাম শিক্ষা, ৫ অধ্যায়)
+  "is5-ch01": { icon: Sparkles, accent: "#0f766e", soft: "#ccfbf1", badge_bn: "আকাইদ ও ইবাদত" },
+  "is5-ch02": { icon: ScrollText, accent: "#b45309", soft: "#fef3c7", badge_bn: "নবি ও সাহাবিগণ" },
+  "is5-ch03": { icon: HeartHandshake, accent: "#047857", soft: "#d1fae5", badge_bn: "নৈতিক গুণাবলি" },
+  "is5-ch04": { icon: Globe2, accent: "#0369a1", soft: "#e0f2fe", badge_bn: "ধর্মীয় সম্প্রীতি" },
+  "is5-ch05": { icon: Sprout, accent: "#15803d", soft: "#dcfce7", badge_bn: "জীবজগৎ ও প্রকৃতি" },
 };
 
 export const SUBJECT_ICON_MAP: Record<string, ChapterVisualMeta> = {
@@ -189,6 +196,7 @@ export const SUBJECT_ICON_MAP: Record<string, ChapterVisualMeta> = {
   "বাংলাদেশ ও বিশ্বপরিচয়": { icon: Landmark, accent: "#6d28d9", soft: "#ede9fe", badge_bn: "বাওবি" },
   "সমাজ": { icon: MapPin, accent: "#6d28d9", soft: "#ede9fe", badge_bn: "বাওবি" },
   "পদার্থবিজ্ঞান": { icon: Atom, accent: "#1f4f9c", soft: "#dbeafe", badge_bn: "পদার্থবিজ্ঞান" },
+  "ইসলাম শিক্ষা": { icon: Sparkles, accent: "#0f766e", soft: "#ccfbf1", badge_bn: "ইসলাম শিক্ষা" },
 };
 
 export function getChapterMeta(chapterId: string, subjectBn: string, chapterNumber?: number): ChapterVisualMeta {

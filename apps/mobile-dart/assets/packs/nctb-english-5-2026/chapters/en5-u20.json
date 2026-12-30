@@ -30,6 +30,21 @@
         "5. Slowly, the water rose to the brim. The crow drank happily and flew away."
       ],
       "prompt_bn": "Write the complete story 'The Thirsty Crow' in your own words with Title & Moral (with Bangla)."
+    },
+    {
+      "conclusion_bn": "Therefore, a strong will and a clever mind can turn every difficulty into success. — দৃঢ় ইচ্ছা ও বুদ্ধিমত্তা প্রতিটি কঠিনকে সফলতায় বদলে দিতে পারে।",
+      "id": "en5-u20-xb1",
+      "intro_bn": "Where there is a will, there is a way—this proverb teaches us never to give up. — ইচ্ছা থাকলে উপায় হয়—এই প্রবাদটি আমাদের কখনো হাল ছাড়তে শেখায় না।",
+      "marks": 5,
+      "pdf_page": 113,
+      "points_bn": [
+        "1. The thirsty crow in the story did not lose hope even though the water was at the bottom of the jar. — গল্পের তৃষ্ণার্ত কাক পানি কলসের তলায় থাকা সত্ত্বেও আশা ছাড়েনি।",
+        "2. It looked around, found pebbles and dropped them one by one into the jar. — সে চারপাশে তাকিয়ে নুড়ি খুঁজে পেল এবং একে একে কলসে ফেলল।",
+        "3. Slowly, the water rose to the brim, and the crow drank water and flew away happily. — ধীরে ধীরে পানি কানায় উঠল; কাক পানি খেয়ে আনন্দে উড়ে গেল।",
+        "4. In our life too, a difficult problem can be solved by patience, thinking and hard work. — আমাদের জীবনেও ধৈর্য, চিন্তা ও পরিশ্রম দিয়ে কঠিন সমস্যার সমাধান করা যায়।",
+        "5. We should never give up when we fail at first; we should try again with a new idea. — প্রথমে ব্যর্থ হলেও হাল ছাড়া উচিত নয়; নতুন ভাবনা নিয়ে আবার চেষ্টা করা উচিত।"
+      ],
+      "prompt_bn": "Write a paragraph on 'Where There Is a Will, There Is a Way' in five sentences (5 marks)."
     }
   ],
   "chapter_id": "en5-u20",
@@ -72,7 +87,7 @@
       "title_bn": "3.2 Story Elements Mapped to 'The Crow and the Jar' (মূল বই p.109)"
     }
   ],
-  "content_hash": "sha256:2027e5420f000000000000000000000000000000000000000000000000000000",
+  "content_hash": "sha256:2027e5fa3e520cee000000000000000000000000000000000000000000000000",
   "cqs": [
     {
       "ai_generated": true,
@@ -83,34 +98,114 @@
       "reviewed": false,
       "reviewed_by": null,
       "source_citation": {
-        "pdf_page": 115,
-        "quote_bn": "The Crow and the Jar"
+        "pdf_page": 113,
+        "quote_bn": "picked up the pebbles one by one"
       },
-      "stem_bn": "A crow saw a jar on a hot day, but water was at the bottom. Using pebbles nearby, it raised the water to the brim, drank, and flew away happily.",
+      "stem_bn": "Read the extract: A crow was tired and thirsty. It flew here and there. It was looking for water. The crow suddenly saw a jar. The water was at the bottom of the jar. The crow saw some pebbles near the jar. It picked up the pebbles one by one with its beak and dropped them into the jar. The water rose to the brim.",
       "sub_questions": [
         {
-          "answer_outline_bn": "The main character of *The Crow and the Jar* was a **tired and thirsty crow** (একটি ক্লান্ত ও তৃষ্ণার্ত কাক).",
+          "answer_outline_bn": "The crow was flying here and there because it was **tired and thirsty and looking for water**. — কাকটি ক্লান্ত ও তৃষ্ণার্ত হয়ে পানির খোঁজে এদিক-ওদিক উড়ছিল।",
           "label": "ক",
           "marks": 1,
-          "prompt_bn": "What was the main character of the story?"
+          "prompt_bn": "Why was the crow flying here and there?"
         },
         {
-          "answer_outline_bn": "Setting and Problem of the story (Activity 3.2):\n1. **Setting / Plot:** On a hot day, in an open field, there was a jar with some small pebbles nearby.\n2. **Problem:** Water was right at the bottom of the jar, so the crow's beak could not reach it.",
+          "answer_outline_bn": "The crow saw some pebbles near the jar. It picked them up one by one with its beak and dropped them into the jar. The water rose to the brim, and the crow drank it.\nকাকটি নুড়ি পাথর একে একে ঠোঁটে করে কলসে ফেলেছিল; পানির উচ্চতা বেড়ে কানায় ওঠে এবং কাক পানি পান করে।",
           "label": "খ",
           "marks": 2,
-          "prompt_bn": "Write the setting and problem of the story."
+          "prompt_bn": "How did the crow solve its problem?"
         },
         {
-          "answer_outline_bn": "Structure of the story in three clear narrative parts:\n1. **Beginning:** A thirsty crow flew here and there looking for water and finally discovered a jar in an open field.\n2. **Middle:** Seeing water too low inside, the clever crow picked up pebbles one by one with its beak and dropped them in until the water rose to the brim.\n3. **End:** The crow drank the cool water happily and flew away refreshed.",
+          "answer_outline_bn": "1. **Patience:** It did not give up when the water was too low.\n2. **Observation:** It looked around and noticed the pebbles near the jar.\n3. **Clever thinking:** It dropped the pebbles into the jar so that the water rose to the brim.\nধৈর্য, পর্যবেক্ষণ ও বুদ্ধিমত্তা—এই গুণগুলোর কারণেই কাক সফল হয়েছিল।",
           "label": "গ",
           "marks": 3,
-          "prompt_bn": "Explain the Beginning, Middle, and End of this story."
+          "prompt_bn": "What qualities of the crow helped it to succeed? Write three points."
         },
         {
-          "answer_outline_bn": "Four-sentence story outline for **‘A Kind Boy and the Spotted Deer’** (Activity 4.1, p.110):\n1. One day, a kind boy saw a little spotted deer trapped inside a hunter's net in the forest.\n2. Feeling pity, he gently opened the ropes and set the frightened deer free.\n3. Later that evening, the boy lost his way home inside the dark, deep forest.\n4. Suddenly, the grateful deer returned with its stag friend and safely guided the boy right back to his village home!\nভালো কাজ ও দয়া কখনো বৃথা যায় না—তা সব সময় আমাদের কাছে ফিরে আসে।",
+          "answer_outline_bn": "1. One day, I could not find my favourite storybook before school.\n2. Instead of crying, I thought carefully about where I had last read it.\n3. I remembered that I had left it in the school library and went there to check.\n4. The book was there, and I felt proud that patience and thinking helped me solve the problem.\nএকদিন প্রিয় গল্পের বই খুঁজে না পেয়ে কাঁদার বদলে ভেবে দেখি, শেষ কোথায় পড়েছিলাম; লাইব্রেরিতে গিয়ে বইটি পেয়ে বুঝি ধৈর্য ও চিন্তা সমস্যা সমাধান করে।",
           "label": "ঘ",
           "marks": 4,
-          "prompt_bn": "Write a 4-sentence story outline about 'A Kind Boy and the Deer' (4.1)."
+          "prompt_bn": "Write four sentences about a problem you solved by thinking patiently."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e520c2e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u20-cq2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 114,
+        "quote_bn": "character, plot, problem, solution, ending, title"
+      },
+      "stem_bn": "Read the story elements: Character — a crow; Setting — a hot day, an open field, a jar and some pebbles; Problem — the water was at the bottom of the jar; Solution — the crow dropped pebbles into the jar; Ending — the crow drank water and flew away happily.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "A good story has **six elements**: character, plot/setting, problem, solution, ending and title. — একটি ভালো গল্পের ছয়টি উপাদান থাকে।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "How many elements does a good story have?"
+        },
+        {
+          "answer_outline_bn": "Problem: The crow was thirsty, but the water was at the bottom of the jar and it could not reach it.\nSolution: It dropped pebbles into the jar one by one, so the water rose to the brim.\nসমস্যা: পানির স্তর খুব নিচে ছিল; সমাধান: নুড়ি ফেলে পানি ওপরে তোলা।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "What is the problem and the solution in 'The Crow and the Jar'?"
+        },
+        {
+          "answer_outline_bn": "1. **Character** — the crow, who was thirsty and clever.\n2. **Problem** — the water was too low in the jar.\n3. **Solution** — the crow dropped pebbles into the jar to raise the water.\nচরিত্র, সমস্যা ও সমাধান—গল্পের এই তিনটি উপাদান ‘The Crow and the Jar’ থেকে ব্যাখ্যা করা হলো।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Name three elements of a story and explain them with examples from the story."
+        },
+        {
+          "answer_outline_bn": "1. First, I will choose a title and introduce the main characters and the setting.\n2. Then, I will describe a problem or challenge faced by the characters.\n3. Next, I will show how the characters try to solve the problem.\n4. Finally, I will write a happy or meaningful ending with a clear moral.\nপ্রথমে শিরোনাম ও চরিত্র-পটভূমি, তারপর সমস্যা, সমাধানের চেষ্টা এবং শেষে অর্থপূর্ণ সমাপ্তি—এভাবেই গল্পের পরিকল্পনা করব।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write four sentences about how you would plan a story of your own."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e520c3e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u20-cq3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 117,
+        "quote_bn": "spotted deer"
+      },
+      "stem_bn": "Read the picture story: A kind boy saw a little spotted deer trapped in a hunter's net. He freed the deer. Later, the boy lost his way in the dark forest. The grateful deer returned with a stag and guided him safely home.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The kind boy saved a **little spotted deer** trapped in a hunter's net. — দয়ালু বালকটি শিকারের জালে আটকে পড়া একটি ছোট চিত্রা হরিণকে বাঁচিয়েছিল।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What animal did the kind boy save?"
+        },
+        {
+          "answer_outline_bn": "When the boy lost his way in the dark forest, the grateful deer returned with a stag and guided him safely out of the forest to his home.\nবালকটি অন্ধকার বনে পথ হারালে কৃতজ্ঞ হরিণটি একটি পুরুষ হরিণের সাথে ফিরে এসে তাকে নিরাপদে বাড়ি পৌঁছে দেয়।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "How did the deer help the boy later?"
+        },
+        {
+          "answer_outline_bn": "1. Kindness is never wasted; a good deed always comes back to us.\n2. We should help helpless animals and protect them from danger.\n3. Gratitude and friendship can solve even our biggest problems.\nভালো কাজ কখনো বৃথা যায় না; অসহায় প্রাণীদের সাহায্য করা উচিত এবং কৃতজ্ঞতা বড় সমস্যার সমাধান করে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "What is the moral of the picture story? Write three points."
+        },
+        {
+          "answer_outline_bn": "1. Last month, I saw a small boy crying near our school gate because he had lost his school bag.\n2. I helped him look for the bag and asked his class teacher for help.\n3. We found the bag in the playground, and the boy smiled with joy.\n4. His gratitude made me feel very happy, and I learned that helping others brings real joy.\nগত মাসে স্কুলের গেটে ব্যাগ হারানো এক ছোট ছেলেকে দেখে সাহায্য করি; ব্যাগ পাওয়ার পর তার হাসি দেখে বুঝি, অন্যকে সাহায্য করলে সত্যিকারের আনন্দ মেলে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write four sentences about a time when someone helped you or you helped someone."
         }
       ]
     }
@@ -325,6 +420,98 @@
         "pdf_page": 118,
         "quote_bn": "Slow but steady wins the race."
       }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5201e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "কাকটি কলসের কাছে কিছু নুড়ি পাথর দেখতে পেয়েছিল, যা পানির উচ্চতা বাড়াতে কাজে লাগে।",
+      "id": "en5-u20-xm1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Some flowers",
+        "Some pebbles",
+        "A big fish",
+        "A small boy"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did the crow see near the jar?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 113,
+        "quote_bn": "It saw some pebbles near the jar."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 0,
+      "content_hash": "sha256:20272e5202e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "বইয়ের 3.2 অনুযায়ী গল্পের পরিকল্পনার চারটি অংশ: Title, Beginning, Middle ও End।",
+      "id": "en5-u20-xm2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Title, beginning, middle and end",
+        "Characters, money, house and boat",
+        "Morning, noon, evening and night",
+        "See, hear, smell and taste"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What are the four parts of planning a story?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 115,
+        "quote_bn": "the title, the beginning, the middle, and the end"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5203e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "Setting হলো গল্প ঘটে যাওয়ার সময় ও স্থান—যেমন গরমের দিন, খোলা মাঠ ও কলসের পাশের নুড়ি।",
+      "id": "en5-u20-xm3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "The name of the writer",
+        "The time and place where the story happens",
+        "The prize of the story",
+        "The last sentence only"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is the 'setting' of a story?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 114,
+        "quote_bn": "when, where and/or how does it happen?"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5204e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "দয়ালু বালক হরিণের বাঁচানো�ျေးလাপ এভাবে দেয় যে সে হরিণের সাথে বন থেকে বের হওয়ার পথ দেখিয়ে দেয়।",
+      "id": "en5-u20-xm4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "By giving him money",
+        "By guiding him out of the forest with a stag",
+        "By singing a song",
+        "By building him a house"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "In the picture story 4.1, how did the deer thank the kind boy?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 116,
+        "quote_bn": "spotted deer"
+      }
     }
   ],
   "pdf_page_count": 118,
@@ -365,6 +552,13 @@
       "marks": 2,
       "pdf_page": 113,
       "prompt_bn": "What is the moral of 'The Crow and the Jar'?"
+    },
+    {
+      "answer_bn": "The crow looked around and saw some pebbles near the jar. It picked them up one by one with its beak and dropped them into the jar until the water rose to the brim.\nকলসের তলায় পানি দেখে কাকটি চারপাশে তাকিয়ে নুড়ি খুঁজে নেয় এবং ঠোঁটে করে একে একে কলসে ফেলে পানিকে কানায় তোলে।",
+      "id": "en5-u20-xs1",
+      "marks": 2,
+      "pdf_page": 113,
+      "prompt_bn": "Extra: What did the crow do after it saw the water at the bottom of the jar?"
     }
   ],
   "subject_bn": "English",
@@ -388,6 +582,29 @@
         "4.1 Picture Story Outline (p.110 — **A Kind Boy and the Spotted Deer**): (a) A little deer trapped in a hunter's net in the forest → (b) A kind boy cuts/opens the net and frees the deer → (c) The happy deer runs away → (d) Later, the boy loses his way in the dark forest → (e) The grateful deer returns with its stag friend → (f) They safely guide the boy out to his village home!",
         "বইয়ের শেষ প্রচ্ছদের প্রবাদ (PDF p.118): **Slow but steady wins the race.** (ধীর কিন্তু অবিচল ব্যক্তিই দৌড়ে জেতে।)"
       ]
+    },
+    {
+      "heading_bn": "Book Activities 1.1–1.2: Picture Story 'The Crow and the Jar' Captions (বই: p.106)",
+      "pdf_page": 112,
+      "points_bn": [
+        "1.1 Picture discussion: The six pictures show a thirsty crow, a jar with a little water, some pebbles, the crow dropping pebbles into the jar, the water rising and the crow drinking water happily. — ছবিগুলোতে তৃষ্ণার্ত কাক, অল্প পানি ভরা কলস, নুড়ি পাথর, কলসে নুড়ি ফেলা, পানি ওপরে ওঠা ও কাকের পানি পান করার দৃশ্য আছে।",
+        "1.2 Picture captions: 1. The crow was looking for water. (given) 2. The crow saw a jar. 3. The crow sat on the edge of the jar and looked inside. 4. The water was at the bottom of the jar. 5. The crow saw some pebbles near the jar. 6. The crow picked up the pebbles one by one and dropped them into the jar. 7. The water rose to the brim. 8. The crow drank the water and flew away happily.",
+        "Story sequence: A thirsty crow looked for water → found a jar → water was too low to reach → saw pebbles → dropped pebbles into the jar → water rose to the brim → drank water and flew away. — ঘটনার ধারাবাহিক ক্রম অনুসরণ করে গল্পটি সাজানো হয়েছে।",
+        "Title ideas: 'The Crow and the Jar' or 'The Thirsty Crow' or 'The Clever Crow'. — গল্পের মূল চরিত্র, ঘটনা বা শিক্ষা থেকে শিরোনাম বেছে নেওয়া যায়।"
+      ]
+    },
+    {
+      "heading_bn": "Book Activity 3.2: Six Story Elements Applied to 'The Crow and the Jar' (বই: p.109)",
+      "pdf_page": 115,
+      "points_bn": [
+        "1. **Character:** a crow. — মূল চরিত্র একটি কাক।",
+        "2. **Plot or setting:** a hot day, an open field, a jar and some pebbles near the jar. — কাহিনির পটভূমি: গরমের দিন, খোলা মাঠ, একটি কলস ও পাশে নুড়ি।",
+        "3. **Problem or challenge:** The crow was thirsty, but the water was at the bottom of the jar and its beak could not reach it. — সমস্যা: কাক তৃষ্ণার্ত, কিন্তু কলসের তলায় থাকা পানিতে ঠোঁট পৌঁছায় না।",
+        "4. **Solution:** The crow saw some pebbles near the jar, picked them up one by one with its beak and dropped them into the jar. The water rose to the brim. — সমাধান: কাক নুড়ি একে একে কলসে ফেলে পানিকে কানায় তুলে আনে।",
+        "5. **Ending:** The crow drank the water and flew away happily. — সমাপ্তি: কাক পানি খেয়ে আনন্দে উড়ে যায়।",
+        "6. **Title:** The Crow and the Jar / The Thirsty Crow. — শিরোনাম: ‘দ্য ক্রো অ্যান্ড দ্য জার’ বা ‘দ্য থার্স্টি ক্রো’।",
+        "Four parts of planning a story: **Title → Beginning (characters and setting) → Middle (problem and what the characters do) → End (solution and ending)**. — গল্পের চারটি অংশ: শিরোনাম, সূচনা, মধ্য ও শেষ।"
+      ]
     }
   ],
   "title_bn": "Unit 20: Writing a Story (গল্প লেখা: তৃষ্ণার্ত কাক ও দয়ালু বালক)",
@@ -401,7 +618,7 @@
       "title_bn": "Story Builder: Sequence & Plot (গল্প সাজানো ল্যাব)"
     },
     {
-      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক অর্থ মিলিয়ে স্কোর করো।",
       "id": "en5-vis-match",
       "kind": "svg-eng-vocab-match",
       "pdf_page": 103,
@@ -492,6 +709,27 @@
       "meaning_bn": "কৃতজ্ঞ",
       "pdf_page": 116,
       "word_bn": "grateful"
+    },
+    {
+      "example_bn": "The crow picked up the pebbles one by one.",
+      "id": "en5-u20-xv-v1",
+      "meaning_bn": "নুড়ি পাথর",
+      "pdf_page": 113,
+      "word_bn": "pebble"
+    },
+    {
+      "example_bn": "The water rose to the brim of the jar.",
+      "id": "en5-u20-xv-v2",
+      "meaning_bn": "কানায় / প্রান্ত",
+      "pdf_page": 113,
+      "word_bn": "brim"
+    },
+    {
+      "example_bn": "Follow the sequence of the pictures.",
+      "id": "en5-u20-xv-v3",
+      "meaning_bn": "ধারাবাহিক ক্রম",
+      "pdf_page": 112,
+      "word_bn": "sequence"
     }
   ]
 }

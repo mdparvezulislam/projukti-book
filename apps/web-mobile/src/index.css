@@ -636,6 +636,24 @@ dialog::backdrop {
   --subj-line: #3e2e6b;
 }
 
+[data-subject="islam"] {
+  --subj-wall: #99f6e4;
+  --subj-pale: #f0fdf9;
+  --subj-sun: #064e3b;
+  --subj-hot: #b45309;
+  --subj-ink: #042f2e;
+  --subj-line: #a7f3d0;
+  --subj-tile: #99f6e4;
+}
+.dark [data-subject="islam"] {
+  --subj-wall: #0f3d36;
+  --subj-pale: #082421;
+  --subj-sun: #052e27;
+  --subj-hot: #fbbf24;
+  --subj-ink: #ccfbf1;
+  --subj-line: #115e59;
+}
+
 .rethink-inner {
   width: 100%;
   max-width: var(--guide-max-w, 100%);

@@ -28,6 +28,21 @@
         "4. Students use spades, rakes, and sickles to clean weeds and add compost. (শিক্ষার্থীরা কোদাল, আঁচড়া ও কাস্তে দিয়ে আগাছা তোলে ও জৈব সার দেয়।)"
       ],
       "prompt_bn": "Write a short paragraph on 'Our School Garden' (5 full sentences + Bangla)."
+    },
+    {
+      "conclusion_bn": "A little care every day will turn the empty land into a lovely green garden for everyone. — প্রতিদিনের সামান্য যত্নেই খালি জমিটি সবার জন্য সুন্দর সবুজ বাগানে পরিণত হবে।",
+      "id": "en5-u02-xb1",
+      "intro_bn": "A garden makes a school beautiful and gives us fresh air, flowers and joy. — বাগান স্কুলকে সুন্দর করে এবং আমাদের বিশুদ্ধ বাতাস, ফুল ও আনন্দ দেয়।",
+      "marks": 5,
+      "pdf_page": 17,
+      "points_bn": [
+        "1. First, I would clean the land, remove stones and make a strong fence around it. — প্রথমে জমি পরিষ্কার করে পাথর সরাব এবং চারপাশে মজবুত বেড়া দেব।",
+        "2. Then, I would dig the soil with a spade, add compost and make the soil fertile. — এরপর কোদাল দিয়ে মাটি খুঁড়ে জৈব সার মিশিয়ে মাটি উর্বর করব।",
+        "3. I would plant roses, sunflowers, jasmines and marigolds in rows. — সারি সারি গোলাপ, সূর্যমুখী, জুঁই ও গাঁদা লাগাব।",
+        "4. Every day, my friends and I would water the plants, remove weeds and keep the garden clean. — প্রতিদিন বন্ধুদের সাথে গাছে পানি দেব, আগাছা তুলব ও বাগান পরিষ্কার রাখব।",
+        "5. We would use a set of gardening tools carefully and never pluck flowers or harm butterflies and birds. — বাগানের যন্ত্রপাতি যত্নে ব্যবহার করব এবং ফুল ছিঁড়ব না বা প্রজাপতি-পাখির ক্ষতি করব না।"
+      ],
+      "prompt_bn": "Suppose you are given a small piece of land in your school. Write five sentences about how you would make and care for a garden there (5 marks)."
     }
   ],
   "chapter_id": "en5-u02",
@@ -97,7 +112,7 @@
       "title_bn": "Collective Nouns Complete List (সমষ্টিবাচক বিশেষ্যের তালিকা — p.9)"
     }
   ],
-  "content_hash": "sha256:2027e5402f000000000000000000000000000000000000000000000000000000",
+  "content_hash": "sha256:2027e5fa3e502cee000000000000000000000000000000000000000000000000",
   "cqs": [
     {
       "ai_generated": true,
@@ -109,33 +124,113 @@
       "reviewed_by": null,
       "source_citation": {
         "pdf_page": 13,
-        "quote_bn": "spades, rakes, and sickles"
+        "quote_bn": "A swarm of butterflies"
       },
-      "stem_bn": "Students of Class Five work together in their school garden with spades, rakes, and sickles. They add compost to the soil and watch a swarm of butterflies dancing over roses and marigolds.",
+      "stem_bn": "Read the extract: A swarm of butterflies dances over the flowers in our school garden. An army of frogs lives in a ditch near the corner. Students use a set of gardening tools—spades, rakes and sickles—to clean the garden.",
       "sub_questions": [
         {
-          "answer_outline_bn": "The collective noun **a swarm of butterflies** describes the group of butterflies dancing over the flowers.",
+          "answer_outline_bn": "The collective noun is **a swarm of butterflies**. — প্রজাপতির ঝাঁক বোঝাতে a swarm of butterflies ব্যবহৃত হয়েছে।",
           "label": "ক",
           "marks": 1,
           "prompt_bn": "Which collective noun describes the butterflies?"
         },
         {
-          "answer_outline_bn": "Students use three main gardening tools to care for the school garden:\n1. **Spades** (কোদাল) to dig and loosen the soil.\n2. **Rakes and sickles** (আঁচড়া ও কাস্তে) to gather dry leaves and cut away weeds.",
+          "answer_outline_bn": "The students use three main gardening tools:\n1. **Spades** — to dig and loosen the soil.\n2. **Rakes** — to gather dry leaves and level the soil.\n3. **Sickles** — to cut grass and remove weeds.\nএই তিনটি যন্ত্র বাগানের মাটি তৈরি, পাতা সংগ্রহ ও আগাছা পরিষ্কার করতে ব্যবহৃত হয়।",
           "label": "খ",
           "marks": 2,
-          "prompt_bn": "Mention two gardening tools used by the students."
+          "prompt_bn": "Name three gardening tools used by the students."
         },
         {
-          "answer_outline_bn": "Removing weeds and adding compost keep the garden healthy for three reasons:\n1. **Weeds Take Nutrients:** Weeds steal water, sunlight, and nutrients from flowering plants, slowing their growth.\n2. **Fertile Soil:** Compost (জৈব সার) adds natural nutrients to make the soil soft and fertile.\n3. **Better Blooms:** Healthy soil helps roses, sunflowers, jasmines, and marigolds bloom brightly and attract butterflies.\nআগাছা তুলে ও জৈব সার দিলে মাটি উর্বর থাকে এবং গাছে সুন্দর ফুল ফোটে।",
+          "answer_outline_bn": "1. **Weeds steal food:** Weeds take water, sunlight and nutrients from the flowering plants, so removing them helps the flowers grow well.\n2. **Fertile soil:** Compost adds natural nutrients and makes the soil soft and fertile.\n3. **Healthy plants:** Clean, fertile soil gives plants more strength to bloom brightly and attract butterflies and birds.\nআগাছা জল-খাদ্য কেড়ে নেয়; জৈব সার মাটি উর্বর করে—তাই দুটোই বাগানের জন্য জরুরি।",
           "label": "গ",
           "marks": 3,
-          "prompt_bn": "Explain why adding compost and removing weeds are necessary."
+          "prompt_bn": "Why is removing weeds and adding compost important for a garden? Write three points."
         },
         {
-          "answer_outline_bn": "Common Nouns vs Collective Nouns separated clearly from both sentences:\n1. **Sentence (i):** *A herd of deer ran into the forest.*\n   • **Collective Noun:** `herd` (names a specific group of deer)\n   • **Common Nouns:** `deer`, `forest` (general names of animal and place)\n2. **Sentence (ii):** *A pair of shoes is under the bed.*\n   • **Collective Noun:** `pair` (names a matching group of two)\n   • **Common Nouns:** `shoes`, `bed` (general names of objects)\nএককভাবে সাধারণ নাম হলে Common Noun, আর সমষ্টি বা দলের নাম হলে Collective Noun।",
+          "answer_outline_bn": "1. **A herd of deer ran into the forest.**\n• Collective noun: **herd** — it names a group of deer.\n• Common nouns: **deer, forest** — general names of an animal and a place.\n2. **A pair of shoes is under the bed.**\n• Collective noun: **pair** — it names a group of two matching shoes.\n• Common nouns: **shoes, bed** — general names of objects.\nএকক সাধারণ নাম common noun, আর দল বা সমষ্টির নাম collective noun।",
           "label": "ঘ",
           "marks": 4,
-          "prompt_bn": "Separate Common Nouns and Collective Nouns from: (i) A herd of deer ran into the forest. (ii) A pair of shoes is under the bed."
+          "prompt_bn": "Identify the common nouns and collective nouns: (i) A herd of deer ran into the forest. (ii) A pair of shoes is under the bed."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e502c2e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u02-cq2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 13,
+        "quote_bn": "We take care of the garden regularly."
+      },
+      "stem_bn": "Read the extract: Our school garden has roses, sunflowers, jasmines and marigolds. On a particular day, students from every class clean the garden together. They water the plants, remove weeds and add compost to the soil.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The students add **compost** to the soil to make it fertile. — শিক্ষার্থীরা মাটি উর্বর করতে জৈব সার (compost) দেয়।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What do students add to the soil to make it fertile?"
+        },
+        {
+          "answer_outline_bn": "They water the plants, remove weeds and add compost to the soil. On a particular day, students from every class work together to clean the garden.\nতারা গাছে পানি দেয়, আগাছা তোলে ও জৈব সার দেয়; নির্দিষ্ট দিনে সব শ্রেণির শিক্ষার্থীরা একসাথে বাগান পরিষ্কার করে।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "How do the students take care of the garden?"
+        },
+        {
+          "answer_outline_bn": "1. **Water and clean:** Water the plants regularly and pick up dry leaves and rubbish from the garden.\n2. **Remove weeds and add compost:** Pull out weeds and mix compost into the soil so the plants get enough food.\n3. **Protect plants and animals:** Do not pluck flowers or break branches; do not harm butterflies, birds or frogs that live there.\nনিয়মিত পরিচর্যা, আগাছা পরিষ্কার ও প্রাণীদের রক্ষা করলে বাগান সুন্দর থাকে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Write three ways to keep your school garden beautiful."
+        },
+        {
+          "answer_outline_bn": "1. I would clean the empty space and make a low fence around it with my friends.\n2. We would dig the soil with spades, add compost and plant rose, marigold and sunflower seeds.\n3. Every day, a group of students would water the plants and remove the weeds.\n4. We would place a small signboard saying 'Keep our garden green and clean' and invite every class to care for it.\nআমরা খালি জায়গা পরিষ্কার করে বেড়া দেব, মাটি খুঁড়ে ফুলের চারা লাগাব, প্রতিদিন পানি দেব এবং সবার জন্য একটি সুন্দর সবুজ বাগান গড়ব।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Imagine there is an empty space beside your classroom. Write four sentences about how you would make a garden there."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e502c3e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u02-cq3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 16,
+        "quote_bn": "flock, crowd, pair, set"
+      },
+      "stem_bn": "Read the following: A flock of birds is sitting on the trees. A set of gardening tools is in the shed. The students of Class Five are cleaning the school garden.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "A collective noun is the name of a group of people, animals or things. — একদল মানুষ, প্রাণী বা বস্তুর সমষ্টির নামকে collective noun বলে।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What is a collective noun?"
+        },
+        {
+          "answer_outline_bn": "1. We saw a **flock** of birds on the trees.\n2. She bought a **pair** of shoes.\nflock পাখির ঝাঁক এবং pair দুটি মিলিত জিনিসের জোড়া বোঝায়।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Fill in the blanks: (i) We saw a _____ of birds on the trees. (ii) She bought a _____ of shoes."
+        },
+        {
+          "answer_outline_bn": "1. It is raining outside.\n2. The stars twinkle brightly at night.\n3. Beautiful flowers bloom in the garden.\nবাক্যে subject ও verb-এর সঠিক ক্রম মেনে শব্দ সাজালেই অর্থপূর্ণ বাক্য তৈরি হয়।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Rearrange the words to make meaningful sentences: (i) is / raining / it / outside (ii) the / stars / twinkle / at night / brightly (iii) in the garden / beautiful / flowers / bloom"
+        },
+        {
+          "answer_outline_bn": "1. A **flock** of birds is sitting on the **trees** in the zoo.\n2. A **herd** of deer is eating grass on the **field**.\n3. The **children** are watching a **swarm** of butterflies.\n4. We saw a **pair** of **rabbits** near the **fence**.\nএখানে flock, herd, swarm ও pair হলো collective nouns; trees, field, children, rabbits ও fence হলো common nouns।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write four sentences about a zoo or a farm. Use two common nouns and two collective nouns, and mark them."
         }
       ]
     }
@@ -178,6 +273,50 @@
       ],
       "pdf_page": 16,
       "title_bn": "4.1 Fill in the Blanks with Collective Nouns (মূল বই — p.10)",
+      "word_bank": [
+        "swarm",
+        "flock",
+        "crowd",
+        "pair",
+        "set"
+      ]
+    },
+    {
+      "id": "en5-u02-fb2",
+      "items": [
+        {
+          "answer_bn": "crowd",
+          "id": "en5-u02-fb2-1",
+          "pdf_page": 16,
+          "prompt_bn": "A _____ of people is working in the field."
+        },
+        {
+          "answer_bn": "swarm",
+          "id": "en5-u02-fb2-2",
+          "pdf_page": 16,
+          "prompt_bn": "We saw a _____ of butterflies flying over the flowers."
+        },
+        {
+          "answer_bn": "flock",
+          "id": "en5-u02-fb2-3",
+          "pdf_page": 16,
+          "prompt_bn": "There is a _____ of birds on the trees."
+        },
+        {
+          "answer_bn": "set",
+          "id": "en5-u02-fb2-4",
+          "pdf_page": 16,
+          "prompt_bn": "We used a _____ of gardening tools to clean the garden."
+        },
+        {
+          "answer_bn": "pair",
+          "id": "en5-u02-fb2-5",
+          "pdf_page": 16,
+          "prompt_bn": "She bought a _____ of shoes."
+        }
+      ],
+      "pdf_page": 16,
+      "title_bn": "Book Activity 4.1: Choose the Correct Collective Noun (p.10)",
       "word_bank": [
         "swarm",
         "flock",
@@ -350,6 +489,98 @@
         "pdf_page": 16,
         "quote_bn": "A band of musicians"
       }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5021e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "বইয়ে ‘An army of frogs lives there’—ব্যাঙের দলের জন্য army ব্যবহৃত হয়েছে।",
+      "id": "en5-u02-xm1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "flock",
+        "army",
+        "swarm",
+        "pair"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which collective noun is used for a group of frogs?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 13,
+        "quote_bn": "An army of frogs lives there."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5022e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "একসেট বাগানের যন্ত্রপাতি বোঝাতে a set of gardening tools বলা হয়।",
+      "id": "en5-u02-xm2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "flock",
+        "pair",
+        "set",
+        "swarm"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Complete: 'We used a _____ of gardening tools.'",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 16,
+        "quote_bn": "a set of gardening tools"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5023e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "swarm (ঝাঁক) একদল প্রজাপতি বা মৌমাছির সমষ্টিকে বোঝায়; বাকিগুলো সাধারণ/common noun।",
+      "id": "en5-u02-xm3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "garden",
+        "flower",
+        "swarm",
+        "rose"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which word is a collective noun?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 15,
+        "quote_bn": "A swarm of butterflies"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5024e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "garden একটি সাধারণ স্থানের নাম; army, flock ও band হলো collective noun।",
+      "id": "en5-u02-xm4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "army",
+        "flock",
+        "garden",
+        "band"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which word is a common noun?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 15,
+        "quote_bn": "school, garden, flower, plant"
+      }
     }
   ],
   "pdf_page_count": 118,
@@ -390,6 +621,20 @@
       "marks": 2,
       "pdf_page": 15,
       "prompt_bn": "What is a collective noun? Give three examples."
+    },
+    {
+      "answer_bn": "On a particular day, students from each class work together. They remove the weeds, water the plants and clean the garden. — নির্দিষ্ট দিনে প্রতিটি শ্রেণির শিক্ষার্থীরা একসাথে আগাছা তোলে, গাছে পানি দেয় ও বাগান পরিষ্কার করে।",
+      "id": "en5-u02-xs1",
+      "marks": 2,
+      "pdf_page": 13,
+      "prompt_bn": "Extra: What do students do on a particular day to keep the garden clean?"
+    },
+    {
+      "answer_bn": "The writer says so because the garden is full of beautiful flowers, butterflies, birds and green plants. It gives them joy and happiness. — বাগানটি ফুল, প্রজাপতি, পাখি ও গাছপালায় ভরা; এটি তাদের আনন্দ দেয় বলে তারা বাগান ভালোবাসে।",
+      "id": "en5-u02-xs2",
+      "marks": 2,
+      "pdf_page": 13,
+      "prompt_bn": "Extra: Why does the writer say 'We love our school garden'?"
     }
   ],
   "subject_bn": "English",
@@ -442,13 +687,23 @@
         "i. My sister always shares her toys with me. (আমার বোন সবসময় তার খেলনা আমার সাথে ভাগ করে নেয়।)",
         "j. I like to draw colorful pictures. (আমি রঙিন ছবি আঁকতে পছন্দ করি।)"
       ]
+    },
+    {
+      "heading_bn": "Book Activities 4.1 & 4.4: Collective Nouns in Blanks and Guided Writing (বই: p.10–11)",
+      "pdf_page": 16,
+      "points_bn": [
+        "4.1 Fill in the blanks with the correct collective nouns (swarm, flock, crowd, pair, set): a. A **crowd** of people is working in the field. b. We saw a **swarm** of butterflies flying over the flowers. c. There is a **flock** of birds on the trees. d. We used a **set** of gardening tools to clean the garden. e. She bought a **pair** of shoes.",
+        "4.1-এর কারণ: crowd = 사람ের দল, swarm = প্রজাপতি/মৌমাছির ঝাঁক, flock = পাখির ঝাঁক, set = একসেট জিনিস, pair = জোড়া।",
+        "4.4 Model answer: A herd of cows is grazing in the green field. A flock of birds is flying over the pond. A swarm of bees is sitting on the mango tree. A pair of ducks is swimming in the water. — এখানে herd, flock, swarm, pair হলো collective noun; cow, field, bird, pond, bee, tree, duck, water হলো common noun।",
+        "4.4 Task: Imagine you are visiting a farm or a zoo. Write four sentences using common nouns and collective nouns. Underline the common nouns and circle the collective nouns. — তুমি একটি খামার বা চিড়িয়াখানায় বেড়াতে গেছ; সেখানে যা দেখো তার চারটি বাক্য লেখো।"
+      ]
     }
   ],
   "title_bn": "Unit 2: Our School Garden (আমাদের স্কুলের বাগান)",
   "title_en": "Unit 2: Our School Garden",
   "visuals": [
     {
-      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক অর্থ মিলিয়ে স্কোর করো।",
       "id": "en5-vis-match",
       "kind": "svg-eng-vocab-match",
       "pdf_page": 103,
@@ -553,6 +808,20 @@
       "meaning_bn": "ফুলের তোড়া",
       "pdf_page": 15,
       "word_bn": "bouquet"
+    },
+    {
+      "example_bn": "The garden gives us joy and happiness.",
+      "id": "en5-u02-xv-v1",
+      "meaning_bn": "আনন্দ / খুশি",
+      "pdf_page": 13,
+      "word_bn": "joy"
+    },
+    {
+      "example_bn": "The garden gives us joy and happiness.",
+      "id": "en5-u02-xv-v2",
+      "meaning_bn": "সুখ / আনন্দ",
+      "pdf_page": 13,
+      "word_bn": "happiness"
     }
   ]
 }

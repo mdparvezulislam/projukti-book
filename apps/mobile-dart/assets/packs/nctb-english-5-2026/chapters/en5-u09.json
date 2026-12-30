@@ -15,6 +15,36 @@
         "Last date of submission: **20 May 2027** to the class captain or English teacher."
       ],
       "prompt_bn": "4.1 Write a Notice inviting students to submit writings for a Wall Magazine (মূল বই p.51)."
+    },
+    {
+      "conclusion_bn": "Signed: Head Teacher, Government Primary School, Dhaka. — ইতি, প্রধান শিক্ষক।",
+      "id": "en5-u09-xb1",
+      "intro_bn": "GOVERNMENT PRIMARY SCHOOL, DHAKA | NOTICE | Date: 10 January 2027 | Subject: Annual Sports Day.",
+      "marks": 5,
+      "pdf_page": 57,
+      "points_bn": [
+        "1. All students of Class Five are informed that our school's Annual Sports Day will be held on 25 January 2027. — পঞ্চম শ্রেণির সব শিক্ষার্থীকে জানানো যাচ্ছে যে ২৫ জানুয়ারি ২০২৭ আমাদের বার্ষিক ক্রীড়া দিবস অনুষ্ঠিত হবে।",
+        "2. The events are the 100-metre race and the tennis ball throw for boys and girls. — ইভেন্টগুলো হলো ছেলে ও মেয়েদের ১০০ মিটার দৌড় ও টেনিস বল থ্রো।",
+        "3. Interested students should give their names to their class teacher by 20 January 2027. — আগ্রহী শিক্ষার্থীরা ২০ জানুয়ারি ২০২৭ এর মধ্যে শ্রেণিশিক্ষকের কাছে নাম জমা দেবে।",
+        "4. All participants must come to the school field at 9:00 a.m. on the day of the sports. — অংশগ্রহণকারীদের ক্রীড়া দিবসের দিন সকাল ৯টায় স্কুল মাঠে আসতে হবে।",
+        "5. The head teacher will give prizes to the winners. — বিজয়ীদের প্রধান শিক্ষক পুরস্কার দেবেন।"
+      ],
+      "prompt_bn": "Write a notice for your school notice board inviting students to take part in the Annual Sports Day (5 marks)."
+    },
+    {
+      "conclusion_bn": "It was a day full of excitement and happiness for all of us. — সেদিনটি আমাদের সবার জন্য আনন্দ ও উৎসাহে ভরা ছিল।",
+      "id": "en5-u09-xb2",
+      "intro_bn": "The Annual Sports Day is a joyful day in our school life. — বার্ষিক ক্রীড়া দিবস আমাদের স্কুলজীবনের আনন্দময় দিন।",
+      "marks": 5,
+      "pdf_page": 53,
+      "points_bn": [
+        "1. Last year, our Annual Sports Day was held on our school field in the month of January. — গত বছর জানুয়ারি মাসে আমাদের স্কুল মাঠে বার্ষিক ক্রীড়া দিবস অনুষ্ঠিত হয়।",
+        "2. The field was decorated with colourful flags and a loudspeaker announced the events. — মাঠ রঙিন পতাকায় সাজানো হয়েছিল এবং লাউডস্পিকার থেকে ইভেন্ট ঘোষণা করা হয়েছিল।",
+        "3. Students took part in the 100-metre race and the tennis ball throw. — শিক্ষার্থীরা ১০০ মিটার দৌড় ও টেনিস বল থ্রো-তে অংশ নেয়।",
+        "4. My friend Sumon ran fast and won the first prize in the 100-metre race. — আমার বন্ধু সুমন দ্রুত দৌড়ে ১০০ মিটার দৌড়ে প্রথম পুরস্কার জিতেছিল।",
+        "5. The head teacher gave prizes, and all of us clapped and cheered happily. — প্রধান শিক্ষক পুরস্কার দিলেন এবং আমরা সবাই হাততালি দিয়ে আনন্দ করলাম।"
+      ],
+      "prompt_bn": "Write a short paragraph about your school's Annual Sports Day in five sentences (5 marks)."
     }
   ],
   "chapter_id": "en5-u09",
@@ -59,7 +89,7 @@
       "title_bn": "Annual Sports Day Complete Schedule (১.২ — রঙ, দিক ও সময় ছক, p.48)"
     }
   ],
-  "content_hash": "sha256:2027e5409f000000000000000000000000000000000000000000000000000000",
+  "content_hash": "sha256:2027e5fa3e509cee000000000000000000000000000000000000000000000000",
   "cqs": [
     {
       "ai_generated": true,
@@ -70,34 +100,114 @@
       "reviewed": false,
       "reviewed_by": null,
       "source_citation": {
-        "pdf_page": 56,
-        "quote_bn": "bound for Uttara North"
+        "pdf_page": 54,
+        "quote_bn": "at half past nine (9:30 a.m.)"
       },
-      "stem_bn": "Read the metro announcement: 'Please stand clear of the doors. This train is bound for Uttara North. Next station is Bangladesh Secretariat. Doors will open on the left. Please mind the gap.'",
+      "stem_bn": "Read the extract: 'Attention, please! Welcome to our annual sports day! Girls participating in the 100-metre race, please go to the green flag area on the west side of the field. Your race will start at 9:30 a.m. Boys, your 100-metre race is going to start at 9:45 a.m. from the east side marked with a red flag.'",
       "sub_questions": [
         {
-          "answer_outline_bn": "The metro train is bound for **Uttara North** (উত্তরা নর্থ).",
+          "answer_outline_bn": "The girls' 100-metre race starts at **9:30 a.m.** — মেয়েদের ১০০ মিটার দৌড় সকাল সাড়ে নয়টায় শুরু হবে।",
           "label": "ক",
           "marks": 1,
-          "prompt_bn": "Where is the metro train going?"
+          "prompt_bn": "When does the girls' 100-metre race start?"
         },
         {
-          "answer_outline_bn": "Two important safety instructions from the metro announcement:\n1. **Stand clear of the doors** so nobody gets hurt when the doors close or open.\n2. **Mind the gap** between the train and the platform (and take all personal belongings with you).",
+          "answer_outline_bn": "The girls should go to the **green flag area on the west side** of the field. The boys should go to the **east side marked with a red flag**.\nমেয়েরা মাঠের পশ্চিম দিকের সবুজ পতাকার কাছে এবং ছেলেরা পূর্ব দিকের লাল পতাকার কাছে যাবে।",
           "label": "খ",
           "marks": 2,
-          "prompt_bn": "Mention two safety instructions given in the announcement."
+          "prompt_bn": "Where should the boys and the girls go for the 100-metre race?"
         },
         {
-          "answer_outline_bn": "Comparison between the Railway (3.1) and Metro Rail (3.2) announcements:\n1. **Train & Route:** *Rangpur Express* goes from Rangpur to Dhaka; the *Metro Train* goes from Motijheel to Uttara North.\n2. **Boarding / Next Stop:** Train is ready on **Platform Number 2**; Metro's next station is **Bangladesh Secretariat**.\n3. **Timing / Door Side:** Train departs in **15 minutes**; Metro doors open on the **left side**.",
+          "answer_outline_bn": "1. Girls' 100-metre race — 9:30 a.m. — green flag, west side.\n2. Boys' 100-metre race — 9:45 a.m. — red flag, east side.\n3. Boys' tennis ball throw — 10:15 a.m. — blue flag, south side.\n4. Girls' tennis ball throw — 10:30 a.m. — yellow flag, north side.\nএই চারটি ইভেন্টের সময়, পতাকার রঙ ও দিক ঘোষণায় স্পষ্টভাবে বলা হয়েছে।",
           "label": "গ",
           "marks": 3,
-          "prompt_bn": "Compare the railway announcement (Rangpur Express) and metro announcement."
+          "prompt_bn": "Write the four events with their times and flag colours from the announcement."
         },
         {
-          "answer_outline_bn": "Why listening carefully to public announcements is essential for everyone:\n1. **Right Place & Time:** Helps passengers find the right platform, event flag, or starting time without rushing.\n2. **Personal Safety:** Safety warnings like *mind the gap* and *stand clear of doors* prevent serious accidents.\n3. **Protecting Belongings:** Reminders help passengers avoid leaving bags, umbrellas, or documents behind.\n4. **Smooth Travel & Events:** When everyone follows loudspeaker instructions calmly, sports days and journeys stay joyful and orderly.\nতাই সব সময় মনোযোগ দিয়ে (‘all ears’) ঘোষণা শোনা আমাদের কর্তব্য।",
+          "answer_outline_bn": "1. Welcome everyone to our annual sports day and request them to listen carefully.\n2. Ask each group to go to the correct flag area and be ready before their event starts.\n3. Request the participants to follow the instructions of the teachers and Cub Scout volunteers.\n4. Remind everyone to keep the field clean and cheer for all the players with respect.\nসবাইকে স্বাগত জানিয়ে সঠিক পতাকার জায়গায় যেতে বলা, নির্দেশ মানতে অনুরোধ করা এবং মাঠ পরিষ্কার রাখার কথা ঘোষণায় বলা হয়েছে।",
           "label": "ঘ",
           "marks": 4,
-          "prompt_bn": "Why is listening carefully to public announcements important?"
+          "prompt_bn": "Write four sentences about what you would announce to make your school's sports day successful."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e509c2e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u09-cq2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 55,
+        "quote_bn": "Platform Number 2"
+      },
+      "stem_bn": "Read the extract: 'This is an important announcement for the passengers travelling on the Rangpur Express. The Rangpur Express, bound for Dhaka, is now ready for boarding on Platform Number 2. ... The train is scheduled to depart in 15 minutes.'",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The announcement is about the **Rangpur Express**. — ঘোষণাটি রংপুর এক্সপ্রেস ট্রেন সম্পর্কে।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Which train is the announcement about?"
+        },
+        {
+          "answer_outline_bn": "The train is bound for **Dhaka**, and it is ready for boarding on **Platform Number 2**.\nট্রেনটি ঢাকার উদ্দেশে যাবে এবং ২ নম্বর প্ল্যাটফর্মে বোর্ডিংয়ের জন্য প্রস্তুত।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Where is the train going, and on which platform is it ready for boarding?"
+        },
+        {
+          "answer_outline_bn": "1. It gives the **name of the train** — Rangpur Express.\n2. It says the train is bound for **Dhaka** and will leave from **Platform Number 2**.\n3. It says the train will **depart in 15 minutes** and wishes the passengers a pleasant journey.\nঘোষণায় ট্রেনের নাম, গন্তব্য, প্ল্যাটফর্ম, ছাড়ার সময় ও শুভেচ্ছা জানানো হয়।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "What information does the announcement give to the passengers? Write three points."
+        },
+        {
+          "answer_outline_bn": "1. Listen carefully to every announcement and check the platform number.\n2. Stand behind the safety line and never try to board a moving train.\n3. Mind the gap between the train and the platform while getting on or off.\n4. Keep your tickets and belongings safe and do not accept food or packets from strangers.\nনিরাপদ ভ্রমণের জন্য ঘোষণা শোনা, প্ল্যাটফর্ম যাচাই, চলন্ত ট্রেনে না ওঠা, ফাঁক খেয়াল রাখা এবং জিনিসপত্র সুরক্ষিত রাখা জরুরি।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Suppose you are waiting for a train at a station. Write four instructions you must follow to have a safe journey."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e509c3e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u09-cq3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 56,
+        "quote_bn": "Doors will open on the left."
+      },
+      "stem_bn": "Read the extract: 'Please stand clear of the doors. This train is bound for Uttara North. Next station is Bangladesh Secretariat. Doors will open on the left. Please mind the gap. Please remember to take all your belongings with you.'",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "This metro train is bound for **Uttara North**. — এই মেট্রো ট্রেনটি উত্তরা নর্থের উদ্দেশে যাচ্ছে।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Where is this metro train going?"
+        },
+        {
+          "answer_outline_bn": "The next station is **Bangladesh Secretariat**, and the doors will open on the **left side**.\nপরবর্তী স্টেশন বাংলাদেশ সচিবালয় এবং দরজা বাম দিকে খুলবে।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "What is the next station, and on which side will the doors open?"
+        },
+        {
+          "answer_outline_bn": "1. **Stand clear of the doors** — do not stand too close to the doors.\n2. **Mind the gap** — be careful while stepping between the train and the platform.\n3. **Take all your belongings with you** — do not leave your bag or other things behind.\nএই তিনটি নির্দেশ দুর্ঘটনা এড়াতে ও জিনিসপত্র না হারাতে সাহায্য করে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Write three safety instructions from the metro announcement."
+        },
+        {
+          "answer_outline_bn": "1. It helps us know the right platform, time and place for a train, bus or event.\n2. Safety instructions like 'stand clear of the doors' and 'mind the gap' prevent accidents.\n3. It reminds us to take our belongings, so we do not lose important things.\n4. When everyone follows the announcement, journeys and school programmes become smooth and joyful.\nতাই সব সময় মনোযোগ দিয়ে ঘোষণা শোনা আমাদের দায়িত্ব।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Why is listening carefully to public announcements important? Write four points."
         }
       ]
     }
@@ -312,6 +422,98 @@
         "pdf_page": 56,
         "quote_bn": "open on the left"
       }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5091e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ঘোষণায় বলা হয়েছে, মেয়েদের ১০০ মিটার দৌড় সকাল সাড়ে নয়টায় (9:30 a.m.) শুরু হবে।",
+      "id": "en5-u09-xm1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "9:15 a.m.",
+        "9:30 a.m.",
+        "9:45 a.m.",
+        "10:15 a.m."
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "When does the girls' 100-metre race start?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 54,
+        "quote_bn": "at half past nine (9:30 a.m.)"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5092e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "মেয়েদের টেনিস বল থ্রো মাঠের উত্তর দিকে হলুদ পতাকায় (yellow flag) হবে।",
+      "id": "en5-u09-xm2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Green",
+        "Red",
+        "Blue",
+        "Yellow"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which colour flag marks the area for girls' tennis ball throw?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 54,
+        "quote_bn": "yellow flag marked north side"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5093e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "রংপুর এক্সপ্রেস ২ নম্বর প্ল্যাটফর্মে বোর্ডিংয়ের জন্য প্রস্তুত।",
+      "id": "en5-u09-xm3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Platform 1",
+        "Platform 2",
+        "Platform 3",
+        "Platform 4"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "On which platform is the Rangpur Express ready for boarding?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 55,
+        "quote_bn": "Platform Number 2"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5094e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "মেট্রোর পরবর্তী স্টেশন বাংলাদেশ সচিবালয়; শেষ গন্তব্য উত্তরা নর্থ।",
+      "id": "en5-u09-xm4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Motijheel",
+        "Uttara North",
+        "Bangladesh Secretariat",
+        "Agargaon"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What is the next station of the metro train?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 56,
+        "quote_bn": "Next station is Bangladesh Secretariat."
+      }
     }
   ],
   "pdf_page_count": 118,
@@ -345,6 +547,20 @@
       "marks": 2,
       "pdf_page": 56,
       "prompt_bn": "3.2.1 a–d. Answer about Rahat's metro train."
+    },
+    {
+      "answer_bn": "The main events announced for the annual sports day are the 100-metre race and the tennis ball throw for both boys and girls. — বার্ষিক ক্রীড়া দিবসের প্রধান ইভেন্ট দুটি হলো ১০০ মিটার দৌড় ও টেনিস বল থ্রো (ছেলে-মেয়ে উভয়ের জন্য)।",
+      "id": "en5-u09-xs1",
+      "marks": 2,
+      "pdf_page": 54,
+      "prompt_bn": "Extra: What are the main events announced for the annual sports day?"
+    },
+    {
+      "answer_bn": "Rahat should stand clear of the doors, mind the gap and remember to take all his belongings with him before getting off. — রাহাতকে দরজা থেকে সরে থাকতে, ফাঁকটি খেয়াল রাখতে এবং নামার আগে সব জিনিসপত্র সঙ্গে নিতে হবে।",
+      "id": "en5-u09-xs2",
+      "marks": 2,
+      "pdf_page": 56,
+      "prompt_bn": "Extra: What should Rahat do before getting off the metro train?"
     }
   ],
   "subject_bn": "English",
@@ -368,13 +584,26 @@
         "**3.1 Railway (Nishat)**: Travelling from **Rangpur to Dhaka** on the **Rangpur Express**. Ready for boarding on **Platform Number 2**. Scheduled to depart in **15 minutes**. — রংপুর এক্সপ্রেস ২ নম্বর প্ল্যাটফর্ম থেকে ১৫ মিনিট পর ঢাকার উদ্দেশ্যে ছাড়বে।",
         "**3.2 Metro Rail (Rahat)**: Going to **Uttara** from **Motijheel station**. Announcement: 'Please stand clear of the doors. This train is bound for **Uttara North**. Next station is **Bangladesh Secretariat**. Doors will open on the **left**. Please mind the gap. Please remember to take all your belongings with you.' — ট্রেনটি উত্তরা নর্থমুখী; পরের স্টেশন বাংলাদেশ সচিবালয়; দরজা বাম দিকে খুলবে।"
       ]
+    },
+    {
+      "heading_bn": "Book Activities 1.1, 2.1, 3.1.1 & 3.2.1: All Announcement Questions Answered (বই: p.47–50)",
+      "pdf_page": 53,
+      "points_bn": [
+        "1.1 Picture-talk (p.47): a. Yes, I have listened to announcements at a railway station, a bus terminal and a school. b. They tell passengers about trains, platforms, departure times and safety rules. — স্টেশন ও বিদ্যালয়ের ঘোষণাগুলো ট্রেন, প্ল্যাটফর্ম, ছাড়ার সময় ও নিরাপত্তা সম্পর্কে জানায়।",
+        "2.1 Answers: a. The announcement is about the school's **annual sports day**. b. The girls' 100-metre race starts at **9:30 a.m.** c. The boys should go to the **east side of the field, marked with a red flag**. d. The blue flag is marked for boys' tennis ball throw. e. The girls should go to the **north side, marked with a yellow flag**. f. The main events are the **100-metre race** and the **tennis ball throw**.",
+        "3.1.1 Answers: a. Nishat is taking the **Rangpur Express**. b. The train is going to **Dhaka**. c. She should go to **Platform Number 2**. d. The train will leave in **15 minutes**.",
+        "3.2.1 Answers: a. The metro train is going to **Uttara North**. b. The next station is **Bangladesh Secretariat**. c. The doors will open on the **left side**. d. Rahat should take **all his belongings** with him before getting off, and mind the gap.",
+        "4.1 Notice clues (p.51): write about stories, rhymes, poems and jokes; mention the number of words; give the submission date; invite students to submit writings for the Wall Magazine. — ওয়াল ম্যাগাজিনের জন্য গল্প, ছড়া, কবিতা ও কৌতুক লেখা জমা দেওয়ার নোটিশ; শব্দসংখ্যা ও জমা দেওয়ার তারিখ উল্লেখ করতে হবে।",
+        "Exam tip: In announcement questions, first note the name, time, place, platform or flag colour, then the safety instruction. — ঘোষণার প্রশ্নে আগে নাম, সময়, স্থান/প্ল্যাটফর্ম/পতাকা এবং নিরাপত্তা নির্দেশ আলাদা করে নোট করো।",
+        "Quick check: 9:30 a.m. = half past nine; 9:45 a.m. = quarter to ten; 10:15 a.m. = quarter past ten; 10:30 a.m. = half past ten। — এই সময়গুলো ইংরেজি কথায় ও ডিজিটাল ঘড়িতে দুভাবে চিনে রাখো।"
+      ]
     }
   ],
   "title_bn": "Unit 9: Get Ready to Listen (মনোযোগ দিয়ে শোনো — ঘোষণা ও নোটিশ)",
   "title_en": "Unit 9: Get Ready to Listen",
   "visuals": [
     {
-      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "description_bn": "ইংরেজি সংলাপের অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
       "id": "en5-vis-dialogue",
       "kind": "svg-eng-dialogue-lab",
       "pdf_page": 7,
@@ -465,6 +694,27 @@
       "meaning_bn": "জমা দেওয়া",
       "pdf_page": 57,
       "word_bn": "submission"
+    },
+    {
+      "example_bn": "Listen to the announcement at a railway station.",
+      "id": "en5-u09-xv-v1",
+      "meaning_bn": "ঘোষণা",
+      "pdf_page": 53,
+      "word_bn": "announcement"
+    },
+    {
+      "example_bn": "The train is ready for boarding on Platform Number 2.",
+      "id": "en5-u09-xv-v2",
+      "meaning_bn": "প্ল্যাটফর্ম / রেলপথের পাশের ধাপ",
+      "pdf_page": 55,
+      "word_bn": "platform"
+    },
+    {
+      "example_bn": "Please take all your belongings with you.",
+      "id": "en5-u09-xv-v3",
+      "meaning_bn": "ব্যক্তিগত জিনিসপত্র",
+      "pdf_page": 56,
+      "word_bn": "belongings"
     }
   ]
 }

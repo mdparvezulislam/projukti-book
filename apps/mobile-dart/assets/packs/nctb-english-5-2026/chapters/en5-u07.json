@@ -15,6 +15,36 @@
         "5. Tourism & Clean Air: Tourists from home and abroad visit it, and its vast greenery cleans our air."
       ],
       "prompt_bn": "4.1 Make a detailed list / paragraph on 'How the Sundarbans Helps Us' (মূল বই p.38 — 5-mark answer)."
+    },
+    {
+      "conclusion_bn": "So, we must stop tree cutting and plastic pollution and protect this priceless forest for our future. — তাই গাছ কাটা ও প্লাস্টিক দূষণ বন্ধ করে ভবিষ্যতের জন্য এই অমূল্য বন রক্ষা করতে হবে।",
+      "id": "en5-u07-xb1",
+      "intro_bn": "The Sundarbans is the largest mangrove forest in the world and a great natural shield for Bangladesh. — সুন্দরবন পৃথিবীর বৃহত্তম ম্যানগ্রোভ বন এবং বাংলাদেশের বড় প্রাকৃতিক ঢাল।",
+      "marks": 5,
+      "pdf_page": 42,
+      "points_bn": [
+        "1. **Protection from disasters:** It guards our land from tsunamis, cyclones and tidal waves. — সুন্দরবন সুনামি, ঘূর্ণিঝড় ও জোয়ারের ঢেউ থেকে ভূমি রক্ষা করে।",
+        "2. **Stops erosion:** Its strong mangrove roots keep the coastal soil safe from big waves. — ম্যানগ্রোভের শক্ত শিকড় বড় ঢেউ থেকে উপকূলের মাটি রক্ষা করে।",
+        "3. **Wildlife habitat:** The Royal Bengal Tiger, spotted deer, saltwater crocodile and Irrawaddy dolphin live there. — বাঘ, হরিণ, কুমির ও ডলফিনের আবাস সুন্দরবন।",
+        "4. **Livelihood:** Local people collect palm leaves, wood and honey from it. — স্থানীয় মানুষ তালপাতা, কাঠ ও মধু সংগ্রহ করে জীবিকা চালায়।",
+        "5. **Natural beauty and clean air:** It attracts visitors from home and abroad and produces oxygen. — দেশি-বিদেশি পর্যটক আসে এবং সুন্দরবন অক্সিজেন দেয়।"
+      ],
+      "prompt_bn": "Why should we protect the Sundarbans? Write five points with examples (5 marks)."
+    },
+    {
+      "conclusion_bn": "I hope you will also visit the Sundarbans one day. Yours lovingly, Nabil. — আশা করি তুমিও একদিন সুন্দরবন দেখবে। ভালোবাসা, নাবিল।",
+      "id": "en5-u07-xb2",
+      "intro_bn": "Khulna, 10 January 2027 | Dear Rafi, I hope you are well. Last week I visited the Sundarbans with my family and I want to share my experience with you.",
+      "marks": 5,
+      "pdf_page": 42,
+      "points_bn": [
+        "1. We reached Khulna by bus and then took a boat to enter the Sundarbans. — আমরা বাসে খুলনায় পৌঁছে নৌকায় সুন্দরবনে ঢুকলাম।",
+        "2. I saw the Royal Bengal Tiger, spotted deer, crocodiles and beautiful birds. — আমি রয়েল বেঙ্গল টাইগার, চিত্রা হরিণ, কুমির ও সুন্দর পাখি দেখলাম।",
+        "3. The forest is full of mangrove trees, and their strong roots stand in the salty water. — বন ম্যানগ্রোভ গাছে ভরা; তাদের শক্ত শিকড় লোনা পানিতে দাঁড়িয়ে থাকে।",
+        "4. We collected honey and learned from local people how the forest protects them from cyclones. — আমরা মধু সংগ্রহ করলাম এবং স্থানীয়দের কাছ থেকে শিখলাম কীভাবে বন তাদের ঝড় থেকে রক্ষা করে।",
+        "5. The calm river, green trees and wildlife made the trip truly unforgettable. — শান্ত নদী, সবুজ গাছ ও বন্যপ্রাণী ভ্রমণটিকে সত্যিই অবিস্মরণীয় করে তুলল।"
+      ],
+      "prompt_bn": "Write a letter to your friend describing a visit to the Sundarbans and its natural beauty (5 marks)."
     }
   ],
   "chapter_id": "en5-u07",
@@ -53,7 +83,7 @@
       "title_bn": "Key Facts & Protections of the Sundarbans (p.35–38)"
     }
   ],
-  "content_hash": "sha256:2027e5407f000000000000000000000000000000000000000000000000000000",
+  "content_hash": "sha256:2027e5fa3e507cee000000000000000000000000000000000000000000000000",
   "cqs": [
     {
       "ai_generated": true,
@@ -64,34 +94,114 @@
       "reviewed": false,
       "reviewed_by": null,
       "source_citation": {
-        "pdf_page": 42,
-        "quote_bn": "UNESCO"
+        "pdf_page": 41,
+        "quote_bn": "mangrove trees"
       },
-      "stem_bn": "Suruj Mian lives near the Sundarbans. During Cyclone Remal, strong waves hit the coast, but the mangrove forest protected his village. UNESCO declared this forest a World Heritage Site in 1997.",
+      "stem_bn": "Read the extract: The Sundarbans is a large forest of mangrove trees in the southwestern part of Bangladesh. It is located in Khulna, Satkhira and Bagerhat districts. UNESCO declared it a World Heritage Site in 1997. Its strong roots save our land from big waves and coastal erosion.",
       "sub_questions": [
         {
-          "answer_outline_bn": "**UNESCO** stands for **United Nations Educational, Scientific and Cultural Organization**.",
+          "answer_outline_bn": "The Sundarbans is located in the southwestern part of Bangladesh, in Khulna, Satkhira and Bagerhat districts. — সুন্দরবন বাংলাদেশের দক্ষিণ-পশ্চিমাঞ্চলে খুলনা, সাতক্ষীরা ও বাগেরহাট জেলায় অবস্থিত।",
           "label": "ক",
           "marks": 1,
-          "prompt_bn": "What does UNESCO stand for?"
+          "prompt_bn": "Where is the Sundarbans located?"
         },
         {
-          "answer_outline_bn": "The correct order of Suruj Mian's story (Activity 3.1) is **c → a → e → d → b**:\nSuruj Mian lived near the Sundarbans → one stormy night it rained heavily → he was scared of Cyclone Remal → thought everything would wash away → however, the Sundarbans protected him.",
+          "answer_outline_bn": "The strong roots of the mangrove trees grip the soil tightly. They stop the big waves and save our land from coastal erosion.\nম্যানগ্রোভের শক্ত শিকড় মাটি আঁকড়ে ধরে বড় ঢেউ থামায় এবং উপকূলকে ভূমিক্ষয় থেকে রক্ষা করে।",
           "label": "খ",
           "marks": 2,
-          "prompt_bn": "Write the correct order of Suruj Mian's story (a–e)."
+          "prompt_bn": "How does the Sundarbans protect our land from big waves?"
         },
         {
-          "answer_outline_bn": "How the Sundarbans saved Suruj Mian's village from Cyclone Remal:\n1. **Strong Mangrove Roots:** Deep, dense mangrove roots grip the soil tightly and stop coastal erosion caused by big waves.\n2. **Wind Barrier:** Thick forests slow down the deadly speed of cyclones before they strike nearby villages.\n3. **Wave Shield:** The forest absorbs the force of tsunamis and tidal waves, keeping homes and cattle safe.\nম্যানগ্রোভ বন আমাদের উপকূলের প্রাকৃতিক ঢাল হিসেবে কাজ করে।",
+          "answer_outline_bn": "1. It guards our land from tsunamis, cyclones and tidal waves.\n2. It is a habitat for many endangered animals such as the Royal Bengal Tiger, spotted deer and Irrawaddy dolphins.\n3. It is a good source of palm leaves, wood and honey for local people.\nএছাড়া এটি পর্যটকদের আকর্ষণ করে ও পরিবেশের ভারসাম্য রক্ষা করে।",
           "label": "গ",
           "marks": 3,
-          "prompt_bn": "How did the Sundarbans save Suruj Mian's village?"
+          "prompt_bn": "Write three ways in which the Sundarbans helps us."
         },
         {
-          "answer_outline_bn": "Four ways students can help protect the Sundarbans:\n1. **Avoid Plastic & Waste:** Never throw plastic bags, bottles, or garbage into rivers or forest areas during trips.\n2. **Raise Awareness:** Make posters and share how the Sundarbans protects us from cyclones like Remal.\n3. **Respect Wildlife:** Help protect endangered animals like the Royal Bengal Tiger, spotted deer, and Irrawaddy dolphins.\n4. **Plant & Save Trees:** Plant trees around our own villages and say no to careless tree cutting.\nসুন্দরবন নিরাপদ থাকলেই আমাদের দেশ প্রাকৃতিক দুর্যোগ থেকে সুরক্ষিত থাকবে।",
+          "answer_outline_bn": "1. We should never throw plastic bags, bottles or rubbish into rivers or forest areas.\n2. We should plant more trees and stop careless tree cutting.\n3. We should make posters and tell people how the Sundarbans saves us from cyclones.\n4. We should respect wildlife and never buy products made from endangered animals.\nসুন্দরবন রক্ষায় প্লাস্টিক না ফেলা, গাছ লাগানো, সচেতনতা তৈরি ও বন্যপ্রাণীকে সম্মান করা—এই চারটি কাজ আমরা করতে পারি।",
           "label": "ঘ",
           "marks": 4,
-          "prompt_bn": "Write 4 ways students can help protect the Sundarbans."
+          "prompt_bn": "Write four ways students can help protect the Sundarbans."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e507c2e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u07-cq2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 43,
+        "quote_bn": "Cyclone 'Remal'"
+      },
+      "stem_bn": "Read the extract: Suruj Mian lived in a small village near the Sundarbans. One stormy night it rained heavily. He was very scared on the night of Cyclone 'Remal'. He thought that his house, cattle and everything would be washed away. However, the Sundarbans protected him from the cyclone.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "Suruj Mian lived in a small village near the Sundarbans. — সুরুজ মিয়া সুন্দরবনের কাছাকাছি একটি ছোট গ্রামে থাকতেন।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Where did Suruj Mian live?"
+        },
+        {
+          "answer_outline_bn": "It was a stormy night and it rained heavily. Suruj Mian thought that his house, cattle and everything would be washed away by the cyclone.\nসেদিন ঝড়ের রাতে প্রবল বৃষ্টি হচ্ছিল; সুরুজ মিয়া ভেবেছিলেন ঘর, গরু-ছাগল ও সবকিছু বন্যার পানিতে ভেসে যাবে।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Why was Suruj Mian very scared on the night of Cyclone Remal?"
+        },
+        {
+          "answer_outline_bn": "Correct order:\n1. Suruj Mian lived in a small village near the Sundarbans.\n2. One stormy night it rained heavily.\n3. He was very scared on the night of Cyclone Remal.\n4. He thought everything would be washed away.\n5. However, the Sundarbans protected him from the cyclone.\nসঠিক ক্রম: (ii) → (iii) → (iv) → (v) → (i).",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Rearrange these sentences to make a meaningful story: (i) However, the Sundarbans protected him from the cyclone. (ii) Suruj Mian lived in a small village near the Sundarbans. (iii) One stormy night it rained heavily. (iv) He was very scared on the night of Cyclone Remal. (v) He thought everything would be washed away."
+        },
+        {
+          "answer_outline_bn": "1. The Sundarbans acted as a strong natural wall against Cyclone Remal.\n2. Its thick mangrove trees slowed the storm wind and its roots held the soil against the tidal waves.\n3. Thus Suruj Mian's house and cattle stayed safe, and he was protected from the cyclone.\n4. Trees give us oxygen, shade, fruits and protection from storms—so we must plant and protect them.\nসুন্দরবন ঘূর্ণিঝড়ের বাতাস ও ঢেউকে আটকে সুরুজ মিয়ার ঘর-গরু রক্ষা করেছিল; গাছ আমাদের প্রাণ ও পরিবেশ রক্ষা করে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "How did the Sundarbans save Suruj Mian? Write four sentences about the value of trees in our life."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e507c3e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u07-cq3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 42,
+        "quote_bn": "large variety of wildlife"
+      },
+      "stem_bn": "Read the extract: The Sundarbans provides a large variety of wildlife. The Royal Bengal Tiger, spotted deer, saltwater crocodile, Irrawaddy dolphins and various types of beautiful birds are the main attractions. It is also a good source of palm leaves, wood and honey.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The Sundarbans is made up of **mangrove trees**. — সুন্দরবন ম্যানগ্রোভ গাছের বনে গঠিত।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What kind of trees make up the Sundarbans forest?"
+        },
+        {
+          "answer_outline_bn": "Two animals of the Sundarbans are the Royal Bengal Tiger and the spotted deer. Two resources are palm leaves and honey. Other resources are wood; other animals include saltwater crocodiles and Irrawaddy dolphins.\nসুন্দরবনের প্রাণীর মধ্যে রয়েছে বাঘ ও চিত্রা হরিণ; সম্পদের মধ্যে আছে তালপাতা ও মধু।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Name two animals and two resources of the Sundarbans."
+        },
+        {
+          "answer_outline_bn": "1. **Balance of nature:** Every plant and animal has a role in keeping the food chain and environment healthy.\n2. **Medicines and food:** Many medicines and foods come from plants and animals.\n3. **Clean environment:** Forests and wildlife help keep the air, water and soil clean for all living beings.\nজীববৈচিত্র্য প্রকৃতির ভারসাম্য, খাদ্য-ওষুধ ও পরিচ্ছন্ন পরিবেশ রক্ষা করে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Why is biodiversity important? Write three points."
+        },
+        {
+          "answer_outline_bn": "Date: 12 March 2027\nDear Diary,\nI live in the green Sundarbans, where the rivers meet the sea. My home is full of mangrove trees, spotted deer, crocodiles and beautiful birds. Every day I walk beside the quiet river and rest under the trees. But I am worried because people throw plastic in our water and cut down trees. I wish everyone would protect our forest and leave our home clean and safe. Then we can live here happily forever.\n— A Royal Bengal Tiger\nসুন্দরবনের প্রাণীটির দৃষ্টিতে বন, তার শঙ্কা ও সুরক্ষার ইচ্ছা এখানে প্রকাশ পেয়েছে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Imagine you are a Royal Bengal Tiger of the Sundarbans. Write a diary entry about your home and your wishes."
         }
       ]
     }
@@ -306,6 +416,98 @@
         "pdf_page": 42,
         "quote_bn": "Irrawaddy dolphins"
       }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5071e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "বইয়ে বলা আছে, সুন্দরবন খুলনা, সাতক্ষীরা ও বাগেরহাট জেলায় অবস্থিত।",
+      "id": "en5-u07-xm1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Dhaka, Gazipur and Mymensingh",
+        "Khulna, Satkhira and Bagerhat",
+        "Sylhet, Moulvibazar and Habiganj",
+        "Rangpur, Dinajpur and Bogura"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "In which districts is the Sundarbans located?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 42,
+        "quote_bn": "Khulna, Satkhira and Bagerhat districts"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5072e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "ইউনেস্কো ১৯৯৭ সালে সুন্দরবনকে World Heritage Site ঘোষণা করে।",
+      "id": "en5-u07-xm2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "1987",
+        "1997",
+        "2007",
+        "2017"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "When was the Sundarbans declared a World Heritage Site by UNESCO?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 42,
+        "quote_bn": "in 1997"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 3,
+      "content_hash": "sha256:20272e5073e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "বইয়ে বাঘ, চিত্রা হরিণ, লোনা পানির কুমির, ইরাবতী ডলফিন ও নানা পাখির কথা বলা হয়েছে; মেরু ভালুকের কথা নেই।",
+      "id": "en5-u07-xm3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Royal Bengal Tiger",
+        "Spotted deer",
+        "Irrawaddy dolphin",
+        "Polar bear"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which animal is NOT mentioned as living in the Sundarbans?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 42,
+        "quote_bn": "Royal Bengal Tiger, spotted deer, saltwater crocodile"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 0,
+      "content_hash": "sha256:20272e5074e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "স্থানীয় মানুষ তাদের জীবিকার জন্য সুন্দরবন থেকে তালপাতা, কাঠ ও মধু সংগ্রহ করে।",
+      "id": "en5-u07-xm4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Palm leaves, wood and honey",
+        "Gold and silver",
+        "Rubber and tea",
+        "Coal and oil"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What do local people collect from the Sundarbans for their livelihood?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 42,
+        "quote_bn": "palm leaves, wood and honey"
+      }
     }
   ],
   "pdf_page_count": 118,
@@ -346,6 +548,13 @@
       "marks": 2,
       "pdf_page": 43,
       "prompt_bn": "2.1 e. Why is it important to protect the Sundarbans?"
+    },
+    {
+      "answer_bn": "Coastal erosion is the wearing away of land along the coast by waves. The strong roots of the mangrove trees grip the soil and protect the land from big waves and erosion. — উপকূলের ভূমিক্ষয়কে coastal erosion বলে; ম্যানগ্রোভের শক্ত শিকড় মাটি আঁকড়ে ধরে উপকূলকে রক্ষা করে।",
+      "id": "en5-u07-xs1",
+      "marks": 2,
+      "pdf_page": 41,
+      "prompt_bn": "Extra: What is coastal erosion, and how does the Sundarbans stop it?"
     }
   ],
   "subject_bn": "English",
@@ -373,6 +582,16 @@
         "3. (e) He was very scared on the night of the Cyclone 'Remal'. (ঘূর্ণিঝড় 'রেমাল'-এর রাতে সে খুব ভয় পেয়েছিল।)",
         "4. (d) He thought that his house, cattle and everything would be washed away. (সে ভাবছিল তার ঘর, গবাদিপশু ও সবকিছু ভেসে যাবে।)",
         "5. (b) However, the Sundarbans protected him from the cyclone. (তবে সুন্দরবন তাকে ঘূর্ণিঝড় থেকে রক্ষা করেছিল।)"
+      ]
+    },
+    {
+      "heading_bn": "Book Activities 1.1 & 4.1: Picture Talk and 'How the Sundarbans Helps Us' (বই: p.35, p.38)",
+      "pdf_page": 41,
+      "points_bn": [
+        "1.1 Picture-talk (p.35): i. I see a Royal Bengal Tiger, spotted deer, a crocodile and a dolphin in the pictures. ii. These animals live in the Sundarbans mangrove forest. iii. I have visited a forest once and enjoyed its quiet beauty. — ছবিগুলোতে বাঘ, চিত্রা হরিণ, কুমির ও ডলফিন দেখা যায়; এরা সুন্দরবনের বাসিন্দা।",
+        "4.1 The Sundarbans helps us in many ways: (1) Its strong mangrove roots protect our land from big waves and coastal erosion. (2) It guards our land from tsunamis, cyclones and tidal waves. (3) It is a habitat for many endangered animals. (4) It gives us palm leaves, wood and honey. (5) It attracts tourists and keeps the air clean by producing oxygen.",
+        "Coastal erosion means the wearing away of land along the coast by waves and water. The strong roots of mangrove trees grip the soil and keep our coastal land safe. — উপকূলের ভূমি ঢেউয়ের আঘাতে ক্ষয়ে যাওয়াকে coastal erosion বলে; ম্যানগ্রোভের শক্ত শিকড় এই ভূমি রক্ষা করে।",
+        "The Sundarbans was declared a World Heritage Site by UNESCO in 1997. Its name comes from the Sundari tree, and it is the largest mangrove forest in the world. — ১৯৯৭ সালে ইউনেস্কো সুন্দরবনকে বিশ্ব ঐতিহ্যবাহী স্থান ঘোষণা করে।"
       ]
     }
   ],
@@ -478,6 +697,27 @@
       "meaning_bn": "প্রাকৃতিক দুর্যোগ",
       "pdf_page": 42,
       "word_bn": "natural disaster"
+    },
+    {
+      "example_bn": "The Sundarbans is a forest of mangrove trees.",
+      "id": "en5-u07-xv-v1",
+      "meaning_bn": "ম্যানগ্রোভ (লোনা পানির উপকূলীয় বন)",
+      "pdf_page": 41,
+      "word_bn": "mangrove"
+    },
+    {
+      "example_bn": "The roots keep our land safe from coastal erosion.",
+      "id": "en5-u07-xv-v2",
+      "meaning_bn": "ক্ষয় / ভূমিক্ষয়",
+      "pdf_page": 41,
+      "word_bn": "erosion"
+    },
+    {
+      "example_bn": "The Sundarbans is a habitat for many endangered animals.",
+      "id": "en5-u07-xv-v3",
+      "meaning_bn": "বিপন্ন / বিলুপ্তির ঝুঁকিতে থাকা",
+      "pdf_page": 42,
+      "word_bn": "endangered"
     }
   ]
 }

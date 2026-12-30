@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "generated_by": "pb-core/pbs (Rust)",
-  "generated_at": "2026-12-30T14:57:08.444498+00:00",
+  "generated_at": "2026-12-30T15:55:38.480183+00:00",
   "book": {
     "chapters": [
       {
@@ -93,12 +93,12 @@
   "stats": {
     "book_id": "nctb-math-5-2026",
     "chapter_count": 10,
-    "total_concepts": 34,
-    "total_mcqs": 21,
-    "total_short_q": 20,
-    "total_broad_q": 10,
+    "total_concepts": 94,
+    "total_mcqs": 76,
+    "total_short_q": 45,
+    "total_broad_q": 20,
     "total_cqs": 10,
-    "pack_sha256": "sha256:4f6542cb9ff2ce17919ea50eb44c5e56d1252de8a5fb285e0352d379fcc88276"
+    "pack_sha256": "sha256:2e25117d54538975eb13fd2cf79a30b4bd063ea148cd5f35fea9eba82f95d44e"
   },
   "chapters": [
     {
@@ -106,90 +106,90 @@
       "chapter_number": 1,
       "title_bn": "গুণ ও ভাগ",
       "file": "chapters/m5-ch01.json",
-      "content_hash": "sha256:2027a5c01fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 4,
-      "mcq_count": 3
+      "content_hash": "sha256:2027a53c01f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 10,
+      "mcq_count": 8
     },
     {
       "chapter_id": "m5-ch02",
       "chapter_number": 2,
       "title_bn": "গাণিতিক বাক্য",
       "file": "chapters/m5-ch02.json",
-      "content_hash": "sha256:2027a5c02fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027a53c02f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 10,
+      "mcq_count": 8
     },
     {
       "chapter_id": "m5-ch03",
       "chapter_number": 3,
       "title_bn": "গুণিতক ও গুণনীয়ক",
       "file": "chapters/m5-ch03.json",
-      "content_hash": "sha256:2027a5c03fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027a53c03f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 10,
+      "mcq_count": 7
     },
     {
       "chapter_id": "m5-ch04",
       "chapter_number": 4,
       "title_bn": "সাধারণ ভগ্নাংশ",
       "file": "chapters/m5-ch04.json",
-      "content_hash": "sha256:2027a5c04fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 4,
-      "mcq_count": 2
+      "content_hash": "sha256:2027a53c04f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 9,
+      "mcq_count": 7
     },
     {
       "chapter_id": "m5-ch05",
       "chapter_number": 5,
       "title_bn": "দশমিক ভগ্নাংশ",
       "file": "chapters/m5-ch05.json",
-      "content_hash": "sha256:2027a5c05fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027a53c05f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 10,
+      "mcq_count": 8
     },
     {
       "chapter_id": "m5-ch06",
       "chapter_number": 6,
       "title_bn": "শতকরা",
       "file": "chapters/m5-ch06.json",
-      "content_hash": "sha256:2027a5c06fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027a53c06f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 10,
+      "mcq_count": 8
     },
     {
       "chapter_id": "m5-ch07",
       "chapter_number": 7,
       "title_bn": "গড়",
       "file": "chapters/m5-ch07.json",
-      "content_hash": "sha256:2027a5c07fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027a53c07f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 7
     },
     {
       "chapter_id": "m5-ch08",
       "chapter_number": 8,
       "title_bn": "পরিমাপ",
       "file": "chapters/m5-ch08.json",
-      "content_hash": "sha256:2027a5c08fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 4,
-      "mcq_count": 2
+      "content_hash": "sha256:2027a53c08f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 9,
+      "mcq_count": 8
     },
     {
       "chapter_id": "m5-ch09",
       "chapter_number": 9,
       "title_bn": "জ্যামিতি",
       "file": "chapters/m5-ch09.json",
-      "content_hash": "sha256:2027a5c09fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 4,
-      "mcq_count": 2
+      "content_hash": "sha256:2027a53c09f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 10,
+      "mcq_count": 7
     },
     {
       "chapter_id": "m5-ch10",
       "chapter_number": 10,
       "title_bn": "উপাত্ত বিন্যস্তকরণ",
       "file": "chapters/m5-ch10.json",
-      "content_hash": "sha256:2027a5c10fedcba0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027a53c10f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 8
     }
   ]
 }

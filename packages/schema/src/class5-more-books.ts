@@ -4,6 +4,7 @@
  */
 export { MATH_5_BOOK_2027 as MATH_5_BOOK, MATH_5_CHAPTERS_2027 as MATH_5_CHAPTERS } from "./math-5-2027.js";
 export { ENGLISH_5_BOOK_2027 as ENGLISH_5_BOOK, ENGLISH_5_CHAPTERS_2027 as ENGLISH_5_CHAPTERS } from "./english-5-2027.js";
+export { ISLAM_5_BOOK_2027 as ISLAM_5_BOOK, ISLAM_5_CHAPTERS_2027 as ISLAM_5_CHAPTERS } from "./islam-5-2027.js";
 import type { ChapterBundle } from "./index.js";
 import { BGS_5_CH01_04 } from "./bgs-5-ch01-04.js";
 import { BGS_5_CH05_08 } from "./bgs-5-ch05-08.js";

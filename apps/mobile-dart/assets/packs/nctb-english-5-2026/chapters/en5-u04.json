@@ -15,6 +15,36 @@
         "5. Natural beauty: Rivers, haors, and green fields inspired Maimansingha Gitika."
       ],
       "prompt_bn": "4.1 Write a short paragraph about 'My Home District' (Kishoreganj model + cues so you can adapt to your own district)."
+    },
+    {
+      "conclusion_bn": "That is why Kishoreganj is a proud home district for its people. — এ কারণেই কিশোরগঞ্জ তার মানুষের কাছে গর্বের নিজ জেলা।",
+      "id": "en5-u04-xb1",
+      "intro_bn": "Kishoreganj is a district of rich history, natural beauty and many tourist attractions. — কিশোরগঞ্জ ইতিহাস, প্রাকৃতিক সৌন্দর্য ও অনেক দর্শনীয় স্থানের জেলা।",
+      "marks": 5,
+      "pdf_page": 26,
+      "points_bn": [
+        "1. **Solakia Eidgah:** Solakia, the largest Eidgah in Bangladesh, is located in Kishoreganj Sadar. — সলকিয়া দেশের বৃহত্তম ঈদগাহ, কিশোরগঞ্জ সদরে অবস্থিত।",
+        "2. **Historical mosques:** The historical Shahidi Mosque, the Pagla Mosque and the Shah Mahmud Mosque in Egarosindur are famous. — শাহীদী মসজিদ, পাগলা মসজিদ ও এগারসিন্ধুরের শাহ মাহমুদ মসজিদ বিখ্যাত।",
+        "3. **Isha Khan's Fort:** The Fort of Isha Khan is in Jangalbari. — ঈসা খাঁনের দুর্গ জঙ্গলবাড়িতে অবস্থিত।",
+        "4. **Shiva Temple of Chandrabati:** This temple is connected with the memory of the first female poet of Bangla literature. — চন্দ্রাবতীর শিবমন্দির বাংলার প্রথম মহিলা কবির স্মৃতির সাথে জড়িত।",
+        "5. **Natural beauty:** The rivers, haors and green fields of Kishoreganj make the district beautiful in every season. — নদী, হাওর ও সবুজ মাঠ জেলাটিকে সব ঋতুতেই সুন্দর করে তোলে।"
+      ],
+      "prompt_bn": "Write a paragraph in five sentences about the tourist attractions of Kishoreganj (5 marks)."
+    },
+    {
+      "conclusion_bn": "I feel proud that I was born in Kishoreganj. Please come and visit my district one day. — আমি গর্বিত যে আমার জন্ম কিশোরগঞ্জে। একদিন আমার জেলা দেখতে এসো। Yours lovingly, Fatiha.",
+      "id": "en5-u04-xb2",
+      "intro_bn": "Kishoreganj, 23 May 2027 | Dear Rina, I received your letter yesterday. Today I will tell you about my beautiful home district, Kishoreganj.",
+      "marks": 5,
+      "pdf_page": 25,
+      "points_bn": [
+        "1. My district is in the northeastern part of Bangladesh and has an area of 2,688 square kilometres. — আমার জেলা বাংলাদেশের উত্তর-পূর্বাঞ্চলে; এর আয়তন ২,৬৮৮ বর্গ কিলোমিটার।",
+        "2. The old Brahmaputra, the Meghna, the Kaalni, the Suti and the Narasunda rivers flow through it. — এখান দিয়ে পুরনো ব্রহ্মপুত্র, মেঘনা, কালনী, সুতি ও নরসুন্দা নদী বয়ে গেছে।",
+        "3. Its haors, green fields and rivers make it naturally beautiful. — এর হাওর, সবুজ মাঠ ও নদী জেলাটিকে প্রাকৃতিকভাবে সুন্দর করেছে।",
+        "4. You can visit Solakia Eidgah, Shahidi Mosque, Pagla Mosque, Isha Khan's Fort and Chandrabati's Shiva Temple. — তুমি সলকিয়া ঈদগাহ, শাহীদী মসজিদ, পাগলা মসজিদ, ঈসা খাঁনের দুর্গ ও চন্দ্রাবতীর শিবমন্দির দেখতে পারবে।",
+        "5. Chandrabati, Upendrakishore Roy Chowdhury, Sukumar Roy and Zainul Abedin are famous people from my district. — চন্দ্রাবতী, উপেন্দ্রকিশোর রায়চৌধুরী, সুকুমার রায় ও জয়নুল আবেদিন আমার জেলার বিখ্যাত ব্যক্তিত্ব।"
+      ],
+      "prompt_bn": "Suppose you are Fatiha. Write a letter to your friend describing the natural beauty and famous places of your home district, Kishoreganj (5 marks)."
     }
   ],
   "chapter_id": "en5-u04",
@@ -84,7 +114,7 @@
       "title_bn": "Famous People & Places of Kishoreganj (p.19–20)"
     }
   ],
-  "content_hash": "sha256:2027e5404f000000000000000000000000000000000000000000000000000000",
+  "content_hash": "sha256:2027e5fa3e504cee000000000000000000000000000000000000000000000000",
   "cqs": [
     {
       "ai_generated": true,
@@ -98,31 +128,111 @@
         "pdf_page": 24,
         "quote_bn": "2,688 square kilometres"
       },
-      "stem_bn": "Kishoreganj covers 2,688 sq km in northeastern Bangladesh. The Narasunda river flows through the town. Chandrabati, Sukumar Roy, and Zainul Abedin were born here. Solakia Eidgah and the Fort of Isha Khan attract many tourists.",
+      "stem_bn": "Read the extract: Kishoreganj is one of the largest districts in Bangladesh. It is situated in the northeastern part of Bangladesh. The total area of the district is 2,688 square kilometres. The old Brahmaputra, the Meghna, the Kaalni, the Suti and the Narasunda rivers run through this district.",
       "sub_questions": [
         {
-          "answer_outline_bn": "The total area of Kishoreganj district is **2,688 square kilometres** (২,৬৮৮ বর্গ কিলোমিটার)।",
+          "answer_outline_bn": "The total area of Kishoreganj district is **2,688 square kilometres**. — কিশোরগঞ্জ জেলার আয়তন ২,৬৮৮ বর্গ কিলোমিটার।",
           "label": "ক",
           "marks": 1,
-          "prompt_bn": "What is the total area of Kishoreganj?"
+          "prompt_bn": "What is the total area of Kishoreganj district?"
         },
         {
-          "answer_outline_bn": "Famous writers from Kishoreganj mentioned in the essay:\n1. **Chandrabati** — the first female poet of Bangla literature.\n2. **Upendrakishore Roy Chowdhury** and **Sukumar Roy** — beloved writers of children's literature.",
+          "answer_outline_bn": "Two rivers that run through Kishoreganj are the old Brahmaputra and the Meghna. The district also has the Kaalni, the Suti and the Narasunda rivers.\nকিশোরগঞ্জের দুইটি নদী হলো পুরনো ব্রহ্মপুত্র ও মেঘনা; এছাড়া কালনী, সুতি ও নরসুন্দা নদীও আছে।",
           "label": "খ",
           "marks": 2,
-          "prompt_bn": "Name two famous writers from Kishoreganj."
+          "prompt_bn": "Name two rivers that run through Kishoreganj."
         },
         {
-          "answer_outline_bn": "Capitalization rules applied properly to the sentence:\n• Incorrect: *zainul abedin visited dhaka on sunday.*\n• Correct: **Zainul Abedin visited Dhaka on Sunday.**\nRules applied: (1) **Zainul Abedin** — proper name of a person and first word of sentence; (2) **Dhaka** — name of a city/place; (3) **Sunday** — name of a day of the week.",
+          "answer_outline_bn": "1. **Maimansingha Gitika:** Most lyrics of this famous folk collection were composed in this land.\n2. **First female poet:** Chandrabati, the first female poet of Bangla literature, was born here.\n3. **Children's literature and art:** Upendrakishore Roy Chowdhury, Sukumar Roy and painter Zainul Abedin are also from this district.\nকিশোরগঞ্জ লোকসাহিত্য, প্রথম মহিলা কবি ও শিশুসাহিত্য-চিত্রকলার গুণী ব্যক্তিদের জন্মভূমি।",
           "label": "গ",
           "marks": 3,
-          "prompt_bn": "Use capital letters properly: 'zainul abedin visited dhaka on sunday.'"
+          "prompt_bn": "Why is Kishoreganj important in Bangla literature? Write three points."
         },
         {
-          "answer_outline_bn": "Correct articles inserted with clear grammar reasons:\n• Sentence: *I saw **an** old temple near **the** Narasunda river. It was **an** amazing sight for **a/the** boy.*\n1. **an old temple** — *old* begins with a vowel sound (**o**).\n2. **the Narasunda river** — *the* is always used before names of rivers.\n3. **an amazing sight** — *amazing* begins with a vowel sound (**a**).\n4. **a / the boy** — *a* before a consonant sound (or *the* if referring to a specific boy).\nসঠিক Article ব্যবহার করলে ইংরেজি বাক্য নির্ভুল ও অর্থপূর্ণ হয়।",
+          "answer_outline_bn": "1. **He** lives in **a** small village. — sentence-এর প্রথম অক্ষর বড় হাতের; consonant sound-এ **a**।\n2. **We** read **a** story about kindness. — consonant sound-এ **a**।\n3. **The Meghna** is a big river. — নদীর নামের আগে **the** এবং নামের প্রথম অক্ষর বড় হাতের।\n4. It took half **an** hour to reach the station. — hour-এর h নীরব, তাই vowel sound-এ **an**।",
           "label": "ঘ",
           "marks": 4,
-          "prompt_bn": "Insert correct articles: 'I saw ___ old temple near ___ Narasunda river. It was ___ amazing sight for ___ boy.'"
+          "prompt_bn": "Rewrite these sentences correctly using capital letters and articles: (i) he lives in an small village. (ii) we read an story about kindness. (iii) a meghna is a big river. (iv) it took half a hour to reach the station."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e504c2e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u04-cq2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 23,
+        "quote_bn": "Kishore and ganj"
+      },
+      "stem_bn": "Read the extract: Fatiha asked her grandfather about the naming of her home district. Her grandfather said that in the 6th century a landlord named Brojakishore Pramanik established a ganj on the bank of the Brahmaputra. Most people believe the name 'Kishoreganj' came from the two words Kishore and ganj.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The word **ganj** means a business centre. — ganj শব্দের অর্থ ব্যবসায়িক কেন্দ্র।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What does the word 'ganj' mean?"
+        },
+        {
+          "answer_outline_bn": "A landlord named Brojakishore Pramanik or Nandakishore Pramanik established a ganj on the bank of the Brahmaputra. Most people believe the name came from the two words **Kishore** and **ganj**.\nব্রহ্মপুত্রের তীরে ‘কিশোর’ ও ‘গঞ্জ’ মিলিয়ে এই জেলার নাম হয়েছে কিশোরগঞ্জ।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "How did Kishoreganj get its name?"
+        },
+        {
+          "answer_outline_bn": "1. **Solakia Eidgah:** It is the largest Eidgah in the country and is in Kishoreganj Sadar.\n2. **The Fort of Isha Khan:** This historical fort is located in Jangalbari.\n3. **Shahidi Mosque:** It is a famous historical mosque of Kishoreganj. Other attractions include Pagla Mosque, Chandrabati's Shiva Temple and Shah Mahmud Mosque.\nসলকিয়া ঈদগাহ, ঈসা খাঁনের দুর্গ ও শাহীদী মসজিদ কিশোরগঞ্জের বিখ্যাত দর্শনীয় স্থান।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Name three tourist attractions of Kishoreganj and say why they are famous."
+        },
+        {
+          "answer_outline_bn": "1. I feel proud because Kishoreganj is my birthplace and one of the largest districts of Bangladesh.\n2. I am proud that it has enriched Bangla folk literature, including Maimansingha Gitika.\n3. Great people such as Chandrabati, Upendrakishore Roy Chowdhury, Sukumar Roy and Zainul Abedin are from my district.\n4. I am also proud of its beautiful rivers, haors, green fields and historical places like Solakia Eidgah and Isha Khan's Fort.\nআমি আমার জন্মভূমি কিশোরগঞ্জের সাহিত্য, ঐতিহ্য, প্রাকৃতিক সৌন্দর্য ও গুণী ব্যক্তিদের জন্য গর্বিত।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Suppose you are Fatiha. Write four sentences about why you feel proud of your home district."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e504c3e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u04-cq3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 28,
+        "quote_bn": "I have an uncle who is a firefighter."
+      },
+      "stem_bn": "Read the extract: I have an uncle who is a firefighter. Now, he is posted in Rangpur. Few days ago, he saved a child from fire. The child was trapped in an old building. He received an award for his bravery.",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The uncle is a **firefighter**. — চাচা একজন অগ্নিনির্বাপক কর্মী (ফায়ারফাইটার)।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "What is the uncle's profession?"
+        },
+        {
+          "answer_outline_bn": "1. I have **an** uncle. — ‘uncle’ vowel sound দিয়ে শুরু, তাই **an**।\n2. He saved **the** life of a child. — এখানে নির্দিষ্ট শিশুটির জীবন বোঝানো হয়েছে, তাই **the**।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Fill in the blanks with a, an or the: (i) I have ___ uncle. (ii) He saved ___ life of a child."
+        },
+        {
+          "answer_outline_bn": "1. **Our** class starts on **Sunday**.\n2. **He** visited the **Dhaka International Trade Fair**.\n3. **Zainul Abedin** is a great artist.\nবাক্যের প্রথম অক্ষর, দিনের নাম, স্থানের নাম ও ব্যক্তির নাম বড় হাতের অক্ষরে লেখা হয়।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Use capital letters where necessary: (i) our class starts on sunday. (ii) he visited the dhaka international trade fair. (iii) zainul abedin is a great artist."
+        },
+        {
+          "answer_outline_bn": "1. He lives in **a** small village. — small begins with a consonant sound.\n2. We read **a** story about kindness. — story begins with a consonant sound.\n3. **The** Meghna is a big river. — the is used before the name of a river.\n4. It took half **an** hour. — the 'h' in hour is silent, so the word starts with a vowel sound.\n5. I saw **a** lion and **an** elephant. — lion has a consonant sound; elephant has a vowel sound.\nসঠিক article শব্দের উচ্চারণের প্রথম ধ্বনি দেখে বসে, শুধু বর্ণ দেখে নয়।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Correct the sentences with articles: (i) He lives in an small village. (ii) We read an story about kindness. (iii) A Meghna is a big river. (iv) It took half a hour. (v) I saw an lion and a elephant."
         }
       ]
     }
@@ -358,6 +468,98 @@
         "pdf_page": 24,
         "quote_bn": "old Brahmaputra, the Meghna, the Kaalni, the Suti and the Narasunda"
       }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5041e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "বইয়ের 2.1 অনুযায়ী কিশোরগঞ্জ জেলায় ৮টি পৌরসভা ও ১৩টি উপজেলা আছে।",
+      "id": "en5-u04-xm1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "8",
+        "10",
+        "13",
+        "18"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "How many upazilas does Kishoreganj district have?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 24,
+        "quote_bn": "8 municipalities and 13 upazilas"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5042e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "নরসুন্দা নদী কিশোরগঞ্জ শহরের ভেতর দিয়ে বয়ে গেছে; বইয়ে স্পষ্ট বলা আছে ‘The river Narasunda flows through the town.’",
+      "id": "en5-u04-xm2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "The Padma",
+        "The Narasunda",
+        "The Jamuna",
+        "The Karnaphuli"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which river flows through Kishoreganj town?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 24,
+        "quote_bn": "The river Narasunda flows through the town."
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5043e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "কিশোরগঞ্জের চন্দ্রাবতীকে বাংলা সাহিত্যের প্রথম মহিলা কবি বলা হয়েছে।",
+      "id": "en5-u04-xm3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Begum Rokeya",
+        "Chandrabati",
+        "Sufia Kamal",
+        "Jahanara Imam"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who is the first female poet of Bangla literature from Kishoreganj?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 25,
+        "quote_bn": "first female poet of Bangla literature Chandrabati"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5044e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "hour শব্দের h উচ্চারিত হয় না; শুরু হয় vowel sound দিয়ে—তাই ‘half an hour’।",
+      "id": "en5-u04-xm4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which article correctly completes 'It took half ___ hour'?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 28,
+        "quote_bn": "half a hour"
+      }
     }
   ],
   "pdf_page_count": 118,
@@ -405,6 +607,20 @@
       "marks": 2,
       "pdf_page": 25,
       "prompt_bn": "2.3 e. Write three sentences about the natural beauty of Kishoreganj."
+    },
+    {
+      "answer_bn": "Upendrakishore Roy Chowdhury and Sukumar Roy are two famous children's writers from Kishoreganj. — উপেন্দ্রকিশোর রায়চৌধুরী ও সুকুমার রায় কিশোরগঞ্জের বিখ্যাত শিশুসাহিত্যিক।",
+      "id": "en5-u04-xs1",
+      "marks": 2,
+      "pdf_page": 25,
+      "prompt_bn": "Extra: Name two children's writers from Kishoreganj."
+    },
+    {
+      "answer_bn": "The area of Kishoreganj municipality is about 10 square kilometres. — কিশোরগঞ্জ পৌরসভার আয়তন প্রায় ১০ বর্গ কিলোমিটার।",
+      "id": "en5-u04-xs2",
+      "marks": 2,
+      "pdf_page": 24,
+      "prompt_bn": "Extra: What is the area of Kishoreganj municipality?"
     }
   ],
   "subject_bn": "English",
@@ -438,20 +654,33 @@
         "3.2.1 Article Error Correction: a. an small → **a** small village; b. an story → **a** story; c. A Meghna → **The** Meghna (নদীর আগে the); d. half a hour → half **an** hour (silent 'h' → vowel sound!); e. an lion and a elephant → **a** lion and **an** elephant.",
         "3.2.2 Firefighter Passage Solved (p.23): I have **an** uncle who is **a** firefighter. ... at **the** northern part of Bangladesh. ... saved **the** life of **a** child from **a** fire. ... trapped in **an** old building. ... What **an** exciting incident it was! ... received **an** award ... from **the** Fire Service and Civil Defence Department."
       ]
+    },
+    {
+      "heading_bn": "Book Activities 1.1–1.4, 2.2–2.3, 3.1.1–3.2.2: Full Answer Key (বই: p.16–23)",
+      "pdf_page": 22,
+      "points_bn": [
+        "1.1–1.2 Warm-up: My home district is Kishoreganj. It is in the northeastern part of Bangladesh. Its neighbouring districts include Mymensingh, Netrokona, Sunamganj, Habiganj, Brahmanbaria, Narsingdi and Gazipur. I like its rivers, haors, green fields and rich folk culture. — আমার নিজ জেলা কিশোরগঞ্জ; এর নদী, হাওর, সবুজ মাঠ ও লোকসংস্কৃতি আমার ভালো লাগে।",
+        "1.4 Answers: a. The word **ganj** means a business centre. b. Kishoreganj got its name from the words **Kishore** and **ganj**. A landlord named Brojakishore or Nandakishore Pramanik established a ganj on the bank of the Brahmaputra. c. Other places ending with ganj include Narayanganj, Munshiganj, Sirajganj, Habiganj, Sunamganj and Gopalganj.",
+        "2.2 True/False: a. **True** | b. **True** | c. **False** — Maimansingha Gitika IS a part of Bangla literature | d. **True** | e. **False** — Solakia is not the only tourist attraction; there are also Shahidi Mosque, Pagla Mosque, Chandrabati's Shiva Temple, Isha Khan's Fort and Shah Mahmud Mosque.",
+        "3.1.1 Capital letters: a. **Bangladesh** is my motherland. b. **Our** class starts on **Sunday**. c. **He** visited the **Dhaka International Trade Fair**. d. **Zainul Abedin** is a great artist. e. **Have** you enjoyed the final match of **Primary School Gold Cup Football Tournament 2026**?",
+        "3.2.1 Correct the articles: a. He lives in **a** small village. b. We read **a** story about kindness. c. **The** Meghna is a big river. d. It took half **an** hour to reach the station. e. I saw **a** lion and **an** elephant in the zoo.",
+        "3.2.2 Articles in the passage: I have **an** uncle who is **a** firefighter. Now, he is posted in Rangpur. The district is located at **the** northern part of Bangladesh. Few days ago, he saved **the** life of **a** child from fire. The child was trapped in **an** old building. He shared the story when I met him at my grandparents' house in Kishoreganj during the Eid vacation. What **an** exciting incident it was! He received **an** award for his bravery from Fire Service and Civil Defence Department.",
+        "কেন এই article: a/an অনির্দিষ্ট একটিকে বোঝায়; consonant sound-এ **a** (a small village, a story, a child), vowel sound-এ **an** (an uncle, an old building, an exciting incident, an award, an hour)। নির্দিষ্ট নদী, স্থান বা পরিচিত কিছু বোঝাতে **the** (the Meghna, the northern part, the life of a child) বসে।"
+      ]
     }
   ],
   "title_bn": "Unit 4: My Home District (আমার নিজ জেলা — কিশোরগঞ্জ)",
   "title_en": "Unit 4: My Home District",
   "visuals": [
     {
-      "description_bn": "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+      "description_bn": "ইংরেজি সংলাপের অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
       "id": "en5-vis-dialogue",
       "kind": "svg-eng-dialogue-lab",
       "pdf_page": 7,
       "title_bn": "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)"
     },
     {
-      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক অর্থ মিলিয়ে স্কোর করো।",
       "id": "en5-vis-match",
       "kind": "svg-eng-vocab-match",
       "pdf_page": 103,
@@ -542,6 +771,27 @@
       "meaning_bn": "সাহসী / সাহসিকতা",
       "pdf_page": 29,
       "word_bn": "brave / bravery"
+    },
+    {
+      "example_bn": "Kishoreganj has 8 municipalities.",
+      "id": "en5-u04-xv-v1",
+      "meaning_bn": "পৌরসভা",
+      "pdf_page": 24,
+      "word_bn": "municipality"
+    },
+    {
+      "example_bn": "It has 13 upazilas.",
+      "id": "en5-u04-xv-v2",
+      "meaning_bn": "উপজেলা",
+      "pdf_page": 24,
+      "word_bn": "upazila"
+    },
+    {
+      "example_bn": "This district enriched Bangla folk literature.",
+      "id": "en5-u04-xv-v3",
+      "meaning_bn": "লোকসাহিত্য",
+      "pdf_page": 25,
+      "word_bn": "folk literature"
     }
   ]
 }

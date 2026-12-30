@@ -15,6 +15,36 @@
         "5. Observing nature quietly makes us calm, grateful, and eager to protect our environment."
       ],
       "prompt_bn": "Write the summary of 'The Secret Song' & describe 'The Beautiful Things around Our School' (4.2 poster ideas — 5 sentences + Bangla)."
+    },
+    {
+      "conclusion_bn": "If we look closely, we will find a secret song of beauty all around us. — মনোযোগ দিয়ে তাকালে চারপাশেই সৌন্দর্যের এক গোপন গান খুঁজে পাব।",
+      "id": "en5-u15-xb1",
+      "intro_bn": "Nature is full of wonderful sights, sounds and smells that make our life beautiful. — প্রকৃতি অসাধারণ দৃশ্য, শব্দ ও গন্ধে ভরা, যা আমাদের জীবনকে সুন্দর করে।",
+      "marks": 5,
+      "pdf_page": 85,
+      "points_bn": [
+        "1. In the morning, the first green light of the sun makes the sky golden and fresh. — সকালে সূর্যের প্রথম আলো আকাশকে সোনালি ও সতেজ করে তোলে।",
+        "2. Colourful flowers bloom in the garden, and their sweet smell fills the air. — বাগানে রঙিন ফুল ফোটে এবং তাদের মিষ্টি গন্ধ বাতাসে ছড়ায়।",
+        "3. Birds sing sweet songs, and green leaves rustle in the gentle wind. — পাখিরা মিষ্টি গান গায় এবং সবুজ পাতাগুলো মৃদু বাতাসে ঝরঝর করে।",
+        "4. Rivers, hills, clouds and the wide sea make our world look like a beautiful picture. — নদী, পাহাড়, মেঘ ও বিস্তীর্ণ সমুদ্র আমাদের পৃথিবীকে সুন্দর ছবির মতো করে তোলে।",
+        "5. We should keep nature clean, plant trees and protect animals and birds. — আমাদের প্রকৃতি পরিষ্কার রাখা, গাছ লাগানো এবং পশুপাখি রক্ষা করা উচিত।"
+      ],
+      "prompt_bn": "Write a paragraph on 'The Beauty of Nature' in five sentences (5 marks)."
+    },
+    {
+      "conclusion_bn": "Use bright colours, drawings of trees, birds and butterflies, and write these lines neatly on your poster. — উজ্জ্বল রং, গাছ-পাখি-প্রজাপতির ছবি ও এই লাইনগুলো সুন্দর হাতের লেখায় পোস্টারে বসাও।",
+      "id": "en5-u15-xb2",
+      "intro_bn": "THE BEAUTIFUL THINGS AROUND OUR SCHOOL — Love Nature, Love Life!",
+      "marks": 5,
+      "pdf_page": 87,
+      "points_bn": [
+        "1. See the green trees and colourful flowers in our school garden. — আমাদের স্কুলবাগানের সবুজ গাছ ও রঙিন ফুল দেখো।",
+        "2. Hear the sweet songs of birds and the rustling of leaves. — পাখির মিষ্টি গান ও পাতার ঝরঝর শব্দ শোনো।",
+        "3. Smell the fresh flowers and the wet soil after rain. — ফুলের গন্ধ ও বৃষ্টির পর ভেজা মাটির সোঁদা গন্ধ নাও।",
+        "4. Keep our school clean and green—never pluck flowers or throw plastic. — স্কুল পরিষ্কার ও সবুজ রাখো—ফুল ছেঁড়ো না, প্লাস্টিক ফেলো না।",
+        "5. Plant a tree today for a beautiful tomorrow! — সুন্দর আগামীর জন্য আজই একটি গাছ লাগাও!"
+      ],
+      "prompt_bn": "Design a short poster message titled 'The Beautiful Things around Our School'. Write four lines for the poster (5 marks)."
     }
   ],
   "chapter_id": "en5-u15",
@@ -59,7 +89,7 @@
       "title_bn": "2.2 Rhyming Pairs & Who Saw What? (মূল বই p.80 সম্পূর্ণ সমাধান)"
     }
   ],
-  "content_hash": "sha256:2027e5415f000000000000000000000000000000000000000000000000000000",
+  "content_hash": "sha256:2027e5fa3e515cee000000000000000000000000000000000000000000000000",
   "cqs": [
     {
       "ai_generated": true,
@@ -71,33 +101,113 @@
       "reviewed_by": null,
       "source_citation": {
         "pdf_page": 85,
-        "quote_bn": "moss creep over the stone"
+        "quote_bn": "petals drop from the rose"
       },
-      "stem_bn": "Read stanza 5: 'Who saw the moss / creep over the stone? / I, said the gray fox, / All alone.'",
+      "stem_bn": "Read the poem extract: 'Who saw the petals drop from the rose? I, said the spider, but nobody knows. Who saw the sunset flash on a bird? I, said the fish, but nobody heard.'",
       "sub_questions": [
         {
-          "answer_outline_bn": "The English word **moss** means **শ্যাওলা** (tiny soft green plants growing on wet stones).",
+          "answer_outline_bn": "The **spider** saw the petals drop from the rose. — গোলাপের পাপড়ি ঝরতে মাকড়সা দেখেছিল।",
           "label": "ক",
           "marks": 1,
-          "prompt_bn": "What does 'moss' mean in Bangla?"
+          "prompt_bn": "Who saw the petals drop from the rose?"
         },
         {
-          "answer_outline_bn": "Two rhyming word pairs from *The Secret Song* (Activity 2.2):\n1. **stone — alone** (Stanza 5)\n2. **rose — knows** (Stanza 1)\n(Also: *bird — heard*, *sea — me*, *sun — one*.)",
+          "answer_outline_bn": "The fish saw the sunset flash on a bird. — মাছ পাখির গায়ে সূর্যাস্তের আলো পড়তে দেখেছিল।",
           "label": "খ",
           "marks": 2,
-          "prompt_bn": "Write 2 rhyming pairs from the poem."
+          "prompt_bn": "What did the fish see?"
         },
         {
-          "answer_outline_bn": "Things we can observe in nature using our three senses (Activity 3.1):\n1. **See (দেখা):** Green leaves, colourful rose petals, golden sunset, fog, and moss.\n2. **Hear (শোনা):** Thunderstorm, birds chirping, rustling leaves, and sea waves.\n3. **Smell (গন্ধ নেওয়া):** Blooming flowers, fresh grass, and wet soil after rain.",
+          "answer_outline_bn": "1. Petals drop softly from a rose.\n2. The sunset flashes on a bird.\n3. Fog comes over the sea. Other wonders are the first green light of the sun and moss creeping over a stone.\nপ্রকৃতির এই দৃশ্যগুলো নীরবে ঘটে, তাই সবাই সেগুলো লক্ষ্য করে না।",
           "label": "গ",
           "marks": 3,
-          "prompt_bn": "List 1 thing you see, 1 you hear, and 1 you smell in nature."
+          "prompt_bn": "Write three beautiful things of nature mentioned in the poem."
         },
         {
-          "answer_outline_bn": "Four clear, meaningful sentences using the requested words (Activity 4.1):\n1. **petals:** Soft pink **petals** fell gently from the blooming rose.\n2. **sunset:** We sat by the river to enjoy the bright orange **sunset**.\n3. **fog:** Thick white **fog** covered our village road early in the winter morning.\n4. **sea:** Huge blue waves rolled across the wide **sea** near Cox's Bazar.\nপ্রতিটি শব্দ সঠিকভাবে ব্যবহার করলে ইংরেজি রচনা সমৃদ্ধ ও সুন্দর হয়।",
+          "answer_outline_bn": "1. Our school garden is full of red roses, yellow marigolds and white jasmines.\n2. Tall green trees stand around the field, and birds sing in their branches.\n3. Butterflies dance over the flowers, and bees collect honey from them.\n4. In the morning, the blue sky and white clouds make our school look very beautiful.\nআমাদের স্কুলবাগানে রঙিন ফুল, সবুজ গাছ, পাখির গান, প্রজাপতি ও নীল আকাশ—সবই সুন্দর।",
           "label": "ঘ",
           "marks": 4,
-          "prompt_bn": "Make sentences with: petals, sunset, fog, sea."
+          "prompt_bn": "Write four sentences about the beautiful things you see around your school."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e515c2e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u15-cq2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "sea pigeon"
+      },
+      "stem_bn": "Read the poem extract: 'Who saw the fog come over the sea? I, said the sea pigeon, only me. Who saw the first green light of the sun? I, said the night owl, the only one. Who saw the moss creep over the stone? I, said the gray fox, all alone.'",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "The **sea pigeon** was the only one to see the fog coming over the sea. — সমুদ্রের কবুতর একমাত্র কুয়াশা আসতে দেখেছিল।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Which bird saw the fog coming over the sea?"
+        },
+        {
+          "answer_outline_bn": "rose — knows | sea — me | sun — one | bird — heard | stone — alone.\nএকই ধ্বনিতে শেষ হওয়া শব্দগুলোকে rhyming words বলে; এগুলো কবিতার ছন্দ তৈরি করে।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Match the rhyming words: rose, sea, sun, bird, stone — heard, one, alone, knows, me."
+        },
+        {
+          "answer_outline_bn": "1. Nature is full of quiet, beautiful events that we often do not notice.\n2. Animals and birds notice these wonders—the spider, fish, sea pigeon, night owl and gray fox each see a secret moment.\n3. We should be attentive, love nature and protect its beauty.\nকবিতার বার্তা: মনোযোগী হয়ে প্রকৃতির নীরব সৌন্দর্য দেখা ও তা রক্ষা করা উচিত।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "What is the message of the poem 'The Secret Song'? Write three points."
+        },
+        {
+          "answer_outline_bn": "Nature is a treasure, quiet and true,\nGreen trees and flowers wait for you.\nHear the bird and smell the rose,\nKeep our earth happy wherever she grows.\n— এই চার লাইনের ছড়ায় প্রকৃতির সৌন্দর্য ও তা রক্ষার বার্তা রয়েছে। Nature, rose ও grows শব্দগুলোতে ছন্দের মিল আছে।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write four lines of a short poem or a slogan about the beauty of nature."
+        }
+      ]
+    },
+    {
+      "ai_generated": true,
+      "content_hash": "sha256:20272e515c3e0000000000000000000000000000000000000000000000000000",
+      "id": "en5-u15-cq3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "prompt_version": "v2.0.0",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "the moss creep over the stone"
+      },
+      "stem_bn": "Read the poem extract: 'Who saw the sunset flash on a bird? I, said the fish. Who saw the moss creep over the stone? I, said the gray fox, all alone.'",
+      "sub_questions": [
+        {
+          "answer_outline_bn": "We use our **sense of sight** (eyes) to see the sunset. — সূর্যাস্ত দেখতে আমরা দৃষ্টিশক্তি (চোখ) ব্যবহার করি।",
+          "label": "ক",
+          "marks": 1,
+          "prompt_bn": "Which sense do we use to see the sunset?"
+        },
+        {
+          "answer_outline_bn": "Hear: birds chirping and thunderstorm (or rustling leaves).\nSmell: flowers and wet soil after rain (or fresh grass).\nপ্রকৃতিতে আমরা পাখির ডাক ও বজ্রঝড় শুনতে পাই এবং ফুল ও ভেজা মাটির গন্ধ পাই।",
+          "label": "খ",
+          "marks": 2,
+          "prompt_bn": "Write two things you can hear and two things you can smell in nature."
+        },
+        {
+          "answer_outline_bn": "1. We can discover quiet and beautiful things such as falling petals, fog and the first light of the sun.\n2. It makes us calm, curious and grateful.\n3. It teaches us to love and protect trees, birds, animals and our environment.\nপ্রকৃতি মনোযোগে দেখলে সৌন্দর্য আবিষ্কার, শান্তি ও পরিবেশ রক্ষার শিক্ষা মেলে।",
+          "label": "গ",
+          "marks": 3,
+          "prompt_bn": "Why should we observe nature carefully? Write three points."
+        },
+        {
+          "answer_outline_bn": "1. Last Sunday, I walked in our school garden in the morning.\n2. I saw colourful flowers, green leaves and butterflies dancing over them.\n3. I heard birds chirping and the wind rustling through the trees.\n4. I smelled the sweet flowers and the wet soil, and I felt very calm and happy.\nগত রবিবার সকালে বাগানে হাঁটতে গিয়ে রঙিন ফুল, প্রজাপতি, পাখির ডাক, পাতার শব্দ ও ভেজা মাটির গন্ধ উপভোগ করেছিলাম।",
+          "label": "ঘ",
+          "marks": 4,
+          "prompt_bn": "Write four sentences about a walk in a garden or a park."
         }
       ]
     }
@@ -312,6 +422,98 @@
         "pdf_page": 85,
         "quote_bn": "5 stanzas"
       }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5151e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "মাছ বলল, ‘Who saw the sunset flash on a bird? I, said the fish.’ — মাছ পাখির গায়ে সূর্যাস্তের আলো পড়তে দেখেছিল।",
+      "id": "en5-u15-xm1",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "Petals falling from a rose",
+        "The sunset flash on a bird",
+        "The fog over the sea",
+        "The first green light of the sun"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did the fish see?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "sunset flash on a bird"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 2,
+      "content_hash": "sha256:20272e5152e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "নিশাচর পেঁচা ভোরের প্রথম সবুজ আলো দেখেছিল—‘I, said the night owl, the only one.’",
+      "id": "en5-u15-xm2",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "The spider",
+        "The sea pigeon",
+        "The night owl",
+        "The gray fox"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Who saw the first green light of the sun?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "I, said the night owl"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5153e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "medium",
+      "explanation_bn": "কবিতায় sea-এর সাথে me শব্দটি মিলিয়ে ছন্দ তৈরি হয়েছে: ‘over the sea? ... Only me.’",
+      "id": "en5-u15-xm3",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "see",
+        "me",
+        "tree",
+        "sun"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "Which word rhymes with 'sea' in the poem?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "sea ... me"
+      }
+    },
+    {
+      "ai_generated": true,
+      "answer_index": 1,
+      "content_hash": "sha256:20272e5154e50000000000000000000000000000000000000000000000000000",
+      "difficulty": "easy",
+      "explanation_bn": "ধূসর শিয়াল পাথরের ওপর শ্যাওলা ধীরে ধীরে ছড়িয়ে পড়া দেখেছিল।",
+      "id": "en5-u15-xm4",
+      "model_version": "nctb-eng5-2027-bilingual-v2",
+      "options": [
+        "The fog over the sea",
+        "Moss creeping over the stone",
+        "Petals falling from the rose",
+        "The sunset on a bird"
+      ],
+      "prompt_version": "v2.0.0",
+      "question": "What did the gray fox see?",
+      "reviewed": false,
+      "reviewed_by": null,
+      "source_citation": {
+        "pdf_page": 85,
+        "quote_bn": "the moss creep over the stone"
+      }
     }
   ],
   "pdf_page_count": 118,
@@ -359,6 +561,13 @@
       "marks": 2,
       "pdf_page": 86,
       "prompt_bn": "2.1 f. How do you feel after reading the poem?"
+    },
+    {
+      "answer_bn": "The poem is called 'The Secret Song' because quiet, unnoticed events of nature—falling petals, sunset light, fog, dawn and moss—happen secretly. Only a few silent creatures notice them. — প্রকৃতির নীরব, unnoticed সৌন্দর্য শুধু কিছু মনোযোগী প্রাণী দেখতে পায় বলে কবিতার নাম ‘The Secret Song’।",
+      "id": "en5-u15-xs1",
+      "marks": 2,
+      "pdf_page": 85,
+      "prompt_bn": "Extra: Why is the poem called 'The Secret Song'?"
     }
   ],
   "subject_bn": "English",
@@ -381,13 +590,34 @@
         "3.1 প্রকৃতিতে যা দেখি (See): leaves, petals, birds, clouds, sunset, moss | যা শুনি (Hear): thunderstorm, birds chirping, rustling leaves, sea waves | যা গন্ধ নিই (Smell): flowers, wet soil after rain, fresh grass।",
         "4.1 Sentence Making: a. **petals**: Pink petals fell gently from the rose. | b. **sunset**: The orange sunset looked magical over the river. | c. **fog**: Thick fog covered the village road in winter. | d. **sea**: Big waves rolled across the blue sea. | e. **gray**: A gray fox walked quietly near the stone."
       ]
+    },
+    {
+      "heading_bn": "Book Activities 2.2 & 3.1: Rhyming Match and Senses Table (বই: p.80–81)",
+      "pdf_page": 86,
+      "points_bn": [
+        "2.2 Matching rhyming words: **rose — knows**, **sea — me**, **sun — one**, **bird — heard**, **stone — alone**। — একই ধ্বনিতে শেষ হওয়া শব্দগুলো মিলিয়ে নাও; এতে কবিতার ছন্দ ও সুর বোঝা যায়।",
+        "3.1 Things we can SEE: leaves, petals, birds, clouds, sunset, moss, flowers, trees, the blue sky. — আমরা যা দেখতে পাই।",
+        "3.1 Things we can HEAR: thunderstorm, birds chirping, rustling leaves, sea waves, wind blowing. — আমরা যা শুনতে পাই।",
+        "3.1 Things we can SMELL: flowers, wet soil after rain, fresh grass, ripe fruits. — আমরা যার গন্ধ পাই।",
+        "কবিতার বার্তা: প্রকৃতির ভেতরে quiet, secret wonders ঘটে—গোলাপের পাপড়ি ঝরা, সূর্যাস্তের আলো, কুয়াশা, ভোরের প্রথম আলো ও পাথরে শ্যাওলা জমা। শুধু মনোযোগী প্রাণীরাই এগুলো দেখতে পায়। — তাই আমাদের চারপাশের প্রকৃতিকে ভালোবাসতে ও রক্ষা করতে হবে।"
+      ]
+    },
+    {
+      "heading_bn": "Book Activities 4.1 & 4.2: Word Sentences and Poster Design (বই: p.81)",
+      "pdf_page": 87,
+      "points_bn": [
+        "4.1 Sentences: a. **petals** — Pink petals fell gently from the rose. b. **sunset** — The orange sunset looked beautiful over the river. c. **fog** — Thick fog covered the village road in winter. d. **sea** — Big waves rolled across the blue sea. e. **gray** — A gray fox walked quietly near the stone.",
+        "4.2 Poster: Design a poster titled 'The Beautiful Things around Our School'. — 'আমাদের স্কুলের চারপাশের সুন্দর জিনিস' শিরোনামে পোস্টার তৈরি করো।",
+        "Poster content ideas: green trees, blooming flowers, butterflies, birds' songs, blue sky, clouds, the school garden, a small pond and happy children. Use short headings, colourful drawings and a clear message such as 'Love Nature, Protect Nature'. — গাছপালা, ফুল, প্রজাপতি, পাখির ডাক, নীল আকাশ, মেঘ, বাগান ও শিশুদের ছবি এঁকে পোস্টার সাজাও।",
+        "Presentation tips: Stand straight, speak clearly and point to each part of the poster. Say what you can see, hear and smell around your school. End with the message 'We must keep our environment clean and green.' — সোজা দাঁড়িয়ে স্পষ্টভাবে পোস্টারের অংশগুলো দেখিয়ে প্রকৃতির সৌন্দর্যের কথা বলো এবং পরিবেশ রক্ষার বার্তা দাও।"
+      ]
     }
   ],
   "title_bn": "Unit 15: Poem: The Secret Song (কবিতা: গোপন গান — Margaret Wise Brown)",
   "title_en": "Unit 15: Poem: The Secret Song",
   "visuals": [
     {
-      "description_bn": "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+      "description_bn": "ইংরেজি শব্দের সাথে সঠিক অর্থ মিলিয়ে স্কোর করো।",
       "id": "en5-vis-match",
       "kind": "svg-eng-vocab-match",
       "pdf_page": 103,
@@ -471,6 +701,27 @@
       "meaning_bn": "একা / একাকী",
       "pdf_page": 85,
       "word_bn": "alone"
+    },
+    {
+      "example_bn": "Who saw the moss creep over the stone?",
+      "id": "en5-u15-xv-v1",
+      "meaning_bn": "শ্যাওলা",
+      "pdf_page": 85,
+      "word_bn": "moss"
+    },
+    {
+      "example_bn": "The moss crept over the stone.",
+      "id": "en5-u15-xv-v2",
+      "meaning_bn": "ধীরে ধীরে ছড়িয়ে পড়া / হামাগুড়ি দেওয়া",
+      "pdf_page": 85,
+      "word_bn": "creep"
+    },
+    {
+      "example_bn": "I, said the sea pigeon, only me.",
+      "id": "en5-u15-xv-v3",
+      "meaning_bn": "সমুদ্রের কবুতর",
+      "pdf_page": 85,
+      "word_bn": "sea pigeon"
     }
   ]
 }
