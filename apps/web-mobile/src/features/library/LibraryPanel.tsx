@@ -175,10 +175,11 @@ export function LibraryPanel({
             <article
               key={book.id}
               data-subject={tKey}
+              onClick={() => onOpenGuide(book)}
               style={{
                 backgroundColor: book.is_private ? undefined : meta.bg,
               }}
-              className={`flex flex-col justify-between gap-3 rounded-2xl p-3.5 sm:p-5 transition-transform active:scale-[0.99] ${
+              className={`book-cover-3d cursor-pointer flex flex-col justify-between gap-3 rounded-2xl p-3.5 sm:p-5 ${
                 isFeaturedMobile ? "col-span-2 sm:col-span-1" : "col-span-1"
               } ${
                 book.is_private
@@ -188,14 +189,14 @@ export function LibraryPanel({
             >
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between gap-1.5">
-                  <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-white/75 text-[#0f7a6c]">
+                  <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-white/80 text-[#0f7a6c] shadow-xs">
                     <BookIcon className="h-4 w-4" aria-hidden="true" />
                   </span>
-                  <span className="text-[11px] font-bold opacity-75 tabular-nums">
+                  <span className="rounded-full bg-black/8 px-2 py-0.5 text-[11px] font-bold tabular-nums">
                     {book.chapters.length} পাঠ
                   </span>
                 </div>
-                <h2 className={`font-display font-extrabold leading-snug ${isFeaturedMobile ? "text-xl sm:text-xl" : "text-[15.5px] sm:text-xl"}`}>
+                <h2 className={`font-display font-extrabold leading-snug ${isFeaturedMobile ? "text-xl sm:text-xl" : "text-[16px] sm:text-xl"}`}>
                   {book.title_bn}
                 </h2>
                 <p className="text-[11px] font-semibold opacity-75 truncate">
@@ -209,11 +210,11 @@ export function LibraryPanel({
                 )}
               </div>
 
-              <div className="flex items-center gap-1.5 pt-0.5">
+              <div className="flex items-center gap-1.5 pt-0.5" onClick={(e) => e.stopPropagation()}>
                 <button
                   type="button"
                   onClick={() => onOpenGuide(book)}
-                  className="inline-flex flex-1 items-center justify-center gap-1 rounded-xl bg-[#0f7a6c] px-2.5 py-2 text-[11.5px] font-bold text-white hover:bg-[#0b5d52] sm:flex-none sm:px-3.5 sm:text-xs"
+                  className="btn-3d inline-flex flex-1 items-center justify-center gap-1 rounded-xl bg-[#0f7a6c] px-2.5 py-2 text-[11.5px] font-bold text-white hover:bg-[#0b5d52] sm:flex-none sm:px-3.5 sm:text-xs"
                 >
                   <BookOpen className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   <span>পড়ো</span>
@@ -222,7 +223,7 @@ export function LibraryPanel({
                   type="button"
                   onClick={() => onOpenReader(book)}
                   aria-label="PDF পড়ো"
-                  className="inline-flex items-center justify-center gap-1 rounded-xl bg-white/80 px-2.5 py-2 text-[11.5px] font-bold text-[#14223d] hover:bg-white sm:px-3 sm:text-xs"
+                  className="btn-3d-soft inline-flex items-center justify-center gap-1 rounded-xl bg-white/90 px-2.5 py-2 text-[11.5px] font-bold text-[#14223d] hover:bg-white sm:px-3 sm:text-xs"
                 >
                   <FileText className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   <span className="hidden sm:inline">PDF</span>

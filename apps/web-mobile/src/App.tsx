@@ -914,6 +914,7 @@ export function App() {
                   }
                   onToggleCompleted={handleToggleCompleted}
                   onJumpToPage={handleJumpToPage}
+                  onSelectChapter={handleSelectChapter}
                   onOpenVisualLab={() => setTab("lab")}
                   onOpenSettings={() => settingsDialogRef.current?.showModal()}
                   onChapterGenerated={(bundle) => {

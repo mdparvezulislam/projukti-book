@@ -28,12 +28,21 @@ importers:
       '@fontsource/anek-bangla':
         specifier: ^6.0.0
         version: 6.0.0
+      '@fontsource/atma':
+        specifier: ^6.0.0
+        version: 6.0.0
+      '@fontsource/baloo-da-2':
+        specifier: ^6.0.1
+        version: 6.0.1
       '@fontsource/hind-siliguri':
         specifier: ^6.0.0
         version: 6.0.0
       '@fontsource/noto-sans-bengali':
         specifier: ^6.0.0
         version: 6.0.0
+      '@fontsource/tiro-bangla':
+        specifier: ^6.0.1
+        version: 6.0.1
       '@react-three/drei':
         specifier: ^10.7.9
         version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(@types/react@19.3.4)(@types/three@0.188.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
@@ -145,11 +154,20 @@ packages:
   '@fontsource/anek-bangla@6.0.0':
     resolution: {integrity: sha512-U+tH0XXcmxFrNZa2Eyu3iDOY+fibVbrjZD7QW1xLB+Yk/68qMuhmxjJ4gaf8rs9rcCmFde3rO0p6/iO4mfF4NA==}
 
+  '@fontsource/atma@6.0.0':
+    resolution: {integrity: sha512-zMsPFyxrxBtEFXHhLc9q0OyP6JWdjYQTN/PutvOZNxRDSCaaqL0dqk55Exljpgv5e2fOVAJCbbczsHhcRrSEDQ==}
+
+  '@fontsource/baloo-da-2@6.0.1':
+    resolution: {integrity: sha512-eaisLxiNpo+Tx+fx7cpvBczaxax9w7omrBbRFmS1TC4ZtAtPxR9VqgTtBcFarLv+VFhdk4B9ynInGwNhvg2r2w==}
+
   '@fontsource/hind-siliguri@6.0.0':
     resolution: {integrity: sha512-VZmHx6SkuM2cWFfQFGa46teM5xl3iU8cy7JUkQrR9ts+PtqcobjF9BPkKuGllW2M8h5WG/ewSU5awUfzCzFmow==}
 
   '@fontsource/noto-sans-bengali@6.0.0':
     resolution: {integrity: sha512-Q/liNqH6dT9MJTYPT6OZauK2Buh6YIMUuaMJhGC5L89keCGsaLzjTXHjybsXcrArq4qyL36I53CH/Or567Pt9Q==}
+
+  '@fontsource/tiro-bangla@6.0.1':
+    resolution: {integrity: sha512-DdT3ifyT7iQ3PsOmlv49jabSNgWY31hhrSv7fCOqAEDkMffeeM4rTmZClNUajVi2qqtWyTPWJfIVafM7i47Opg==}
 
   '@ionic/cli-framework-output@2.2.8':
     resolution: {integrity: sha512-TshtaFQsovB4NWRBydbNFawql6yul7d5bMiW1WYYf17hd99V6xdDdk3vtF51bw6sLkxON3bDQpWsnUc9/hVo3g==}
@@ -1475,9 +1493,15 @@ snapshots:
 
   '@fontsource/anek-bangla@6.0.0': {}
 
+  '@fontsource/atma@6.0.0': {}
+
+  '@fontsource/baloo-da-2@6.0.1': {}
+
   '@fontsource/hind-siliguri@6.0.0': {}
 
   '@fontsource/noto-sans-bengali@6.0.0': {}
+
+  '@fontsource/tiro-bangla@6.0.1': {}
 
   '@ionic/cli-framework-output@2.2.8':
     dependencies:

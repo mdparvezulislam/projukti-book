@@ -106,6 +106,7 @@ interface GuidePanelProps {
   onSaveNote?: (bookId: string, chapterId: string, titleBn: string, text: string) => void;
   onToggleCompleted: (chapterId: string) => void;
   onJumpToPage: (page: number) => void;
+  onSelectChapter?: (pageStart: number, titleBn: string) => void;
   onOpenVisualLab: () => void;
   onChapterGenerated: (bundle: ChapterBundle) => void;
   onOpenSettings: () => void;
@@ -384,6 +385,7 @@ export function GuidePanel({
   onSaveNote,
   onToggleCompleted,
   onJumpToPage,
+  onSelectChapter,
   onOpenVisualLab,
   onChapterGenerated,
   onOpenSettings,
@@ -782,8 +784,19 @@ export function GuidePanel({
     ["sec-notes", "নোট"],
   ] as ([string, string] | null)[]).filter((x): x is [string, string] => Boolean(x));
 
+  const isStorySubject = themeKey === "bangla";
+  const currentChIdx = activeTocChapter
+    ? book.chapters.findIndex((c) => c.chapter_id === activeTocChapter.chapter_id)
+    : -1;
+  const prevChapter = currentChIdx > 0 ? book.chapters[currentChIdx - 1] : null;
+  const nextChapter =
+    currentChIdx >= 0 && currentChIdx < book.chapters.length - 1
+      ? book.chapters[currentChIdx + 1]
+      : null;
+
   return (
     <section
+      key={curatedChapter.chapter_id}
       data-subject={themeKey}
       aria-label="ইন্টার‍্যাক্টিভ অধ্যায় গাইড"
       onScroll={(e) => {
@@ -894,7 +907,7 @@ export function GuidePanel({
             })()}
           </p>
           <div className="min-w-0 flex-1 space-y-1.5 sm:space-y-0.5">
-            <h1 className="font-display text-[1.78rem] sm:text-[1.85rem] font-extrabold leading-tight text-[var(--accent)] sm:text-[var(--ink-primary)]">
+            <h1 className="animate-storybook-in font-kid-display text-[1.88rem] sm:text-[1.95rem] font-extrabold leading-tight text-[var(--accent)] sm:text-[var(--ink-primary)]">
               {curatedChapter.title_bn}
             </h1>
             {heroVisual && (
@@ -1140,20 +1153,52 @@ export function GuidePanel({
                             curatedChapter.summary_sections.flatMap((s) => s.points_bn).join("। ")
                           )
                         }
-                        className="inline-flex h-8 items-center gap-1 rounded-lg border border-[var(--subj-line,var(--border-hairline))] bg-[var(--subj-pale,var(--surface-subtle))] px-3 text-xs font-bold"
+                        className="btn-3d-soft inline-flex h-8 items-center gap-1 rounded-xl border border-[var(--border-quiet)] bg-[var(--surface-card)] px-3 text-xs font-bold text-[var(--accent-ink)]"
                       >
                         {speakingKey === "summary" ? (
                           <>
-                            <VolumeX className="h-3.5 w-3.5 text-[var(--subj-hot,var(--accent))]" aria-hidden="true" />
+                            <VolumeX className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden="true" />
                             থামাও
                           </>
                         ) : (
                           <>
-                            <Volume2 className="h-3.5 w-3.5 text-[var(--subj-hot,var(--accent))]" aria-hidden="true" />
+                            <Volume2 className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden="true" />
                             পুরো পাঠ শুনো
                           </>
                         )}
                       </button>
+                      {/* Mobile dynamic font size toggle (A− / A+) */}
+                      <div className="sm:hidden inline-flex h-8 items-center rounded-xl border border-[var(--border-quiet)] bg-[var(--surface-card)] px-1 text-[11px] font-bold text-[var(--ink-primary)]">
+                        <button
+                          type="button"
+                          aria-label="লেখা ছোট করো"
+                          onClick={() =>
+                            setTextScale((s) => {
+                              const next = Math.max(85, s - 5);
+                              try { localStorage.setItem("bd-pdf-guide-scale", String(next)); } catch {}
+                              return next;
+                            })
+                          }
+                          className="min-h-0 px-2 py-1"
+                        >
+                          অ−
+                        </button>
+                        <span className="tabular-nums text-[11px] opacity-75">{toBnDigits(textScale)}%</span>
+                        <button
+                          type="button"
+                          aria-label="লেখা বড় করো"
+                          onClick={() =>
+                            setTextScale((s) => {
+                              const next = Math.min(130, s + 5);
+                              try { localStorage.setItem("bd-pdf-guide-scale", String(next)); } catch {}
+                              return next;
+                            })
+                          }
+                          className="min-h-0 px-2 py-1"
+                        >
+                          অ+
+                        </button>
+                      </div>
                     </div>
                   </div>
 
@@ -1271,7 +1316,7 @@ export function GuidePanel({
                                 : kind === "tip"
                                 ? "rounded-r-2xl border-l-4 border-[var(--accent)] bg-[var(--accent-soft)] px-3.5 py-2.5"
                                 : kind === "worked" || kind === "formula"
-                                ? "rounded-2xl bg-[#edf4fc] px-3.5 py-3 dark:bg-[#142336]"
+                                ? "pb-notebook-paper rounded-2xl px-3.5 py-3 font-handwrite"
                                 : flowVariant === "story-open"
                                 ? "py-3.5 first:pt-1 bg-transparent"
                                 : flowVariant === "accent-notes"
@@ -1330,13 +1375,13 @@ export function GuidePanel({
                                         </button>
                                       </div>
                                     </div>
-                                    <div className="max-w-[78ch] text-[15px] sm:text-[14.5px] leading-[1.76] sm:leading-[1.72] text-[var(--ink-primary)] pl-4 sm:pl-0">
+                                    <div className={`max-w-[78ch] text-[15px] sm:text-[14.5px] leading-[1.76] sm:leading-[1.72] text-[var(--ink-primary)] pl-4 sm:pl-0 ${kind === "tip" || kind === "worked" ? "font-handwrite text-[16px]" : isStorySubject ? "font-story text-[15.5px]" : ""}`}>
                                       {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, false, false)}
                                     </div>
                                   </>
                                 ) : (
                                   <div className="flex items-start justify-between gap-2.5">
-                                    <div className="min-w-0 flex-1 max-w-[78ch] text-[15.5px] sm:text-[14.5px] leading-[1.82] sm:leading-[1.72] text-[var(--ink-primary)]">
+                                    <div className={`min-w-0 flex-1 max-w-[78ch] text-[15.5px] sm:text-[14.5px] leading-[1.82] sm:leading-[1.72] text-[var(--ink-primary)] ${isStorySubject ? "font-story text-[16.5px]" : isMathBook ? "font-handwrite text-[16px]" : ""}`}>
                                       {isMathBook ? renderMathStructuredBody(body, true, kind) : renderBilingualText(body, false, false)}
                                     </div>
                                     <div className="flex shrink-0 items-center gap-0.5 pt-0.5">
@@ -2119,12 +2164,46 @@ export function GuidePanel({
                     onSaveNote(book.id, curatedChapter.chapter_id, curatedChapter.title_bn, noteDraft);
                     setNoteSavedTick(true);
                   }}
-                  className="rounded-xl bg-[var(--subj-hot,var(--accent))] px-4 py-1.5 font-bold text-white"
+                  className="btn-3d rounded-xl bg-[var(--accent)] px-4 py-2 font-bold text-white"
                 >
                   নোট সেভ করো
                 </button>
               </div>
             </section>
+          )}
+
+          {/* Kid-friendly Page-Turn Navigation (Prev / Next Chapter!) */}
+          {onSelectChapter && (prevChapter || nextChapter) && (
+            <nav aria-label="অধ্যায় পরিবর্তন" className="px-4 py-5 sm:px-6">
+              <div className="rethink-inner flex items-stretch gap-3">
+                {prevChapter ? (
+                  <button
+                    type="button"
+                    onClick={() => onSelectChapter(prevChapter.page_start, prevChapter.title_bn)}
+                    className="btn-3d-soft flex-1 rounded-2xl border border-[var(--border-quiet)] bg-[var(--surface-card)] px-4 py-3 text-left"
+                  >
+                    <p className="text-[11px] font-bold text-[var(--ink-secondary)]">← আগের পাঠ</p>
+                    <p className="mt-0.5 truncate font-display text-[14.5px] font-bold text-[var(--ink-primary)]">
+                      {prevChapter.title_bn}
+                    </p>
+                  </button>
+                ) : (
+                  <div className="flex-1" />
+                )}
+                {nextChapter && (
+                  <button
+                    type="button"
+                    onClick={() => onSelectChapter(nextChapter.page_start, nextChapter.title_bn)}
+                    className="btn-3d flex-1 rounded-2xl bg-[var(--accent)] px-4 py-3 text-right text-white"
+                  >
+                    <p className="text-[11px] font-bold opacity-85">পরবর্তী পাঠ →</p>
+                    <p className="mt-0.5 truncate font-display text-[14.5px] font-bold">
+                      {nextChapter.title_bn}
+                    </p>
+                  </button>
+                )}
+              </div>
+            </nav>
           )}
         </div>
       )}

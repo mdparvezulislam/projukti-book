@@ -409,7 +409,7 @@ export function HabitatsSvg() {
                   ? { outlineColor: h.accent, backgroundColor: h.soft }
                   : undefined
               }
-              className={`group rounded-2xl p-1.5 text-left transition-all duration-200 active:scale-[0.98] ${
+              className={`stage-3d-card group rounded-2xl p-1.5 text-left ${
                 isOn
                   ? "outline-2 -outline-offset-1"
                   : "bg-[var(--surface-card)] hover:opacity-95"
