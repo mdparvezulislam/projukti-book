@@ -569,8 +569,8 @@ export function App() {
 
   return (
     <div ref={appShellRef} className="flex h-[100dvh] w-full flex-col overflow-hidden bg-[var(--surface-page)]">
-      {/* Compact Full-Width Top Bar */}
-      <header className="safe-top flex h-[54px] w-full shrink-0 items-center justify-between gap-2 border-b border-[var(--border-hairline)] bg-[var(--surface-card)] px-2.5 sm:px-4">
+      {/* Compact Full-Width Top Bar (Eco Family minimal native style) */}
+      <header className="safe-top flex min-h-[48px] w-full shrink-0 items-center justify-between gap-1.5 border-b border-[var(--border-hairline)]/80 bg-[var(--surface-card)]/95 px-2 backdrop-blur-md sm:h-[52px] sm:gap-2 sm:px-4">
         <div className="flex items-center gap-2 min-w-0">
           <img src="/icon.svg" alt="" className="h-7 w-7 rounded-lg shrink-0" />
           <span className="hidden sm:inline text-sm font-bold text-[var(--ink-primary)] shrink-0">
@@ -735,10 +735,10 @@ export function App() {
         </div>
       </header>
 
-      {/* FULL-WIDTH, EDGE-TO-EDGE MAIN WORKSPACE */}
-      <main className="flex min-h-0 flex-1 w-full overflow-hidden pb-16 lg:pb-0">
+      {/* FULL-WIDTH, EDGE-TO-EDGE MAIN WORKSPACE (Zero wasted mobile margins!) */}
+      <main className="flex min-h-0 flex-1 w-full overflow-hidden pb-[calc(3.65rem+env(safe-area-inset-bottom,0px))] lg:pb-0">
         {tab === "library" && (
-          <div className="h-full w-full overflow-y-auto px-4 py-5 sm:px-8">
+          <div className="h-full w-full overflow-y-auto px-2 py-2.5 sm:px-6 sm:py-5 lg:px-8">
             <div className="mx-auto max-w-6xl">
               <LibraryPanel
                 books={books}
@@ -772,7 +772,7 @@ export function App() {
         )}
 
         {isReaderWorkspace && (
-          <div className="flex h-full min-h-0 w-full gap-2 p-2">
+          <div className="flex h-full min-h-0 w-full gap-0 p-0 lg:gap-2 lg:p-2">
             {/* Collapsible Desktop Chapter Sidebar */}
             {tocOpen && activeBook.chapters.length > 0 && (
               <aside className="hidden lg:block w-[236px] min-w-[236px] flex-none shrink-0 overflow-hidden rounded-xl border border-[var(--border-hairline)] bg-[var(--surface-card)]">
@@ -783,7 +783,7 @@ export function App() {
             {/* Resizable Split / Full Reader Workspace */}
             <div
               ref={splitContainerRef}
-              className="flex min-h-0 min-w-0 flex-1 flex-col lg:flex-row gap-2 lg:gap-0"
+              className="flex min-h-0 min-w-0 flex-1 flex-col lg:flex-row gap-0"
             >
               {/* Reader Pane */}
               <div
@@ -920,7 +920,7 @@ export function App() {
         )}
 
         {tab === "exam" && (
-          <div className="h-full w-full overflow-y-auto px-4 py-5 sm:px-8">
+          <div className="h-full w-full overflow-y-auto px-2 py-2.5 sm:px-6 sm:py-5 lg:px-8">
             <div className="mx-auto max-w-5xl">
               <ExamCenterPanel
                 books={books}
@@ -943,7 +943,7 @@ export function App() {
         )}
 
         {tab === "lab" && (
-          <div className="h-full w-full overflow-y-auto px-4 py-5 sm:px-8">
+          <div className="h-full w-full overflow-y-auto px-2 py-2.5 sm:px-6 sm:py-5 lg:px-8">
             <div className="mx-auto max-w-6xl">
               <Suspense
                 fallback={
@@ -966,7 +966,7 @@ export function App() {
         )}
 
         {tab === "tutor" && (
-          <div className="h-full w-full overflow-y-auto px-4 py-5 sm:px-8">
+          <div className="h-full w-full overflow-y-auto px-2 py-2.5 sm:px-6 sm:py-5 lg:px-8">
             <div className="mx-auto max-w-4xl">
               <AiTutorPanel
                 bookId={activeBook.id}
@@ -982,26 +982,38 @@ export function App() {
         )}
       </main>
 
-      {/* Mobile Bottom Nav */}
+      {/* Eco Family-inspired Minimal Native Bottom Navigation Bar */}
       <nav
         aria-label="মোবাইল নেভিগেশন"
-        className="safe-bottom fixed bottom-0 left-0 right-0 z-30 border-t border-[var(--border-hairline)] bg-[var(--surface-card)]/95 backdrop-blur lg:hidden"
+        className="safe-bottom fixed bottom-0 left-0 right-0 z-30 border-t border-[var(--border-hairline)]/80 bg-[var(--surface-card)]/96 backdrop-blur-md lg:hidden"
       >
         <ul className="grid grid-cols-5">
-          {navItems.map(({ id, label, icon: Icon }) => (
-            <li key={id}>
-              <button
-                type="button"
-                onClick={() => setTab(id)}
-                className={`flex w-full flex-col items-center justify-center gap-0.5 py-2 text-[11px] font-medium ${
-                  tab === id ? "text-[var(--accent-ink)]" : "text-[var(--ink-secondary)]"
-                }`}
-              >
-                <Icon className="h-5 w-5" aria-hidden="true" />
-                <span>{label}</span>
-              </button>
-            </li>
-          ))}
+          {navItems.map(({ id, label, icon: Icon }) => {
+            const active = tab === id;
+            return (
+              <li key={id}>
+                <button
+                  type="button"
+                  onClick={() => setTab(id)}
+                  aria-current={active ? "page" : undefined}
+                  className={`flex w-full flex-col items-center justify-center gap-0.5 py-1.5 text-[10.5px] transition active:scale-95 ${
+                    active
+                      ? "font-bold text-[var(--accent-ink)]"
+                      : "font-medium text-[var(--ink-secondary)]"
+                  }`}
+                >
+                  <span
+                    className={`inline-flex h-7 w-12 items-center justify-center rounded-full transition-colors ${
+                      active ? "bg-[var(--accent-soft)]" : "bg-transparent"
+                    }`}
+                  >
+                    <Icon className="h-[19px] w-[19px]" strokeWidth={active ? 2.4 : 1.9} aria-hidden="true" />
+                  </span>
+                  <span className="leading-none">{label}</span>
+                </button>
+              </li>
+            );
+          })}
         </ul>
       </nav>
 
@@ -1009,18 +1021,18 @@ export function App() {
       {toast && (
         <div
           role="status"
-          className="fixed bottom-20 left-1/2 z-50 -translate-x-1/2 rounded-xl bg-[var(--ink-primary)] px-4 py-2 text-xs font-medium text-[var(--surface-card)] shadow-lg lg:bottom-5"
+          className="fixed bottom-[4.35rem] left-1/2 z-50 -translate-x-1/2 rounded-full bg-[var(--ink-primary)] px-4 py-1.5 text-xs font-semibold text-[var(--surface-card)] shadow-lg lg:bottom-5"
         >
           {toast}
         </div>
       )}
 
-      {/* Floating AI Help Button (#14) */}
+      {/* Floating AI Help Button (#14) — crisp compact mobile pill */}
       <button
         type="button"
         onClick={() => aiDialogRef.current?.showModal()}
         aria-label="AI টিউটর খুলুন"
-        className="fixed bottom-[4.75rem] right-3 z-30 inline-flex items-center gap-1.5 rounded-full bg-[var(--accent)] px-3.5 py-2 text-xs font-bold text-white shadow-lg transition hover:bg-[var(--accent-hover)] lg:bottom-5 lg:right-5"
+        className="fixed bottom-[calc(4.25rem+env(safe-area-inset-bottom,0px))] right-2.5 z-30 inline-flex h-10 items-center gap-1 rounded-full bg-[var(--accent)] px-3 text-xs font-bold text-white shadow-md transition active:scale-95 hover:bg-[var(--accent-hover)] lg:bottom-5 lg:right-5 lg:px-3.5"
       >
         <MessageCircle className="h-4 w-4" aria-hidden="true" />
         AI

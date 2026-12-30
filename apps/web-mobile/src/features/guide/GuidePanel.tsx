@@ -788,7 +788,7 @@ export function GuidePanel({
           fontSize: `${textScale}%`,
         } as React.CSSProperties
       }
-      className="flex h-full min-h-0 flex-col overflow-y-auto rounded-xl border border-[var(--subj-line,var(--border-hairline))] bg-[var(--surface-page)]"
+      className="flex h-full min-h-0 flex-col overflow-y-auto rounded-none border-0 bg-[var(--surface-page)] lg:rounded-xl lg:border lg:border-[var(--subj-line,var(--border-hairline))]"
     >
       {/* Top vermilion reading progress bar (porashona.bd .lk-progress) */}
       <div className="pb-progress shrink-0" aria-hidden="true">
@@ -797,7 +797,7 @@ export function GuidePanel({
 
       {/* Navy postal-editorial top strip with airmail chevron stripe & postmark seals */}
       <div className="pb-topbar-strip shrink-0">
-        <div className="rethink-inner flex flex-wrap items-center justify-between gap-2 px-4 py-2 text-xs sm:px-6">
+        <div className="rethink-inner flex flex-wrap items-center justify-between gap-2 px-2.5 py-1.5 text-[11px] sm:px-6 sm:py-2 sm:text-xs">
           <p className="font-semibold text-[#ffe9b8] truncate">
             {curatedChapter.class_label_bn} › {curatedChapter.subject_bn} › অধ্যায় {curatedChapter.chapter_number}
             {activeTocChapter ? ` (পৃ. ${activeTocChapter.page_start}–${activeTocChapter.page_end})` : ""}
@@ -827,8 +827,8 @@ export function GuidePanel({
       </div>
 
       {/* === 1. POSTAGE-STAMP EDITORIAL HERO BAND (porashona.bd style!) === */}
-      <header className="rethink-hero px-4 py-5 sm:px-6 sm:py-6">
-        <div className="rethink-inner space-y-4">
+      <header className="rethink-hero px-2.5 py-3 sm:px-6 sm:py-6">
+        <div className="rethink-inner space-y-3 sm:space-y-4">
         <div className="pb-sec-head flex-wrap">
           <p className="pb-stamp" aria-hidden="true">
             {(() => {
@@ -1035,7 +1035,7 @@ export function GuidePanel({
       {mode === "guide" && (
         <div className="divide-y divide-[var(--subj-line,var(--border-hairline))]">
           {/* Band A: Concepts / Summary — Interactive Sentence-by-Sentence Mastery! */}
-          <section id="sec-concept" className="px-4 py-5 sm:px-6 sm:py-6">
+          <section id="sec-concept" className="px-2 py-3.5 sm:px-6 sm:py-6">
             <div className="rethink-inner space-y-4">
             {(() => {
               const allLines = curatedChapter.summary_sections.flatMap((sec, si) =>
@@ -1249,7 +1249,7 @@ export function GuidePanel({
 
           {/* Band B: High-Contrast Dark Interactive Lab Band (.rethink-band-sun) */}
           {darkBandVisual && (
-            <section id="sec-lab2" className="rethink-band-sun px-4 py-5 sm:px-6 sm:py-6">
+            <section id="sec-lab2" className="rethink-band-sun px-2 py-3.5 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-3.5">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <div>
@@ -1275,7 +1275,7 @@ export function GuidePanel({
 
           {/* Band C: Side-by-Side Comparison Tables */}
           {curatedChapter.comparisons && curatedChapter.comparisons.length > 0 && (
-            <section id="sec-cmp" className="rethink-band-pale px-4 py-5 sm:px-6 sm:py-6">
+            <section id="sec-cmp" className="rethink-band-pale px-2 py-3.5 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-5">
               {curatedChapter.comparisons.map((tbl) => (
                 <div key={tbl.id} className="space-y-3">
@@ -1324,7 +1324,7 @@ export function GuidePanel({
 
           {/* Band D: Formulas (KaTeX) */}
           {curatedChapter.formulas.length > 0 && (
-            <section id="sec-formulas" className="p-5 sm:p-7 space-y-3">
+            <section id="sec-formulas" className="px-2 py-3.5 sm:px-6 sm:py-6 space-y-3">
               <h3 className="font-display text-2xl font-extrabold text-[var(--ink-primary)]">
                 প্রয়োজনীয় সূত্র ও হিসাব
               </h3>
@@ -1359,7 +1359,7 @@ export function GuidePanel({
 
           {/* Band E: Vocabulary Glossary Cards */}
           {curatedChapter.vocab && curatedChapter.vocab.length > 0 && (
-            <section id="sec-vocab" className="px-4 py-5 sm:px-6 sm:py-6">
+            <section id="sec-vocab" className="px-2 py-3.5 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-4">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="font-display text-2xl sm:text-3xl font-extrabold text-[var(--ink-primary)]">
@@ -1412,7 +1412,7 @@ export function GuidePanel({
           )}
 
           {/* Band F: INSTANT-FEEDBACK QUIZ (Exact reThinkScience `#quiz` Pattern!) */}
-          <section id="sec-quiz" className="rethink-band-pale px-4 py-5 sm:px-6 sm:py-6">
+          <section id="sec-quiz" className="rethink-band-pale px-2 py-3.5 sm:px-6 sm:py-6">
             <div className="rethink-inner space-y-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <div>
@@ -1572,7 +1572,7 @@ export function GuidePanel({
 
           {/* Band F2: Interactive Click-to-Fill Fill-in-the-Blanks (শূন্যস্থান পূরণ) */}
           {curatedChapter.fill_blanks && curatedChapter.fill_blanks.length > 0 && (
-            <section id="sec-blanks" className="px-4 py-5 sm:px-6 sm:py-6">
+            <section id="sec-blanks" className="px-2 py-3.5 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-4">
               {curatedChapter.fill_blanks.map((grp) => {
                 const answered = grp.items.filter((it) => blankPicks[it.id]).length;
@@ -1695,7 +1695,7 @@ export function GuidePanel({
           {(curatedChapter.cqs.length > 0 ||
             (curatedChapter.short_questions?.length ?? 0) > 0 ||
             (curatedChapter.broad_questions?.length ?? 0) > 0) && (
-            <section id="sec-cq" className="px-4 py-5 sm:px-6 sm:py-6">
+            <section id="sec-cq" className="px-2 py-3.5 sm:px-6 sm:py-6">
               <div className="rethink-inner space-y-6">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>

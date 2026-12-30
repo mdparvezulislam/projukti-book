@@ -139,29 +139,29 @@ export function LibraryPanel({
   }
 
   return (
-    <section aria-label="বইয়ের লাইব্রেরি ও স্টোরেজ" className="space-y-5">
-      {/* Top Action Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[var(--border-hairline)] bg-[var(--surface-card)] p-4 sm:p-5">
+    <section aria-label="বইয়ের লাইব্রেরি ও স্টোরেজ" className="space-y-3 sm:space-y-5">
+      {/* Top Action Bar — minimal Eco Family card */}
+      <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-2xl border border-[var(--border-hairline)]/80 bg-[var(--surface-card)] p-3 sm:p-5">
         <div>
-          <h2 className="text-xl font-bold text-[var(--ink-primary)]">
+          <h2 className="text-lg font-extrabold text-[var(--ink-primary)] sm:text-xl">
             তোমার অফলাইন লাইব্রেরি
           </h2>
-          <p className="mt-0.5 text-sm text-[var(--ink-secondary)]">
-            ইন্টারনেট ছাড়াই PDF, অধ্যায়ভিত্তিক গাইড, KaTeX সূত্র ও 3D ল্যাব ব্যবহার করো।
+          <p className="mt-0.5 text-xs text-[var(--ink-secondary)] sm:text-sm">
+            ইন্টারনেট ছাড়াই ৬টি বইয়ের গাইড, সূত্র, MCQ ও 3D ল্যাব পড়ো।
           </p>
         </div>
         <button
           type="button"
           onClick={onOpenDriveImport}
-          className="inline-flex items-center gap-1.5 rounded-xl bg-[var(--accent)] px-4 py-2 text-sm font-medium text-white hover:bg-[var(--accent-hover)]"
+          className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[var(--accent)] px-4 py-2 text-xs font-bold text-white transition active:scale-[0.98] hover:bg-[var(--accent-hover)] sm:w-auto sm:text-sm"
         >
           <Plus className="h-4 w-4" aria-hidden="true" />
           Google Drive PDF যোগ করুন
         </button>
       </div>
 
-      {/* Bold Color-Coded Subject Shelf (lab.rethink.ac style!) */}
-      <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+      {/* Bold Color-Coded Subject Shelf (Edge-to-edge full-width mobile cards!) */}
+      <div className="grid gap-2.5 sm:grid-cols-2 sm:gap-3.5 lg:grid-cols-3">
         {books.map((book) => {
           const tKey = getSubjectThemeKey(book.subject_bn, book.id);
           const meta = SUBJECT_TILE_META[tKey];
@@ -231,24 +231,21 @@ export function LibraryPanel({
         })}
       </div>
 
-      {/* Real Phase 0 Compression Benchmark */}
+      {/* Real Phase 0 Compression Benchmark (collapsible so mobile shelf stays minimal!) */}
       {bench && (
-        <article className="rounded-2xl border border-[var(--border-hairline)] bg-[var(--surface-card)] p-4 space-y-3">
-          <div className="flex flex-wrap items-start justify-between gap-2">
-            <div>
-              <h3 className="text-base font-semibold text-[var(--ink-primary)]">
-                Phase 0 PDF কমপ্রেশন বেঞ্চমার্ক (লাইভ ফলাফল)
-              </h3>
-              <p className="text-xs text-[var(--ink-secondary)]">
-                ফাইল: {bench.inspection.filename} ({formatKb(bench.inspection.size_bytes)}) • ধরন:{" "}
-                {bench.inspection.estimated_kind} • পৃষ্ঠা: {bench.inspection.page_count} • বুকমার্ক:{" "}
-                {bench.inspection.bookmark_count} • লিংক: {bench.inspection.link_count}
-              </p>
-            </div>
-            <span className="rounded-full bg-[var(--accent-soft)] px-2.5 py-0.5 text-xs font-medium text-[var(--accent-ink)]">
-              Apache/MPL/HPND (JBIG2 বন্ধ)
+        <details className="rounded-2xl border border-[var(--border-hairline)]/80 bg-[var(--surface-card)] p-3.5 sm:p-4">
+          <summary className="cursor-pointer text-sm font-bold text-[var(--ink-primary)] flex items-center justify-between gap-2">
+            <span>Phase 0 PDF কমপ্রেশন বেঞ্চমার্ক (টেকনিক্যাল তথ্য)</span>
+            <span className="rounded-full bg-[var(--accent-soft)] px-2 py-0.5 text-[10.5px] font-semibold text-[var(--accent-ink)]">
+              Apache/MPL
             </span>
-          </div>
+          </summary>
+          <div className="mt-3 space-y-3">
+          <p className="text-xs text-[var(--ink-secondary)]">
+            ফাইল: {bench.inspection.filename} ({formatKb(bench.inspection.size_bytes)}) • ধরন:{" "}
+            {bench.inspection.estimated_kind} • পৃষ্ঠা: {bench.inspection.page_count} • বুকমার্ক:{" "}
+            {bench.inspection.bookmark_count} • লিংক: {bench.inspection.link_count}
+          </p>
 
           <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="কমপ্রেশন তুলনা টেবিল">
             <table className="w-full min-w-[30rem] border-collapse text-sm">
@@ -290,7 +287,8 @@ export function LibraryPanel({
               নোট: এই মেশিনে Ghostscript (`gs`) ইনস্টল নেই, তাই শুধুমাত্র কমার্শিয়াল-সেফ `pikepdf/libqpdf + Pillow (CCITT G4)` বেঞ্চমার্ক চালানো হয়েছে।
             </p>
           )}
-        </article>
+          </div>
+        </details>
       )}
 
       {/* Progress Backup & Restore (#8) */}
