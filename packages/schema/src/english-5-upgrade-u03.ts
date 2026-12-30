@@ -30,7 +30,7 @@ export const ENGLISH_5_UPGRADE_U03: Record<string, EnglishUpgrade> = {
       ],
       [
         "quickly",
-        "দ্রুত / cepat",
+        "দ্রুত / দ্রুতগতিতে",
         19,
         "He writes quickly."
       ]

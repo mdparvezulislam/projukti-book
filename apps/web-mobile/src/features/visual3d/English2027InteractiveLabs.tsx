@@ -55,7 +55,7 @@ export function EngDialogueLabSvg() {
           onClick={() => setShowBn((v) => !v)}
           className="rounded-lg border border-[#d5c6a7] bg-[#fbf6ea] px-2.5 py-1 text-[11px] font-bold text-[#1d2a44]"
         >
-          {showBn ? "বাংলা অর্থ লুকাও" : "বাংলা অর্থ দেখাও"}
+          {showBn ? "অর্থ লুকাও" : "অর্থ দেখাও"}
         </button>
       </div>
 
@@ -95,7 +95,7 @@ export function EngDialogueLabSvg() {
       </div>
 
       <div className="rethink-tsk">
-        <strong>Practice (কাজ):</strong> প্রথমে <b>বাংলা অর্থ লুকাও</b> বাটনে চাপ দিয়ে ইংরেজি বাক্যগুলো পড়ে নিজে অনুবাদ বলো, তারপর মিলিয়ে দেখো!
+        <strong>Practice (কাজ):</strong> প্রথমে <b>অর্থ লুকাও</b> বাটনে চাপ দিয়ে ইংরেজি বাক্যগুলো পড়ে নিজে অনুবাদ বলো, তারপর মিলিয়ে দেখো!
       </div>
     </div>
   );
@@ -113,7 +113,7 @@ const MATCH_PAIRS = [
 export function EngVocabMatchLabSvg() {
   const [pickEn, setPickEn] = useState<string | null>(null);
   const [matched, setMatched] = useState<string[]>([]);
-  const [msg, setMsg] = useState<string>("বাম দিকের English শব্দে ট্যাপ করে ডান দিকের বাংলা অর্থ মেলাও!");
+  const [msg, setMsg] = useState<string>("বাম দিকের English শব্দে ট্যাপ করে ডান দিকের অর্থ মেলাও!");
 
   const shuffledBn = [
     MATCH_PAIRS[3],

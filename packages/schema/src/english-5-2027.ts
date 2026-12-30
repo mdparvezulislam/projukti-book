@@ -3,6 +3,7 @@ import { ENGLISH_5_U01_05 } from "./english-5-u01-05.js";
 import { ENGLISH_5_U06_10 } from "./english-5-u06-10.js";
 import { ENGLISH_5_U11_15 } from "./english-5-u11-15.js";
 import { ENGLISH_5_U16_20 } from "./english-5-u16-20.js";
+import { enrichEnglishChapters } from "./english-5-upgrade.js";
 
 /**
  * NCTB 2027 Class 5 — English For Today (Bilingual English + বাংলা গাইড — শিক্ষাবর্ষ ২০২৭)
@@ -49,9 +50,13 @@ export const ENGLISH_5_BOOK_2027: BookRecord = {
   ],
 };
 
-export const ENGLISH_5_CHAPTERS_2027: Record<string, ChapterBundle> = {
+const ENGLISH_5_BASE_CHAPTERS: Record<string, ChapterBundle> = {
   ...ENGLISH_5_U01_05,
   ...ENGLISH_5_U06_10,
   ...ENGLISH_5_U11_15,
   ...ENGLISH_5_U16_20,
 };
+
+/** Final enriched chapters: every book activity, extra exam questions and 3 full-mark CQs per unit. */
+export const ENGLISH_5_CHAPTERS_2027: Record<string, ChapterBundle> =
+  enrichEnglishChapters(ENGLISH_5_BASE_CHAPTERS);

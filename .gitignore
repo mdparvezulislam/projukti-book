@@ -1,5 +1,6 @@
 # Dependencies & builds
 node_modules/
+.pnpm-store/
 dist/
 .wrangler/
 .venv/
@@ -13,6 +14,10 @@ coverage/
 /target/
 .dart_tool/
 build/
+.gradle/
+.kotlin/
+local.properties
+*.hprof
 apps/mobile-dart/.flutter-plugins*
 apps/mobile-dart/pubspec.lock
 apps/web-mobile/android/
@@ -24,6 +29,7 @@ apps/web-mobile/ios/
 !.env.example
 .dev.vars
 .dev.vars.*
+key.properties
 *.pem
 *.key
 *.p12

@@ -12,7 +12,9 @@ export const ENGLISH_5_UPGRADE_U09: Record<string, EnglishUpgrade> = {
           "2.1 Answers: a. The announcement is about the school's **annual sports day**. b. The girls' 100-metre race starts at **9:30 a.m.** c. The boys should go to the **east side of the field, marked with a red flag**. d. The blue flag is marked for boys' tennis ball throw. e. The girls should go to the **north side, marked with a yellow flag**. f. The main events are the **100-metre race** and the **tennis ball throw**.",
           "3.1.1 Answers: a. Nishat is taking the **Rangpur Express**. b. The train is going to **Dhaka**. c. She should go to **Platform Number 2**. d. The train will leave in **15 minutes**.",
           "3.2.1 Answers: a. The metro train is going to **Uttara North**. b. The next station is **Bangladesh Secretariat**. c. The doors will open on the **left side**. d. Rahat should take **all his belongings** with him before getting off, and mind the gap.",
-          "4.1 Notice clues (p.51): write about stories, rhymes, poems and jokes; mention the number of words; give the submission date; invite students to submit writings for the Wall Magazine. — ওয়াল ম্যাগাজিনের জন্য গল্প, ছড়া, কবিতা ও কৌতুক লেখা জমা দেওয়ার নোটিশ; শব্দসংখ্যা ও জমা দেওয়ার তারিখ উল্লেখ করতে হবে।"
+          "4.1 Notice clues (p.51): write about stories, rhymes, poems and jokes; mention the number of words; give the submission date; invite students to submit writings for the Wall Magazine. — ওয়াল ম্যাগাজিনের জন্য গল্প, ছড়া, কবিতা ও কৌতুক লেখা জমা দেওয়ার নোটিশ; শব্দসংখ্যা ও জমা দেওয়ার তারিখ উল্লেখ করতে হবে।",
+          "Exam tip: In announcement questions, first note the name, time, place, platform or flag colour, then the safety instruction. — ঘোষণার প্রশ্নে আগে নাম, সময়, স্থান/প্ল্যাটফর্ম/পতাকা এবং নিরাপত্তা নির্দেশ আলাদা করে নোট করো।",
+          "Quick check: 9:30 a.m. = half past nine; 9:45 a.m. = quarter to ten; 10:15 a.m. = quarter past ten; 10:30 a.m. = half past ten। — এই সময়গুলো ইংরেজি কথায় ও ডিজিটাল ঘড়িতে দুভাবে চিনে রাখো।"
         ]
       }
     ],

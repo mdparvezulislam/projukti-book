@@ -70,7 +70,7 @@ export const VIS_DIALOGUE: VisualSpec = {
   id: "en5-vis-dialogue",
   kind: "svg-eng-dialogue-lab",
   title_bn: "Bilingual Dialogue Studio (ইংরেজি ↔ বাংলা কথোপকথন)",
-  description_bn: "ইংরেজি সংলাপ বাংলা অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
+  description_bn: "ইংরেজি সংলাপের অর্থ লুকিয়ে-দেখিয়ে জোড়ায় জোড়ায় অনুশীলন করো।",
   pdf_page: 7,
 };
 
@@ -78,7 +78,7 @@ export const VIS_MATCH: VisualSpec = {
   id: "en5-vis-match",
   kind: "svg-eng-vocab-match",
   title_bn: "Vocabulary Matcher (English ↔ বাংলা শব্দ মেলানো)",
-  description_bn: "ইংরেজি শব্দের সাথে সঠিক বাংলা অর্থ মিলিয়ে স্কোর করো।",
+  description_bn: "ইংরেজি শব্দের সাথে সঠিক অর্থ মিলিয়ে স্কোর করো।",
   pdf_page: 103,
 };
 
