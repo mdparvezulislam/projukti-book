@@ -16,6 +16,9 @@ importers:
       '@capacitor-community/sqlite':
         specifier: ^9.0.0
         version: 9.0.0(@capacitor/core@9.2.1)
+      '@capacitor/android':
+        specifier: 9.2.1
+        version: 9.2.1(@capacitor/core@9.2.1)
       '@capacitor/core':
         specifier: ^9.2.1
         version: 9.2.1
@@ -114,6 +117,11 @@ packages:
     engines: {node: '>=16.0.0'}
     peerDependencies:
       '@capacitor/core': '>=9.0.0'
+
+  '@capacitor/android@9.2.1':
+    resolution: {integrity: sha512-6U/jg0N04i8FUIYlUOOp6020K4jQm5d57Vv+cq45bdNlMtQ9EbtXBJ2Jt3N+FKMnujU85z1zvo5OReLCApoXmQ==}
+    peerDependencies:
+      '@capacitor/core': ^9.2.0
 
   '@capacitor/cli@9.2.1':
     resolution: {integrity: sha512-A/8/TcO5Syp3YIwsAat1/dpyokXT15We46xcNvgSaiEQzAFdkwh/kMIRAIsn2NfKUyDYlXcG+jjyOpKBJQI5hw==}
@@ -1423,6 +1431,10 @@ snapshots:
     dependencies:
       '@capacitor/core': 9.2.1
       jeep-sqlite: 2.8.0
+
+  '@capacitor/android@9.2.1(@capacitor/core@9.2.1)':
+    dependencies:
+      '@capacitor/core': 9.2.1
 
   '@capacitor/cli@9.2.1':
     dependencies:
