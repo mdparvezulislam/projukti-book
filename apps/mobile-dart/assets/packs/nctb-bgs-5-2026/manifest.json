@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "generated_by": "pb-core/pbs (Rust)",
-  "generated_at": "2026-12-30T14:39:18.933618+00:00",
+  "generated_at": "2026-12-30T14:57:08.436461+00:00",
   "book": {
     "chapters": [
       {
@@ -135,12 +135,12 @@
   "stats": {
     "book_id": "nctb-bgs-5-2026",
     "chapter_count": 16,
-    "total_concepts": 58,
-    "total_mcqs": 45,
-    "total_short_q": 33,
-    "total_broad_q": 16,
+    "total_concepts": 119,
+    "total_mcqs": 112,
+    "total_short_q": 64,
+    "total_broad_q": 24,
     "total_cqs": 16,
-    "pack_sha256": "sha256:52135932f0f0cc977a0637ed2a2459c3f581127e5eb516f023dc5e180015ffc0"
+    "pack_sha256": "sha256:0f34c4315a88ec5508535c413f3bb0a2b0a86324ff9a0111507f6fed0cc59432"
   },
   "chapters": [
     {
@@ -148,144 +148,144 @@
       "chapter_number": 1,
       "title_bn": "জলবায়ু পরিবর্তন",
       "file": "chapters/bgs5-ch01.json",
-      "content_hash": "sha256:2027b5c01abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 6,
-      "mcq_count": 4
+      "content_hash": "sha256:2027b52c01f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 7,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch02",
       "chapter_number": 2,
       "title_bn": "আমরা মানুষ",
       "file": "chapters/bgs5-ch02.json",
-      "content_hash": "sha256:2027b5c02abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027b52c02f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 7,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch03",
       "chapter_number": 3,
       "title_bn": "বাংলাদেশের ক্ষুদ্র নৃ-গোষ্ঠী",
       "file": "chapters/bgs5-ch03.json",
-      "content_hash": "sha256:2027b5c03abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 4,
-      "mcq_count": 2
+      "content_hash": "sha256:2027b52c03f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 5,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch04",
       "chapter_number": 4,
       "title_bn": "স্মরণীয় বরণীয় নেতা",
       "file": "chapters/bgs5-ch04.json",
-      "content_hash": "sha256:2027b5c04abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 8,
-      "mcq_count": 4
+      "content_hash": "sha256:2027b52c04f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 6,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch05",
       "chapter_number": 5,
       "title_bn": "আমাদের মুক্তিযুদ্ধ",
       "file": "chapters/bgs5-ch05.json",
-      "content_hash": "sha256:2027b5c05abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 4,
-      "mcq_count": 3
+      "content_hash": "sha256:2027b52c05f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 9,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch06",
       "chapter_number": 6,
       "title_bn": "বাংলাদেশের ঐতিহাসিক স্থান ও নিদর্শন",
       "file": "chapters/bgs5-ch06.json",
-      "content_hash": "sha256:2027b5c06abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 3
+      "content_hash": "sha256:2027b52c06f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 7,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch07",
       "chapter_number": 7,
       "title_bn": "দক্ষিণ এশিয়ার সাংস্কৃতিক বৈচিত্র্য",
       "file": "chapters/bgs5-ch07.json",
-      "content_hash": "sha256:2027b5c07abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 3
+      "content_hash": "sha256:2027b52c07f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch08",
       "chapter_number": 8,
       "title_bn": "আঞ্চলিক ও আন্তর্জাতিক সংস্থা",
       "file": "chapters/bgs5-ch08.json",
-      "content_hash": "sha256:2027b5c08abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 3
+      "content_hash": "sha256:2027b52c08f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 5,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch09",
       "chapter_number": 9,
       "title_bn": "রাষ্ট্র এবং সমাজে আমার অধিকার ও কর্তব্য",
       "file": "chapters/bgs5-ch09.json",
-      "content_hash": "sha256:2027b5c09abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027b52c09f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 14,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch10",
       "chapter_number": 10,
       "title_bn": "নৈতিক ও সামাজিক আচরণ",
       "file": "chapters/bgs5-ch10.json",
-      "content_hash": "sha256:2027b5c10abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027b52c10f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 6,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch11",
       "chapter_number": 11,
       "title_bn": "বাংলাদেশের যোগাযোগ মানচিত্র",
       "file": "chapters/bgs5-ch11.json",
-      "content_hash": "sha256:2027b5c11abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 3
+      "content_hash": "sha256:2027b52c11f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 6,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch12",
       "chapter_number": 12,
       "title_bn": "বাংলাদেশের বনভূমি ও প্রাকৃতিক পর্যটন স্থান",
       "file": "chapters/bgs5-ch12.json",
-      "content_hash": "sha256:2027b5c12abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 4
+      "content_hash": "sha256:2027b52c12f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 10,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch13",
       "chapter_number": 13,
       "title_bn": "বাংলাদেশের প্রাকৃতিক সম্পদ",
       "file": "chapters/bgs5-ch13.json",
-      "content_hash": "sha256:2027b5c13abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 3
+      "content_hash": "sha256:2027b52c13f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 7,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch14",
       "chapter_number": 14,
       "title_bn": "বাংলাদেশের জনসংখ্যা ও জনসম্পদ",
       "file": "chapters/bgs5-ch14.json",
-      "content_hash": "sha256:2027b5c14abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027b52c14f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 8,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch15",
       "chapter_number": 15,
       "title_bn": "ব্যক্তিগত বাজেট ও ব্যাংক",
       "file": "chapters/bgs5-ch15.json",
-      "content_hash": "sha256:2027b5c15abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 3
+      "content_hash": "sha256:2027b52c15f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 7,
+      "mcq_count": 7
     },
     {
       "chapter_id": "bgs5-ch16",
       "chapter_number": 16,
       "title_bn": "জরুরি পরিস্থিতি",
       "file": "chapters/bgs5-ch16.json",
-      "content_hash": "sha256:2027b5c16abcdef0000000000000000000000000000000000000000000000000",
-      "concept_count": 3,
-      "mcq_count": 2
+      "content_hash": "sha256:2027b52c16f00000000000000000000000000000000000000000000000000000",
+      "concept_count": 7,
+      "mcq_count": 7
     }
   ]
 }

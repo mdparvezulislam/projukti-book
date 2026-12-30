@@ -155,13 +155,29 @@ const bgs5Entries = Object.values(BGS_5_CHAPTERS).map((c) => ChapterBundleSchema
 assert.equal(bgs5Entries.length, 16, "ALL 16 BGS 5 (2027) chapters must be curated!");
 for (const c of bgs5Entries) {
   assert.equal(c.edition_year, 2027, `${c.chapter_id} must be 2027 edition!`);
+  assert.ok(c.mcqs.length >= 7, `${c.chapter_id} must have >=7 MCQs (got ${c.mcqs.length})!`);
+  assert.ok((c.vocab?.length ?? 0) >= 6, `${c.chapter_id} must have >=6 vocab flashcards (got ${c.vocab?.length})!`);
   assert.ok((c.broad_questions?.length ?? 0) >= 1, `${c.chapter_id} missing broad_questions!`);
-  assert.ok((c.short_questions?.length ?? 0) >= 2, `${c.chapter_id} missing short_questions!`);
+  assert.ok((c.short_questions?.length ?? 0) >= 4, `${c.chapter_id} must have >=4 short_questions (got ${c.short_questions?.length})!`);
   assert.ok((c.fill_blanks?.length ?? 0) >= 1, `${c.chapter_id} missing fill_blanks!`);
   assert.ok((c.comparisons?.length ?? 0) >= 1, `${c.chapter_id} missing comparisons!`);
+  assert.ok(c.cqs.length >= 1, `${c.chapter_id} missing CQ!`);
+  for (const cq of c.cqs) {
+    for (const sq of cq.sub_questions) {
+      if (sq.marks === 1) assert.ok(sq.answer_outline_bn.length >= 25, `${c.chapter_id} CQ(${sq.label}) 1-mark too short (${sq.answer_outline_bn.length})`);
+      if (sq.marks === 2) assert.ok(sq.answer_outline_bn.length >= 80, `${c.chapter_id} CQ(${sq.label}) 2-mark too short (${sq.answer_outline_bn.length})`);
+      if (sq.marks === 3) assert.ok(sq.answer_outline_bn.length >= 160, `${c.chapter_id} CQ(${sq.label}) 3-mark too short (${sq.answer_outline_bn.length})`);
+      if (sq.marks === 4) assert.ok(sq.answer_outline_bn.length >= 220, `${c.chapter_id} CQ(${sq.label}) 4-mark too short (${sq.answer_outline_bn.length})`);
+    }
+  }
   assert.ok(c.visuals.length >= 1, `${c.chapter_id} missing visual!`);
 }
 const totalBgs5Mcqs = bgs5Entries.reduce((acc, c) => acc + c.mcqs.length, 0);
+const totalBgs5Vocab = bgs5Entries.reduce((acc, c) => acc + (c.vocab?.length ?? 0), 0);
+const totalBgs5Blanks = bgs5Entries.reduce(
+  (acc, c) => acc + (c.fill_blanks ?? []).reduce((s, g) => s + g.items.length, 0),
+  0
+);
 const totalBgs5Short = bgs5Entries.reduce((acc, c) => acc + (c.short_questions?.length ?? 0), 0);
 const totalBgs5Broad = bgs5Entries.reduce((acc, c) => acc + (c.broad_questions?.length ?? 0), 0);
 const totalBgs5Cqs = bgs5Entries.reduce((acc, c) => acc + c.cqs.length, 0);
@@ -182,5 +198,5 @@ for (const ch of [parsedChapter, parsedBio9Ch3, ...curatedEntries, ...sci5Entrie
 }
 
 console.log(
-  `schema test ok: ALL 13/13 Science 5 (2027) (${totalSci5Mcqs} mcqs, ${totalSci5Blanks} fill-blanks, ${totalSci5Short} short, ${totalSci5Broad} 5-mark, ${totalSci5Vocab} flashcards, ${totalSci5Cmp} cmp, ${totalSci5Cqs} cqs) | ALL 23/23 Bangla 5 (2027) (${totalBn5Mcqs} mcqs, ${totalBn5Vocab} vocab, ${totalBn5Blanks} fill-blanks, ${totalBn5Short} short, ${totalBn5Broad} 5-mark, ${totalBn5Cqs} cqs) | ALL 16/16 BGS 5 (2027) (${totalBgs5Mcqs} mcqs, ${totalBgs5Short} short, ${totalBgs5Broad} 5-mark, ${totalBgs5Cqs} cqs) | ALL 10/10 Math 5 (2027) (${totalMath5Mcqs} mcqs, ${totalMath5Formulas} formulas) | ALL 20/20 English 5 (2027) (${totalEng5Mcqs} mcqs, ${totalEng5Vocab} vocab, ${totalEng5Short} short, ${totalEng5Broad} broad, ${totalEng5Blanks} fill-blanks, ${totalEng5Cqs} cqs) | bio9ch3 + phy9`
+  `schema test ok: ALL 13/13 Science 5 (2027) (${totalSci5Mcqs} mcqs, ${totalSci5Blanks} fill-blanks, ${totalSci5Short} short, ${totalSci5Broad} 5-mark, ${totalSci5Vocab} flashcards, ${totalSci5Cmp} cmp, ${totalSci5Cqs} cqs) | ALL 23/23 Bangla 5 (2027) (${totalBn5Mcqs} mcqs, ${totalBn5Vocab} vocab, ${totalBn5Blanks} fill-blanks, ${totalBn5Short} short, ${totalBn5Broad} 5-mark, ${totalBn5Cqs} cqs) | ALL 16/16 BGS 5 (2027) (${totalBgs5Mcqs} mcqs, ${totalBgs5Vocab} vocab, ${totalBgs5Blanks} fill-blanks, ${totalBgs5Short} short, ${totalBgs5Broad} 5-mark, ${totalBgs5Cqs} cqs) | ALL 10/10 Math 5 (2027) (${totalMath5Mcqs} mcqs, ${totalMath5Formulas} formulas) | ALL 20/20 English 5 (2027) (${totalEng5Mcqs} mcqs, ${totalEng5Vocab} vocab, ${totalEng5Short} short, ${totalEng5Broad} broad, ${totalEng5Blanks} fill-blanks, ${totalEng5Cqs} cqs) | bio9ch3 + phy9`
 );

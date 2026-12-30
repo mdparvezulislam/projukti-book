@@ -6,6 +6,10 @@ dist/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+*.tsbuildinfo
 /target/
 .dart_tool/
 build/
@@ -14,10 +18,17 @@ apps/mobile-dart/pubspec.lock
 apps/web-mobile/android/
 apps/web-mobile/ios/
 
-# Environment & secrets
+# Environment, secrets & signing keys
 .env
 .env.*
 !.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
 
 # Databases (root & nested)
 *.sqlite
@@ -27,7 +38,8 @@ apps/web-mobile/ios/
 *.db-wal
 *.db-shm
 
-# Local data, caches & large generated/source folders (root & nested)
+# Scratch/OCR work dirs, local data & large source folders (root & nested)
+.work/
 **/data/private/
 **/data/reports/
 **/data/cache/
@@ -41,11 +53,17 @@ apps/web-mobile/ios/
 *.pdf
 !apps/web-mobile/public/samples/phy9-ch03-sample.pdf
 *.mp3
+*.wav
+*.m4a
+*.mp4
+*.mov
 *.apk
 *.aab
 *.ipa
 *.zip
 *.tar.gz
+*.tgz
+*.7z
 
 # Browser QA / tooling / OS / editor artifacts
 .playwright-mcp/
@@ -53,6 +71,8 @@ apps/web-mobile/ios/
 Thumbs.db
 *.log
 *.tmp
+*.bak
 *.swp
+*.swo
 .idea/
 .vscode/
